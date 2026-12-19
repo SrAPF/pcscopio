@@ -1,0 +1,55 @@
+{
+  "about": "Facts for 'About this computer'. Support dates from Microsoft's lifecycle pages and the Ubuntu and Debian release pages; Windows 11 processor rules summarised from Microsoft's lists of supported Intel, AMD and Qualcomm processors. 'expected' means the date follows the usual rule and was not yet published when this file was written.",
+  "windows": [
+    {"family": 11, "version": "21H2", "build": 22000, "home": "2023-10-10", "business": "2024-10-08"},
+    {"family": 11, "version": "22H2", "build": 22621, "home": "2024-10-08", "business": "2025-10-14"},
+    {"family": 11, "version": "23H2", "build": 22631, "home": "2025-11-11", "business": "2026-11-10"},
+    {"family": 11, "version": "24H2", "build": 26100, "home": "2026-10-13", "business": "2027-10-12", "ltsc": "2029-10-09", "iot": "2034-10-10"},
+    {"family": 11, "version": "25H2", "build": 26200, "home": "2027-10-12", "business": "2028-10-10"},
+    {"family": 11, "version": "26H2", "build": 26300, "home": "2028-10-10", "business": "2029-10-09", "expected": true},
+    {"family": 10, "version": "22H2", "build": 19045, "home": "2025-10-14", "business": "2025-10-14"},
+    {"family": 10, "version": "21H2", "build": 19044, "home": "2022-06-14", "business": "2023-06-13", "ltsc": "2027-01-12", "iot": "2032-01-13"},
+    {"family": 10, "version": "1809", "build": 17763, "home": "2020-11-10", "business": "2021-05-11", "ltsc": "2029-01-09", "iot": "2029-01-09"},
+    {"family": 10, "version": "1607", "build": 14393, "home": "2018-04-10", "business": "2019-04-09", "ltsc": "2026-10-13", "iot": "2026-10-13"}
+  ],
+  "windows10_old": "2023-06-13",
+  "windows10_paid_updates": "2026-10-13",
+  "linux": [
+    {"id": "ubuntu", "version": "20.04", "end": "2025-05-31"},
+    {"id": "ubuntu", "version": "22.04", "end": "2027-06-01"},
+    {"id": "ubuntu", "version": "24.04", "end": "2029-05-31"},
+    {"id": "ubuntu", "version": "24.10", "end": "2025-07-10"},
+    {"id": "ubuntu", "version": "25.04", "end": "2026-01-15"},
+    {"id": "debian", "version": "10", "end": "2024-06-30"},
+    {"id": "debian", "version": "11", "end": "2026-08-31"},
+    {"id": "debian", "version": "12", "end": "2028-06-30"},
+    {"id": "linuxmint", "version": "20.3", "end": "2025-04-30"},
+    {"id": "linuxmint", "version": "21.3", "end": "2027-04-30"},
+    {"id": "linuxmint", "version": "22", "end": "2029-04-30"},
+    {"id": "linuxmint", "version": "22.1", "end": "2029-04-30"},
+    {"id": "linuxmint", "version": "22.2", "end": "2029-04-30"}
+  ],
+  "intel_generations": {"1": 2010, "2": 2011, "3": 2012, "4": 2013, "5": 2015, "6": 2015, "7": 2017, "8": 2017,
+                        "9": 2018, "10": 2019, "11": 2020, "12": 2021, "13": 2022, "14": 2023},
+  "intel_series": {"1": 2023, "2": 2024, "3": 2026},
+  "amd_series": {"1": 2017, "2": 2018, "3": 2019, "4": 2020, "5": 2021, "6": 2022, "7": 2023, "8": 2024, "9": 2024},
+  "amd_ai_series": {"3": 2024, "4": 2026},
+  "windows11": {
+    "intel_core_from": 8,
+    "amd_ryzen_from": 2,
+    "yes": [
+      "Core Ultra", "Intel Core [3579] \\d{3}", "Core i3-N\\d{3}", "Intel N\\d{2,3}\\b", "Ryzen AI", "Ryzen Z\\d",
+      "Snapdragon", "Microsoft SQ\\d", "Athlon (Gold |Silver |PRO )?3\\d{3}", "Athlon (Gold |Silver )?7\\d{3}",
+      "Athlon 300", "Threadripper (PRO )?[2-9]\\d{3}", "EPYC \\d{3}[2-9]",
+      "Celeron (N4000|N4020|N4100|N4120|N4500|N4505|N5100|N5105|N6210|N6211|J4005|J4105|J4025|J4125|J6412|J6413|G49\\d\\d|G59\\d\\d|G69\\d\\d|4205U|4305U|5205U|5305U|6305|7305|7300)",
+      "Pentium (Gold |Silver )?(G5\\d{3}|G6\\d{3}|G7\\d{3}|J5005|J5040|N5000|N5030|N6000|N6005|4425Y|5405U|6405U|6500Y|6805|7505|8500|8505)"
+    ],
+    "no": [
+      "Core\\s?2", "Pentium (4|D|M|Dual)", "Celeron (M|D)\\b", "Atom", "Phenom", "Athlon (II|64|X2|200|220|240)",
+      "\\bFX-", "\\bA(4|6|8|9|10|12)-\\d", "\\bE(1|2)-\\d", "Ryzen (Threadripper )?\\d (PRO )?1\\d{3}", "Threadripper 1\\d{3}"
+    ],
+    "unsure": ["Core i7-7820HQ", "Core i[79]-7[89]\\d\\dX", "Xeon", "Celeron", "Pentium"]
+  },
+  "dedicated_graphics": ["GeForce", "Quadro", "RTX", "GTX", "Tesla", "Radeon RX", "Radeon Pro", "Radeon \\(TM\\) RX",
+                         "Radeon R[579] ", "Radeon HD [5-9]\\d[5-9]0", "FirePro", "Arc\\(TM\\) A\\d", "Arc A\\d", "Arc B\\d"]
+}

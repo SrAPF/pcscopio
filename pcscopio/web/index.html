@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCscopio</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <p class="brand"><img src="icon.svg" alt="" width="28" height="28"><strong>PCscopio</strong> <span data-t="ui.tagline"></span></p>
+  <div id="find" class="find"></div>
+  <div class="buttons">
+    <button type="button" id="language" data-t="ui.language"></button>
+    <button type="button" id="theme" data-title="ui.theme"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
+    <button type="button" id="quit" data-t="ui.quit"></button>
+  </div>
+</header>
+<nav id="nav"></nav>
+<p id="failed" class="failed" role="status" hidden data-t="ui.failed"></p>
+<main id="page"></main>
+<footer data-t="ui.only_looks"></footer>
+<!-- screens -->
+<script src="app.js"></script>
+</body>
+</html>

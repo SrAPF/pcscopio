@@ -1,0 +1,186 @@
+[
+  {
+    "id": "chrome",
+    "name": {
+      "en": "Google Chrome",
+      "es": "Google Chrome"
+    },
+    "category": "browser",
+    "executables": [
+      "chrome.exe",
+      "chrome",
+      "google-chrome"
+    ],
+    "what": {
+      "en": "Google's web browser.",
+      "es": "El navegador de Google."
+    },
+    "if_closed": "save",
+    "network": {
+      "en": "Connecting to many companies is normal: every site you open brings pieces from several places.",
+      "es": "Es normal que se conecte a muchas empresas: cada web que abres trae piezas de varios sitios."
+    },
+    "note": {
+      "en": "It opens roughly one process per tab or extension. That is why you see so many.",
+      "es": "Abre un proceso por cada pestaña o extensión, más o menos. Por eso ves tantos."
+    }
+  },
+  {
+    "id": "edge",
+    "name": {
+      "en": "Microsoft Edge",
+      "es": "Microsoft Edge"
+    },
+    "category": "browser",
+    "executables": [
+      "msedge.exe",
+      "msedge"
+    ],
+    "what": {
+      "en": "Microsoft's web browser, included with Windows.",
+      "es": "El navegador de Microsoft, que viene con Windows."
+    },
+    "if_closed": "save",
+    "network": {
+      "en": "Connecting to many companies is normal: every site you open brings pieces from several places.",
+      "es": "Es normal que se conecte a muchas empresas: cada web que abres trae piezas de varios sitios."
+    },
+    "note": {
+      "en": "It opens roughly one process per tab or extension. That is why you see so many.",
+      "es": "Abre un proceso por cada pestaña o extensión, más o menos. Por eso ves tantos."
+    }
+  },
+  {
+    "id": "firefox",
+    "name": {
+      "en": "Firefox",
+      "es": "Firefox"
+    },
+    "category": "browser",
+    "executables": [
+      "firefox.exe",
+      "firefox",
+      "firefox-bin",
+      "firefox-esr",
+      "Web Content",
+      "Isolated Web Co*",
+      "WebExtensions",
+      "Privileged Cont*"
+    ],
+    "what": {
+      "en": "Mozilla's web browser.",
+      "es": "El navegador de Mozilla."
+    },
+    "if_closed": "save",
+    "network": {
+      "en": "Connecting to many companies is normal: every site you open brings pieces from several places.",
+      "es": "Es normal que se conecte a muchas empresas: cada web que abres trae piezas de varios sitios."
+    },
+    "note": {
+      "en": "It opens roughly one process per tab or extension. That is why you see so many.",
+      "es": "Abre un proceso por cada pestaña o extensión, más o menos. Por eso ves tantos."
+    }
+  },
+  {
+    "id": "brave",
+    "name": {
+      "en": "Brave",
+      "es": "Brave"
+    },
+    "category": "browser",
+    "executables": [
+      "brave.exe",
+      "brave",
+      "brave-browser"
+    ],
+    "what": {
+      "en": "A browser that blocks ads and trackers.",
+      "es": "Un navegador que bloquea anuncios y rastreadores."
+    },
+    "if_closed": "save",
+    "network": {
+      "en": "Connecting to many companies is normal: every site you open brings pieces from several places.",
+      "es": "Es normal que se conecte a muchas empresas: cada web que abres trae piezas de varios sitios."
+    },
+    "note": {
+      "en": "It opens roughly one process per tab or extension. That is why you see so many.",
+      "es": "Abre un proceso por cada pestaña o extensión, más o menos. Por eso ves tantos."
+    }
+  },
+  {
+    "id": "opera",
+    "name": {
+      "en": "Opera",
+      "es": "Opera"
+    },
+    "category": "browser",
+    "executables": [
+      "opera.exe",
+      "opera",
+      "opera_gx.exe"
+    ],
+    "what": {
+      "en": "The Opera browser.",
+      "es": "El navegador Opera."
+    },
+    "if_closed": "save",
+    "network": {
+      "en": "Connecting to many companies is normal: every site you open brings pieces from several places.",
+      "es": "Es normal que se conecte a muchas empresas: cada web que abres trae piezas de varios sitios."
+    },
+    "note": {
+      "en": "It opens roughly one process per tab or extension. That is why you see so many.",
+      "es": "Abre un proceso por cada pestaña o extensión, más o menos. Por eso ves tantos."
+    }
+  },
+  {
+    "id": "vivaldi",
+    "name": {
+      "en": "Vivaldi",
+      "es": "Vivaldi"
+    },
+    "category": "browser",
+    "executables": [
+      "vivaldi.exe",
+      "vivaldi-bin"
+    ],
+    "what": {
+      "en": "A highly customisable browser.",
+      "es": "Un navegador muy personalizable."
+    },
+    "if_closed": "save",
+    "network": {
+      "en": "Connecting to many companies is normal: every site you open brings pieces from several places.",
+      "es": "Es normal que se conecte a muchas empresas: cada web que abres trae piezas de varios sitios."
+    },
+    "note": {
+      "en": "It opens roughly one process per tab or extension. That is why you see so many.",
+      "es": "Abre un proceso por cada pestaña o extensión, más o menos. Por eso ves tantos."
+    }
+  },
+  {
+    "id": "chromium",
+    "name": {
+      "en": "Chromium",
+      "es": "Chromium"
+    },
+    "category": "browser",
+    "executables": [
+      "chromium",
+      "chromium-browse*"
+    ],
+    "what": {
+      "en": "The open version of the browser Chrome is based on.",
+      "es": "La versión abierta del navegador en el que se basa Chrome."
+    },
+    "if_closed": "save",
+    "network": {
+      "en": "Connecting to many companies is normal: every site you open brings pieces from several places.",
+      "es": "Es normal que se conecte a muchas empresas: cada web que abres trae piezas de varios sitios."
+    },
+    "note": {
+      "en": "It opens roughly one process per tab or extension. That is why you see so many.",
+      "es": "Abre un proceso por cada pestaña o extensión, más o menos. Por eso ves tantos."
+    }
+  }
+]

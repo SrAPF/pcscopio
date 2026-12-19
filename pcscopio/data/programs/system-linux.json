@@ -1,0 +1,360 @@
+[
+  {
+    "id": "linux-kernel",
+    "name": {
+      "en": "Linux kernel",
+      "es": "Núcleo de Linux"
+    },
+    "category": "system",
+    "executables": [
+      "kthreadd"
+    ],
+    "what": {
+      "en": "The inner threads of the heart of Linux: disks, memory, network and devices.",
+      "es": "Los hilos internos del corazón de Linux: discos, memoria, red y aparatos."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "systemd",
+    "name": {
+      "en": "System manager",
+      "es": "Encargado del sistema"
+    },
+    "category": "system",
+    "executables": [
+      "systemd",
+      "init",
+      "(sd-pam)"
+    ],
+    "what": {
+      "en": "The first thing to start on most Linux systems. It starts and watches everything else.",
+      "es": "Lo primero que arranca en la mayoría de los Linux. Enciende y vigila todo lo demás."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "systemd-services",
+    "name": {
+      "en": "Basic Linux services",
+      "es": "Servicios básicos de Linux"
+    },
+    "category": "system",
+    "executables": [
+      "systemd-*",
+      "(udev-worker)"
+    ],
+    "what": {
+      "en": "They keep the system log, the clock, the network, sessions and the devices you plug in.",
+      "es": "Llevan el diario del sistema, la hora, la red, las sesiones y los aparatos que enchufas."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "dbus",
+    "name": {
+      "en": "Messenger between programs",
+      "es": "Mensajero entre programas"
+    },
+    "category": "system",
+    "executables": [
+      "dbus-daemon",
+      "dbus-broker",
+      "dbus-broker-launch"
+    ],
+    "what": {
+      "en": "Lets programs send messages to each other.",
+      "es": "Permite que los programas se manden avisos entre ellos."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "networkmanager",
+    "name": {
+      "en": "Network manager",
+      "es": "Gestor de red"
+    },
+    "category": "system",
+    "executables": [
+      "NetworkManager",
+      "wpa_supplicant",
+      "ModemManager",
+      "iwd",
+      "dhclient",
+      "dhcpcd",
+      "nm-applet",
+      "dnsmasq"
+    ],
+    "what": {
+      "en": "Connects you to Wi-Fi, cable or mobile networks.",
+      "es": "Se encarga de conectarte al wifi, al cable o a una red móvil."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "cron",
+    "name": {
+      "en": "Scheduled tasks",
+      "es": "Tareas programadas"
+    },
+    "category": "system",
+    "executables": [
+      "cron",
+      "crond",
+      "atd",
+      "anacron"
+    ],
+    "what": {
+      "en": "Runs tasks at the time it is told.",
+      "es": "Ejecuta tareas a la hora que se le diga."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "sshd",
+    "name": {
+      "en": "SSH remote access",
+      "es": "Acceso remoto SSH"
+    },
+    "category": "system",
+    "executables": [
+      "sshd",
+      "sshd-session",
+      "sshd-auth"
+    ],
+    "what": {
+      "en": "Lets someone enter this computer from another one, through a console.",
+      "es": "Permite entrar a este equipo desde otro, por consola."
+    },
+    "if_closed": "feature",
+    "note": {
+      "en": "If you never connect to this computer from outside, you do not need it. If you are connected that way right now, closing it may lock you out.",
+      "es": "Si nunca entras a este equipo desde fuera, no lo necesitas. Si ahora mismo estás conectado así, cerrarlo puede dejarte fuera."
+    }
+  },
+  {
+    "id": "linux-display",
+    "name": {
+      "en": "Linux display",
+      "es": "Pantalla de Linux"
+    },
+    "category": "system",
+    "executables": [
+      "Xorg",
+      "X",
+      "Xwayland",
+      "weston"
+    ],
+    "what": {
+      "en": "Draws windows and reads the keyboard and mouse.",
+      "es": "Dibuja las ventanas y recoge el teclado y el ratón."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "gnome",
+    "name": {
+      "en": "GNOME desktop",
+      "es": "Escritorio GNOME"
+    },
+    "category": "system",
+    "executables": [
+      "gnome-shell",
+      "gnome-session*",
+      "gjs",
+      "gnome-software",
+      "gsd-*",
+      "gvfsd*",
+      "gdm*",
+      "gnome-keyring-daemon",
+      "goa-daemon",
+      "evolution-*"
+    ],
+    "what": {
+      "en": "The desktop: panels, menus, notifications and network folders.",
+      "es": "El escritorio: paneles, menús, avisos y carpetas de red."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "kde",
+    "name": {
+      "en": "KDE Plasma desktop",
+      "es": "Escritorio KDE Plasma"
+    },
+    "category": "system",
+    "executables": [
+      "plasmashell",
+      "kwin_x11",
+      "kwin_wayland",
+      "kded5",
+      "kded6",
+      "krunner",
+      "ksmserver",
+      "baloo_file",
+      "kdeconnectd",
+      "sddm"
+    ],
+    "what": {
+      "en": "The desktop: panels, menus, windows and search.",
+      "es": "El escritorio: paneles, menús, ventanas y buscador."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "tracker",
+    "name": {
+      "en": "File search",
+      "es": "Buscador de archivos"
+    },
+    "category": "system",
+    "executables": [
+      "tracker-miner-f*",
+      "localsearch*"
+    ],
+    "what": {
+      "en": "Keeps a list of your files so searches are fast.",
+      "es": "Hace una lista de tus archivos para que las búsquedas sean rápidas."
+    },
+    "if_closed": "returns"
+  },
+  {
+    "id": "linux-sound",
+    "name": {
+      "en": "Linux sound",
+      "es": "Sonido de Linux"
+    },
+    "category": "system",
+    "executables": [
+      "pipewire",
+      "pipewire-pulse",
+      "wireplumber",
+      "pulseaudio"
+    ],
+    "what": {
+      "en": "Shares sound between programs and speakers.",
+      "es": "Reparte el sonido entre los programas y los altavoces."
+    },
+    "if_closed": "returns"
+  },
+  {
+    "id": "snapd",
+    "name": {
+      "en": "Snap store",
+      "es": "Tienda Snap"
+    },
+    "category": "system",
+    "executables": [
+      "snapd"
+    ],
+    "what": {
+      "en": "Installs and updates Snap apps, common on Ubuntu.",
+      "es": "Instala y actualiza aplicaciones en formato Snap, típico de Ubuntu."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "linux-updates",
+    "name": {
+      "en": "Linux updates",
+      "es": "Actualizaciones de Linux"
+    },
+    "category": "system",
+    "executables": [
+      "unattended-upgr*",
+      "packagekitd",
+      "apt-get",
+      "apt",
+      "dpkg",
+      "dnf"
+    ],
+    "what": {
+      "en": "Looks for or installs security updates and programs.",
+      "es": "Busca o instala actualizaciones de seguridad y programas."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "cups",
+    "name": {
+      "en": "Printing",
+      "es": "Impresión"
+    },
+    "category": "system",
+    "executables": [
+      "cupsd",
+      "cups-browsed"
+    ],
+    "what": {
+      "en": "Finds printers and runs the print queue.",
+      "es": "Encuentra impresoras y lleva la cola de impresión."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "avahi",
+    "name": {
+      "en": "Device discovery",
+      "es": "Descubrimiento de aparatos"
+    },
+    "category": "system",
+    "executables": [
+      "avahi-daemon"
+    ],
+    "what": {
+      "en": "Finds printers and other devices on your network.",
+      "es": "Encuentra impresoras y otros aparatos de tu red."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "polkit",
+    "name": {
+      "en": "Administrator permissions",
+      "es": "Permisos de administrador"
+    },
+    "category": "system",
+    "executables": [
+      "polkitd",
+      "polkit-*"
+    ],
+    "what": {
+      "en": "Decides when you have to be asked for your password.",
+      "es": "Decide cuándo hay que pedirte la contraseña."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "rsyslog",
+    "name": {
+      "en": "System log",
+      "es": "Diario del sistema"
+    },
+    "category": "system",
+    "executables": [
+      "rsyslogd"
+    ],
+    "what": {
+      "en": "Writes to files what is happening on the computer.",
+      "es": "Guarda en archivos lo que va pasando en el equipo."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "agetty",
+    "name": {
+      "en": "Console sign-in",
+      "es": "Entrada por consola"
+    },
+    "category": "system",
+    "executables": [
+      "agetty",
+      "login"
+    ],
+    "what": {
+      "en": "Waits for someone to sign in on the text screen.",
+      "es": "Espera a que alguien inicie sesión en la pantalla de texto."
+    },
+    "if_closed": "returns"
+  }
+]

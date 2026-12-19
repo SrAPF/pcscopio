@@ -1,0 +1,2749 @@
+[
+  {
+    "names": [
+      "*"
+    ],
+    "what": {
+      "en": "Options that almost every command understands.",
+      "es": "Opciones que entienden casi todos los comandos."
+    },
+    "options": [
+      {
+        "names": [
+          "/?",
+          "/help"
+        ],
+        "runs": "nothing",
+        "what": {
+          "en": "Shows the instructions and does nothing else.",
+          "es": "Muestra las instrucciones y no hace nada más."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "dir",
+      "tree"
+    ],
+    "what": {
+      "en": "Lists what is in a folder.",
+      "es": "Muestra lo que hay en una carpeta."
+    },
+    "options": [
+      {
+        "names": [
+          "/s"
+        ],
+        "what": {
+          "en": "Includes the folders inside.",
+          "es": "Incluye las carpetas de dentro."
+        }
+      },
+      {
+        "names": [
+          "/a",
+          "/b",
+          "/w",
+          "/p",
+          "/o",
+          "/q",
+          "/f",
+          "/t",
+          "/x",
+          "/n"
+        ],
+        "what": {
+          "en": "Changes what it shows.",
+          "es": "Cambia lo que enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "cd",
+      "chdir",
+      "pushd",
+      "popd",
+      "cls",
+      "exit",
+      "pause",
+      "title",
+      "color",
+      "ver",
+      "vol",
+      "echo",
+      "timeout",
+      "goto",
+      "prompt",
+      "setlocal",
+      "endlocal",
+      "chcp"
+    ],
+    "what": {
+      "en": "A small helper that changes nothing on your computer.",
+      "es": "Una pequeña ayuda que no cambia nada en tu ordenador."
+    },
+    "options": [
+      {
+        "names": [
+          "/d",
+          "/b",
+          "/nobreak",
+          "/e"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      },
+      {
+        "names": [
+          "/t"
+        ],
+        "value": true,
+        "what": {
+          "en": "How long to wait.",
+          "es": "Cuánto espera."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "time"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Shows or changes the clock.",
+      "es": "Muestra o cambia el reloj."
+    },
+    "options": [
+      {
+        "names": [
+          "/t"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Only shows it.",
+          "es": "Solo lo muestra."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "mode"
+    ],
+    "words": 0,
+    "what": {
+      "en": "Shows or changes the settings of the console or of a port.",
+      "es": "Muestra o cambia los ajustes de la consola o de un puerto."
+    }
+  },
+  {
+    "names": [
+      "sort"
+    ],
+    "what": {
+      "en": "Puts lines in order.",
+      "es": "Ordena las líneas."
+    },
+    "options": [
+      {
+        "names": [
+          "/r",
+          "/unique"
+        ],
+        "what": {
+          "en": "The other way round, or without repeating.",
+          "es": "Al revés, o sin repetir."
+        }
+      },
+      {
+        "names": [
+          "/o",
+          "/output"
+        ],
+        "value": true,
+        "risk": "change",
+        "what": {
+          "en": "Saves it in this file.",
+          "es": "Lo guarda en este archivo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "for",
+      "if"
+    ],
+    "what": {
+      "en": "Repeats or chooses what comes next.",
+      "es": "Repite o elige lo que viene después."
+    },
+    "options": [
+      {
+        "names": [
+          "/f",
+          "/r",
+          "/l",
+          "/d",
+          "/i"
+        ],
+        "what": {
+          "en": "How to choose.",
+          "es": "Cómo elige."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "type",
+      "more",
+      "fc",
+      "comp"
+    ],
+    "what": {
+      "en": "Shows or compares what is inside files.",
+      "es": "Muestra o compara lo que hay dentro de los archivos."
+    },
+    "options": [
+      {
+        "names": [
+          "/a",
+          "/b",
+          "/c",
+          "/d",
+          "/l",
+          "/m",
+          "/n",
+          "/t",
+          "/w"
+        ],
+        "what": {
+          "en": "Changes how it compares or shows them.",
+          "es": "Cambia cómo los compara o los muestra."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "find",
+      "findstr"
+    ],
+    "what": {
+      "en": "Looks for a text and shows the lines that have it.",
+      "es": "Busca un texto y muestra las líneas donde aparece."
+    },
+    "options": [
+      {
+        "names": [
+          "/i",
+          "/s",
+          "/n",
+          "/v",
+          "/c",
+          "/m",
+          "/r",
+          "/l",
+          "/x",
+          "/b",
+          "/e",
+          "/p"
+        ],
+        "what": {
+          "en": "Changes how it searches.",
+          "es": "Cambia cómo busca."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "clip"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Copies what it receives, in place of what you had copied.",
+      "es": "Copia lo que recibe, en lugar de lo que tuvieras copiado."
+    }
+  },
+  {
+    "names": [
+      "hostname"
+    ],
+    "words": 0,
+    "what": {
+      "en": "Shows the name of this computer.",
+      "es": "Muestra el nombre de este ordenador."
+    }
+  },
+  {
+    "names": [
+      "arp"
+    ],
+    "what": {
+      "en": "Shows the devices this computer has talked to on your network.",
+      "es": "Muestra los aparatos de tu red con los que ha hablado este ordenador."
+    },
+    "options": [
+      {
+        "names": [
+          "-a",
+          "-g",
+          "-v"
+        ],
+        "what": {
+          "en": "Chooses what to show.",
+          "es": "Elige qué enseña."
+        }
+      },
+      {
+        "names": [
+          "-n"
+        ],
+        "value": true,
+        "what": {
+          "en": "Of this network card.",
+          "es": "De esta tarjeta de red."
+        }
+      },
+      {
+        "names": [
+          "-d",
+          "-s"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Deletes or adds one.",
+          "es": "Borra o añade uno."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "route"
+    ],
+    "what": {
+      "en": "Shows or changes the paths that the network uses.",
+      "es": "Muestra o cambia los caminos que usa la red."
+    },
+    "options": [
+      {
+        "names": [
+          "-4",
+          "-6",
+          "-n"
+        ],
+        "what": {
+          "en": "Chooses what to show.",
+          "es": "Elige qué enseña."
+        }
+      },
+      {
+        "names": [
+          "-p",
+          "-f"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Keeps the change after restarting, or clears them all.",
+          "es": "Mantiene el cambio al reiniciar, o los borra todos."
+        }
+      }
+    ],
+    "subcommands": [
+      {
+        "names": [
+          "print"
+        ],
+        "what": {
+          "en": "Shows them.",
+          "es": "Los muestra."
+        }
+      },
+      {
+        "names": [
+          "add",
+          "delete",
+          "del",
+          "change"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Changes them.",
+          "es": "Los cambia."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "ipconfig"
+    ],
+    "words": 0,
+    "what": {
+      "en": "Shows the network settings.",
+      "es": "Muestra la configuración de red."
+    },
+    "options": [
+      {
+        "names": [
+          "/all"
+        ],
+        "what": {
+          "en": "With every detail.",
+          "es": "Con todos los detalles."
+        }
+      },
+      {
+        "names": [
+          "/displaydns"
+        ],
+        "what": {
+          "en": "Shows the websites looked up recently.",
+          "es": "Muestra las páginas buscadas hace poco."
+        }
+      },
+      {
+        "names": [
+          "/flushdns",
+          "/registerdns"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Clears the list of websites looked up. Windows makes it again.",
+          "es": "Vacía la lista de páginas buscadas. Windows la vuelve a crear."
+        }
+      },
+      {
+        "names": [
+          "/release",
+          "/renew"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Drops or renews the network address. You may lose connection for a moment.",
+          "es": "Suelta o renueva la dirección de red. Puedes quedarte sin conexión un momento."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "tracert",
+      "pathping",
+      "nslookup"
+    ],
+    "signs": [
+      "asks"
+    ],
+    "what": {
+      "en": "Asks about an address on the internet.",
+      "es": "Pregunta por una dirección de internet."
+    },
+    "options": [
+      {
+        "names": [
+          "-d",
+          "-4",
+          "-6",
+          "-n"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      },
+      {
+        "names": [
+          "-h",
+          "-w"
+        ],
+        "value": true,
+        "what": {
+          "en": "How far or how long.",
+          "es": "Hasta dónde o cuánto tiempo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "where",
+      "whoami",
+      "systeminfo",
+      "driverquery",
+      "getmac",
+      "tasklist",
+      "netstat",
+      "query",
+      "quser",
+      "gpresult",
+      "openfiles",
+      "msinfo32",
+      "dxdiag",
+      "winver"
+    ],
+    "what": {
+      "en": "Shows information about the computer, the programs or the network.",
+      "es": "Muestra información del ordenador, los programas o la red."
+    },
+    "options": [
+      {
+        "names": [
+          "/all",
+          "/svc",
+          "/v",
+          "/r",
+          "-a",
+          "-n",
+          "-o",
+          "-b",
+          "-e",
+          "-p",
+          "-s",
+          "/groups",
+          "/priv",
+          "/user"
+        ],
+        "what": {
+          "en": "Chooses what to show.",
+          "es": "Elige qué enseña."
+        }
+      },
+      {
+        "names": [
+          "/fi",
+          "/fo",
+          "/s"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which ones or how to show them.",
+          "es": "Cuáles o cómo los enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "set",
+      "path"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes settings of this console. They are lost when you close it.",
+      "es": "Cambia ajustes de esta consola. Se pierden al cerrarla."
+    },
+    "options": [
+      {
+        "names": [
+          "/p",
+          "/a"
+        ],
+        "what": {
+          "en": "Asks for the value or calculates it.",
+          "es": "Pregunta el valor o lo calcula."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "setx"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes a setting of your user for good.",
+      "es": "Cambia para siempre un ajuste de tu usuario."
+    },
+    "options": [
+      {
+        "names": [
+          "/m"
+        ],
+        "signs": [
+          "admin"
+        ],
+        "what": {
+          "en": "For every user of the computer.",
+          "es": "Para todos los usuarios del ordenador."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "del",
+      "erase"
+    ],
+    "risk": "change",
+    "signs": [
+      "delete"
+    ],
+    "what": {
+      "en": "Deletes files. They don't go to the Recycle Bin.",
+      "es": "Borra archivos. No van a la papelera."
+    },
+    "options": [
+      {
+        "names": [
+          "/s"
+        ],
+        "signs": [
+          "delete_many"
+        ],
+        "what": {
+          "en": "In every folder inside too.",
+          "es": "También en todas las carpetas de dentro."
+        }
+      },
+      {
+        "names": [
+          "/q",
+          "/f",
+          "/p",
+          "/a"
+        ],
+        "what": {
+          "en": "Without asking, or which ones.",
+          "es": "Sin preguntar, o cuáles."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "rd",
+      "rmdir"
+    ],
+    "risk": "change",
+    "signs": [
+      "delete"
+    ],
+    "what": {
+      "en": "Deletes a folder.",
+      "es": "Borra una carpeta."
+    },
+    "options": [
+      {
+        "names": [
+          "/s"
+        ],
+        "signs": [
+          "delete_many"
+        ],
+        "what": {
+          "en": "With everything inside.",
+          "es": "Con todo lo que tiene dentro."
+        }
+      },
+      {
+        "names": [
+          "/q"
+        ],
+        "what": {
+          "en": "Without asking.",
+          "es": "Sin preguntar."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "copy",
+      "xcopy",
+      "robocopy",
+      "move",
+      "ren",
+      "rename",
+      "replace"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Copies, moves or renames files. It can replace others.",
+      "es": "Copia, mueve o cambia el nombre de archivos. Puede reemplazar otros."
+    },
+    "options": [
+      {
+        "names": [
+          "/y",
+          "/s",
+          "/e",
+          "/i",
+          "/h",
+          "/k",
+          "/r",
+          "/c",
+          "/d",
+          "/b",
+          "/z",
+          "/zb",
+          "/r:",
+          "/w",
+          "/mt",
+          "/np",
+          "/nfl",
+          "/ndl",
+          "/xo",
+          "/copyall",
+          "/copy"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      },
+      {
+        "names": [
+          "/xd",
+          "/xf"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to leave out.",
+          "es": "Qué deja fuera."
+        }
+      },
+      {
+        "names": [
+          "/mir",
+          "/purge"
+        ],
+        "signs": [
+          "delete_many"
+        ],
+        "what": {
+          "en": "Deletes in the destination what is not in the source.",
+          "es": "Borra en el destino lo que no esté en el origen."
+        }
+      },
+      {
+        "names": [
+          "/move"
+        ],
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Deletes the original after copying.",
+          "es": "Borra el original después de copiarlo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "md",
+      "mkdir",
+      "mklink"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Creates folders or links.",
+      "es": "Crea carpetas o enlaces."
+    },
+    "options": [
+      {
+        "names": [
+          "/d",
+          "/j",
+          "/h"
+        ],
+        "what": {
+          "en": "What kind of link.",
+          "es": "Qué tipo de enlace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "attrib"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes marks of a file, such as hidden or read-only.",
+      "es": "Cambia marcas de un archivo, como oculto o de solo lectura."
+    },
+    "options": [
+      {
+        "names": [
+          "+h",
+          "+s",
+          "+r",
+          "-h",
+          "-s",
+          "-r",
+          "+a",
+          "-a"
+        ],
+        "what": {
+          "en": "Puts or removes that mark (h is hidden, s is system, r is read-only).",
+          "es": "Pone o quita esa marca (h es oculto, s de sistema, r de solo lectura)."
+        }
+      },
+      {
+        "names": [
+          "/s",
+          "/d"
+        ],
+        "what": {
+          "en": "In the folders inside too.",
+          "es": "También en las carpetas de dentro."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "icacls",
+      "cacls",
+      "takeown"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes who can use a file or folder.",
+      "es": "Cambia quién puede usar un archivo o una carpeta."
+    },
+    "options": [
+      {
+        "names": [
+          "/f",
+          "/grant",
+          "/deny",
+          "/remove",
+          "/setowner"
+        ],
+        "value": true,
+        "what": {
+          "en": "What or to whom.",
+          "es": "Qué o a quién."
+        }
+      },
+      {
+        "names": [
+          "/t",
+          "/c",
+          "/q",
+          "/r",
+          "/a",
+          "/inheritance",
+          "/reset"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      },
+      {
+        "names": [
+          "/d"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to answer to its questions.",
+          "es": "Qué responde a sus preguntas."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "format"
+    ],
+    "risk": "change",
+    "signs": [
+      "wipe"
+    ],
+    "what": {
+      "en": "Erases a whole disk.",
+      "es": "Borra un disco entero."
+    },
+    "options": [
+      {
+        "names": [
+          "/fs",
+          "/q",
+          "/y",
+          "/v",
+          "/x",
+          "/p"
+        ],
+        "what": {
+          "en": "How to erase it.",
+          "es": "Cómo lo borra."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "diskpart"
+    ],
+    "risk": "change",
+    "signs": [
+      "wipe"
+    ],
+    "what": {
+      "en": "Divides and erases disks. A mistake loses everything.",
+      "es": "Divide y borra discos. Un error lo pierde todo."
+    },
+    "options": [
+      {
+        "names": [
+          "/s"
+        ],
+        "value": true,
+        "what": {
+          "en": "Follows the instructions in this file.",
+          "es": "Sigue las instrucciones de este archivo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "chkdsk"
+    ],
+    "what": {
+      "en": "Checks a disk for errors.",
+      "es": "Busca errores en un disco."
+    },
+    "options": [
+      {
+        "names": [
+          "/f",
+          "/r",
+          "/x",
+          "/b"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "And repairs them. Windows may ask to restart.",
+          "es": "Y los repara. Windows puede pedir reiniciar."
+        }
+      },
+      {
+        "names": [
+          "/scan",
+          "/spotfix"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "And repairs what it can while you keep using it.",
+          "es": "Y repara lo que puede mientras lo sigues usando."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "cipher"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Encrypts files or erases the free space for good.",
+      "es": "Cifra archivos o borra del todo el espacio libre."
+    },
+    "options": [
+      {
+        "names": [
+          "/w",
+          "/e",
+          "/d",
+          "/s"
+        ],
+        "what": {
+          "en": "What to do.",
+          "es": "Qué hace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "vssadmin",
+      "wbadmin"
+    ],
+    "what": {
+      "en": "Handles the backup copies of Windows.",
+      "es": "Maneja las copias de seguridad de Windows."
+    },
+    "subcommands": [
+      {
+        "names": [
+          "list",
+          "get"
+        ],
+        "what": {
+          "en": "Lists them.",
+          "es": "Las muestra."
+        }
+      },
+      {
+        "names": [
+          "delete",
+          "resize"
+        ],
+        "risk": "change",
+        "signs": [
+          "delete_backups"
+        ],
+        "what": {
+          "en": "Deletes them.",
+          "es": "Las borra."
+        },
+        "options": [
+          {
+            "names": [
+              "/all",
+              "/quiet",
+              "/for",
+              "/oldest"
+            ],
+            "what": {
+              "en": "Which ones and without asking.",
+              "es": "Cuáles y sin preguntar."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "names": [
+      "sfc"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Checks the Windows files and repairs the damaged ones.",
+      "es": "Comprueba los archivos de Windows y repara los dañados."
+    },
+    "options": [
+      {
+        "names": [
+          "/scannow"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Checks and repairs now.",
+          "es": "Comprueba y repara ahora."
+        }
+      },
+      {
+        "names": [
+          "/verifyonly"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Only checks.",
+          "es": "Solo comprueba."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "dism"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Repairs or changes pieces of Windows.",
+      "es": "Repara o cambia piezas de Windows."
+    },
+    "options": [
+      {
+        "names": [
+          "/online"
+        ],
+        "what": {
+          "en": "On the Windows you are using.",
+          "es": "En el Windows que estás usando."
+        }
+      },
+      {
+        "names": [
+          "/cleanup-image",
+          "/startcomponentcleanup",
+          "/resetbase",
+          "/norestart",
+          "/all",
+          "/quiet"
+        ],
+        "what": {
+          "en": "What to repair or clean.",
+          "es": "Qué repara o limpia."
+        }
+      },
+      {
+        "names": [
+          "/restorehealth"
+        ],
+        "what": {
+          "en": "Downloads good copies and repairs.",
+          "es": "Descarga copias buenas y repara."
+        }
+      },
+      {
+        "names": [
+          "/checkhealth",
+          "/scanhealth"
+        ],
+        "what": {
+          "en": "Looks for damage.",
+          "es": "Busca daños."
+        }
+      },
+      {
+        "names": [
+          "/enable-feature",
+          "/disable-feature",
+          "/featurename"
+        ],
+        "what": {
+          "en": "Adds or removes a feature.",
+          "es": "Pone o quita una característica."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "reg"
+    ],
+    "what": {
+      "en": "Handles the Registry, where Windows keeps its settings.",
+      "es": "Maneja el Registro, donde Windows guarda sus ajustes."
+    },
+    "subcommands": [
+      {
+        "names": [
+          "query",
+          "compare"
+        ],
+        "what": {
+          "en": "Shows it.",
+          "es": "Lo muestra."
+        },
+        "options": [
+          {
+            "names": [
+              "/v",
+              "/f"
+            ],
+            "value": true,
+            "what": {
+              "en": "What to look for.",
+              "es": "Qué busca."
+            }
+          },
+          {
+            "names": [
+              "/s"
+            ],
+            "what": {
+              "en": "With everything inside.",
+              "es": "Con todo lo de dentro."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "add",
+          "import",
+          "copy",
+          "restore",
+          "load"
+        ],
+        "risk": "change",
+        "signs": [
+          "registry"
+        ],
+        "what": {
+          "en": "Writes a setting.",
+          "es": "Escribe un ajuste."
+        },
+        "options": [
+          {
+            "names": [
+              "/v",
+              "/t",
+              "/d",
+              "/s"
+            ],
+            "value": true,
+            "what": {
+              "en": "Name, kind or value.",
+              "es": "Nombre, tipo o valor."
+            }
+          },
+          {
+            "names": [
+              "/ve",
+              "/f"
+            ],
+            "what": {
+              "en": "The default one, or without asking.",
+              "es": "El predeterminado, o sin preguntar."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "delete",
+          "unload"
+        ],
+        "risk": "change",
+        "signs": [
+          "registry",
+          "delete"
+        ],
+        "what": {
+          "en": "Deletes settings.",
+          "es": "Borra ajustes."
+        },
+        "options": [
+          {
+            "names": [
+              "/v"
+            ],
+            "value": true,
+            "what": {
+              "en": "Only this one.",
+              "es": "Solo este."
+            }
+          },
+          {
+            "names": [
+              "/f",
+              "/va",
+              "/ve"
+            ],
+            "what": {
+              "en": "Without asking, or all of them.",
+              "es": "Sin preguntar, o todos."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "export",
+          "save"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Saves a copy in a file.",
+          "es": "Guarda una copia en un archivo."
+        },
+        "options": [
+          {
+            "names": [
+              "/y"
+            ],
+            "what": {
+              "en": "Replacing the old one.",
+              "es": "Reemplazando la anterior."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "names": [
+      "regedit",
+      "regini"
+    ],
+    "risk": "change",
+    "signs": [
+      "registry"
+    ],
+    "what": {
+      "en": "Opens or changes the Registry, where Windows keeps its settings.",
+      "es": "Abre o cambia el Registro, donde Windows guarda sus ajustes."
+    },
+    "options": [
+      {
+        "names": [
+          "/s"
+        ],
+        "what": {
+          "en": "Without asking or telling you.",
+          "es": "Sin preguntar ni avisar."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "bcdedit",
+      "bootrec",
+      "bcdboot"
+    ],
+    "risk": "change",
+    "signs": [
+      "system_start"
+    ],
+    "what": {
+      "en": "Changes how Windows starts. A mistake can stop it from starting.",
+      "es": "Cambia cómo arranca Windows. Un error puede impedir que arranque."
+    },
+    "options": [
+      {
+        "names": [
+          "/set",
+          "/fixmbr",
+          "/fixboot",
+          "/rebuildbcd",
+          "/scanos",
+          "/deletevalue"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "What to change.",
+          "es": "Qué cambia."
+        }
+      },
+      {
+        "names": [
+          "/enum"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Only shows it.",
+          "es": "Solo lo muestra."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "net",
+      "net1"
+    ],
+    "what": {
+      "en": "Handles users, services and shared folders.",
+      "es": "Maneja usuarios, servicios y carpetas compartidas."
+    },
+    "subcommands": [
+      {
+        "names": [
+          "user",
+          "localgroup",
+          "group",
+          "accounts"
+        ],
+        "risk": "change",
+        "signs": [
+          "users"
+        ],
+        "what": {
+          "en": "Shows, creates or changes users.",
+          "es": "Muestra, crea o cambia usuarios."
+        },
+        "options": [
+          {
+            "names": [
+              "/add",
+              "/delete",
+              "/active",
+              "/domain"
+            ],
+            "what": {
+              "en": "What to do with them.",
+              "es": "Qué hace con ellos."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "start",
+          "stop",
+          "pause",
+          "continue"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Starts or stops a Windows service.",
+          "es": "Arranca o para un servicio de Windows."
+        },
+        "options": [
+          {
+            "names": [
+              "/y"
+            ],
+            "what": {
+              "en": "Without asking.",
+              "es": "Sin preguntar."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "use",
+          "share",
+          "session"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Connects or shares folders with other computers.",
+          "es": "Conecta o comparte carpetas con otros ordenadores."
+        },
+        "options": [
+          {
+            "names": [
+              "/delete",
+              "/persistent",
+              "/user",
+              "/grant",
+              "/y"
+            ],
+            "what": {
+              "en": "What to do with them.",
+              "es": "Qué hace con ellas."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "view",
+          "statistics",
+          "time",
+          "config",
+          "helpmsg"
+        ],
+        "what": {
+          "en": "Shows information.",
+          "es": "Muestra información."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "sc"
+    ],
+    "what": {
+      "en": "Handles the services, which are programs that work in the background.",
+      "es": "Maneja los servicios, que son programas que trabajan de fondo."
+    },
+    "subcommands": [
+      {
+        "names": [
+          "query",
+          "queryex",
+          "qc",
+          "qdescription",
+          "getdisplayname"
+        ],
+        "what": {
+          "en": "Shows how they are.",
+          "es": "Muestra cómo están."
+        }
+      },
+      {
+        "names": [
+          "start",
+          "stop",
+          "config",
+          "failure",
+          "pause",
+          "continue",
+          "description"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Changes them.",
+          "es": "Los cambia."
+        }
+      },
+      {
+        "names": [
+          "create"
+        ],
+        "risk": "change",
+        "signs": [
+          "persistence"
+        ],
+        "what": {
+          "en": "Creates a new one.",
+          "es": "Crea uno nuevo."
+        }
+      },
+      {
+        "names": [
+          "delete"
+        ],
+        "risk": "change",
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Deletes one.",
+          "es": "Borra uno."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "schtasks"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Handles the tasks that Windows runs on its own.",
+      "es": "Maneja las tareas que Windows ejecuta sola."
+    },
+    "options": [
+      {
+        "names": [
+          "/query"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Only lists them.",
+          "es": "Solo las muestra."
+        }
+      },
+      {
+        "names": [
+          "/create"
+        ],
+        "signs": [
+          "persistence"
+        ],
+        "what": {
+          "en": "Creates one.",
+          "es": "Crea una."
+        }
+      },
+      {
+        "names": [
+          "/delete"
+        ],
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Deletes one.",
+          "es": "Borra una."
+        }
+      },
+      {
+        "names": [
+          "/run",
+          "/end",
+          "/change",
+          "/enable",
+          "/disable"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Runs, stops or changes one.",
+          "es": "Ejecuta, para o cambia una."
+        }
+      },
+      {
+        "names": [
+          "/tn",
+          "/sc",
+          "/st",
+          "/sd",
+          "/mo",
+          "/d",
+          "/fo",
+          "/xml",
+          "/rl"
+        ],
+        "value": true,
+        "what": {
+          "en": "Name, time or details.",
+          "es": "Nombre, hora o detalles."
+        }
+      },
+      {
+        "names": [
+          "/ru",
+          "/rp"
+        ],
+        "value": true,
+        "what": {
+          "en": "With this user.",
+          "es": "Con este usuario."
+        }
+      },
+      {
+        "names": [
+          "/tr"
+        ],
+        "value": true,
+        "runs": "cmd",
+        "what": {
+          "en": "What it will run.",
+          "es": "Lo que ejecutará."
+        }
+      },
+      {
+        "names": [
+          "/f",
+          "/v",
+          "/i"
+        ],
+        "what": {
+          "en": "Without asking, or with details.",
+          "es": "Sin preguntar, o con detalles."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "taskkill",
+      "tskill"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Closes programs.",
+      "es": "Cierra programas."
+    },
+    "options": [
+      {
+        "names": [
+          "/im",
+          "/pid",
+          "/fi"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which one.",
+          "es": "Cuál."
+        }
+      },
+      {
+        "names": [
+          "/f",
+          "/t"
+        ],
+        "what": {
+          "en": "By force, or with those it opened.",
+          "es": "A la fuerza, o con los que abrió."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "shutdown"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Turns off or restarts the computer.",
+      "es": "Apaga o reinicia el ordenador."
+    },
+    "options": [
+      {
+        "names": [
+          "/s",
+          "/r",
+          "/l",
+          "/h",
+          "/a",
+          "/p",
+          "/f",
+          "/g",
+          "/o",
+          "/hybrid",
+          "/fw"
+        ],
+        "what": {
+          "en": "Turn off, restart, sign out or cancel.",
+          "es": "Apagar, reiniciar, cerrar sesión o cancelar."
+        }
+      },
+      {
+        "names": [
+          "/t",
+          "/c"
+        ],
+        "value": true,
+        "what": {
+          "en": "When, or which message.",
+          "es": "Cuándo, o qué mensaje."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "netsh"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes the network settings.",
+      "es": "Cambia la configuración de red."
+    },
+    "subcommands": [
+      {
+        "names": [
+          "winsock",
+          "int",
+          "interface",
+          "ip"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Network cards and addresses.",
+          "es": "Tarjetas de red y direcciones."
+        },
+        "subcommands": [
+          {
+            "names": [
+              "reset",
+              "set",
+              "add",
+              "delete",
+              "ip",
+              "ipv4",
+              "ipv6",
+              "tcp",
+              "portproxy"
+            ],
+            "risk": "change",
+            "what": {
+              "en": "Changes them, or leaves them as new. You may have to restart.",
+              "es": "Las cambia, o las deja como nuevas. Puede que tengas que reiniciar."
+            }
+          },
+          {
+            "names": [
+              "show"
+            ],
+            "risk": "look",
+            "what": {
+              "en": "Shows them.",
+              "es": "Las muestra."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "wlan"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "The Wi-Fi networks.",
+          "es": "Las redes wifi."
+        },
+        "subcommands": [
+          {
+            "names": [
+              "export"
+            ],
+            "risk": "change",
+            "what": {
+              "en": "Saves them in files. With key=clear, also their passwords.",
+              "es": "Las guarda en archivos. Con key=clear, también sus contraseñas."
+            }
+          },
+          {
+            "names": [
+              "show"
+            ],
+            "risk": "look",
+            "what": {
+              "en": "Shows them. With key=clear, also their passwords.",
+              "es": "Las muestra. Con key=clear, también sus contraseñas."
+            }
+          },
+          {
+            "names": [
+              "connect",
+              "disconnect",
+              "delete",
+              "add",
+              "set"
+            ],
+            "risk": "change",
+            "what": {
+              "en": "Changes them.",
+              "es": "Las cambia."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "advfirewall",
+          "firewall"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "The Windows firewall, which decides which connections get in.",
+          "es": "El cortafuegos de Windows, que decide qué conexiones entran."
+        },
+        "subcommands": [
+          {
+            "names": [
+              "show"
+            ],
+            "risk": "look",
+            "what": {
+              "en": "Shows it.",
+              "es": "Lo muestra."
+            }
+          },
+          {
+            "names": [
+              "set",
+              "add",
+              "delete",
+              "reset",
+              "firewall",
+              "import"
+            ],
+            "risk": "change",
+            "what": {
+              "en": "Changes it.",
+              "es": "Lo cambia."
+            },
+            "options": [
+              {
+                "names": [
+                  "/all"
+                ],
+                "what": {
+                  "en": "Everything.",
+                  "es": "Todo."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "names": [
+      "powercfg"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Shows or changes the power settings.",
+      "es": "Muestra o cambia los ajustes de energía."
+    },
+    "options": [
+      {
+        "names": [
+          "/batteryreport",
+          "/energy",
+          "/sleepstudy"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Saves a report in a file.",
+          "es": "Guarda un informe en un archivo."
+        }
+      },
+      {
+        "names": [
+          "/list",
+          "/l",
+          "/query",
+          "/a",
+          "/requests",
+          "/lastwake"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Only shows them.",
+          "es": "Solo los muestra."
+        }
+      },
+      {
+        "names": [
+          "/h",
+          "/hibernate",
+          "/change",
+          "/x",
+          "/setactive",
+          "/s",
+          "/duplicatescheme"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Changes them.",
+          "es": "Los cambia."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "gpupdate",
+      "w32tm",
+      "usoclient",
+      "wuauclt",
+      "wsreset",
+      "mstsc",
+      "control",
+      "msconfig",
+      "services.msc",
+      "devmgmt.msc",
+      "taskmgr",
+      "calc",
+      "notepad",
+      "mspaint",
+      "eventvwr",
+      "ncpa.cpl",
+      "appwiz.cpl",
+      "cleanmgr",
+      "explorer"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Opens or refreshes a part of Windows.",
+      "es": "Abre o actualiza una parte de Windows."
+    },
+    "options": [
+      {
+        "names": [
+          "/force",
+          "/resync",
+          "/sageset",
+          "/sagerun",
+          "/verylowdisk",
+          "/lowdisk"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "winget",
+      "choco",
+      "scoop"
+    ],
+    "what": {
+      "en": "Installs, updates and removes programs.",
+      "es": "Instala, actualiza y quita programas."
+    },
+    "subcommands": [
+      {
+        "names": [
+          "install",
+          "add"
+        ],
+        "risk": "change",
+        "signs": [
+          "install"
+        ],
+        "what": {
+          "en": "Installs these programs.",
+          "es": "Instala estos programas."
+        },
+        "options": [
+          {
+            "names": [
+              "-e",
+              "--exact",
+              "--silent",
+              "-h",
+              "-y",
+              "--accept-package-agreements",
+              "--accept-source-agreements",
+              "--force",
+              "--interactive"
+            ],
+            "what": {
+              "en": "How to install it, or accepting the conditions for you.",
+              "es": "Cómo lo instala, o aceptando las condiciones por ti."
+            }
+          },
+          {
+            "names": [
+              "--id",
+              "--source",
+              "-s",
+              "--version",
+              "-v",
+              "--scope",
+              "--name",
+              "--location"
+            ],
+            "value": true,
+            "what": {
+              "en": "Which one exactly.",
+              "es": "Cuál exactamente."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "upgrade",
+          "update"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Updates programs.",
+          "es": "Actualiza programas."
+        },
+        "options": [
+          {
+            "names": [
+              "--all",
+              "-r",
+              "--include-unknown",
+              "-h",
+              "--silent",
+              "-y",
+              "--accept-package-agreements",
+              "--accept-source-agreements",
+              "-e"
+            ],
+            "what": {
+              "en": "Which ones and how.",
+              "es": "Cuáles y cómo."
+            }
+          },
+          {
+            "names": [
+              "--id"
+            ],
+            "value": true,
+            "what": {
+              "en": "Which one exactly.",
+              "es": "Cuál exactamente."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "uninstall",
+          "remove"
+        ],
+        "risk": "change",
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Removes programs.",
+          "es": "Quita programas."
+        },
+        "options": [
+          {
+            "names": [
+              "-e",
+              "--silent",
+              "-h",
+              "-y",
+              "--purge"
+            ],
+            "what": {
+              "en": "How to do it.",
+              "es": "Cómo lo hace."
+            }
+          },
+          {
+            "names": [
+              "--id",
+              "--name"
+            ],
+            "value": true,
+            "what": {
+              "en": "Which one exactly.",
+              "es": "Cuál exactamente."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "source"
+        ],
+        "what": {
+          "en": "The stores that programs come from.",
+          "es": "Las tiendas de las que vienen los programas."
+        },
+        "subcommands": [
+          {
+            "names": [
+              "list"
+            ],
+            "what": {
+              "en": "Shows them.",
+              "es": "Las muestra."
+            }
+          },
+          {
+            "names": [
+              "add",
+              "remove",
+              "reset",
+              "update"
+            ],
+            "risk": "change",
+            "what": {
+              "en": "Changes them.",
+              "es": "Las cambia."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "export"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Saves the list of programs in a file.",
+          "es": "Guarda en un archivo la lista de programas."
+        }
+      },
+      {
+        "names": [
+          "list",
+          "search",
+          "show"
+        ],
+        "what": {
+          "en": "Shows information.",
+          "es": "Muestra información."
+        },
+        "options": [
+          {
+            "names": [
+              "-e",
+              "--exact"
+            ],
+            "what": {
+              "en": "Only that exact name.",
+              "es": "Solo ese nombre exacto."
+            }
+          },
+          {
+            "names": [
+              "--id",
+              "--source"
+            ],
+            "value": true,
+            "what": {
+              "en": "Which one.",
+              "es": "Cuál."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "names": [
+      "msiexec"
+    ],
+    "risk": "change",
+    "signs": [
+      "install"
+    ],
+    "what": {
+      "en": "Installs or removes a program.",
+      "es": "Instala o quita un programa."
+    },
+    "options": [
+      {
+        "names": [
+          "/i",
+          "/package"
+        ],
+        "value": true,
+        "what": {
+          "en": "Installs this one.",
+          "es": "Instala este."
+        }
+      },
+      {
+        "names": [
+          "/x",
+          "/uninstall"
+        ],
+        "value": true,
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Removes this one.",
+          "es": "Quita este."
+        }
+      },
+      {
+        "names": [
+          "/q",
+          "/qn",
+          "/qb",
+          "/quiet",
+          "/passive",
+          "/norestart"
+        ],
+        "what": {
+          "en": "Without asking or showing it.",
+          "es": "Sin preguntar ni enseñarlo."
+        }
+      },
+      {
+        "names": [
+          "/l",
+          "/l*v"
+        ],
+        "value": true,
+        "what": {
+          "en": "Writes down what it does in this file.",
+          "es": "Anota en este archivo lo que hace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "cmd",
+      "command.com"
+    ],
+    "runs": "text",
+    "what": {
+      "en": "Opens another Windows console.",
+      "es": "Abre otra consola de Windows."
+    },
+    "options": [
+      {
+        "names": [
+          "/c",
+          "/k",
+          "/r"
+        ],
+        "value": "rest",
+        "runs": "cmd",
+        "what": {
+          "en": "Runs this command.",
+          "es": "Ejecuta este comando."
+        }
+      },
+      {
+        "names": [
+          "/q",
+          "/d",
+          "/v",
+          "/v:on",
+          "/s",
+          "/min"
+        ],
+        "what": {
+          "en": "Changes how it opens.",
+          "es": "Cambia cómo se abre."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "powershell",
+      "pwsh"
+    ],
+    "runs": "file",
+    "what": {
+      "en": "Opens PowerShell, a powerful console, or runs a script in it.",
+      "es": "Abre PowerShell, una consola con mucho poder, o ejecuta un script en ella."
+    },
+    "options": [
+      {
+        "names": [
+          "-command",
+          "-c",
+          "/c",
+          "-com",
+          "-comm"
+        ],
+        "value": "rest",
+        "runs": "powershell",
+        "what": {
+          "en": "Runs this command.",
+          "es": "Ejecuta este comando."
+        }
+      },
+      {
+        "names": [
+          "-file",
+          "-f"
+        ],
+        "value": true,
+        "risk": "change",
+        "signs": [
+          "local"
+        ],
+        "what": {
+          "en": "Runs this script.",
+          "es": "Ejecuta este script."
+        }
+      },
+      {
+        "names": [
+          "-encodedcommand",
+          "-e",
+          "-ec",
+          "-en",
+          "-enc",
+          "-enco",
+          "-encod",
+          "-encode",
+          "-encoded",
+          "/e",
+          "/enc",
+          "/encodedcommand"
+        ],
+        "value": true,
+        "runs": "encoded",
+        "what": {
+          "en": "Runs a command written in code, so that it can't be read at a glance.",
+          "es": "Ejecuta un comando escrito en clave, para que no se lea a simple vista."
+        }
+      },
+      {
+        "names": [
+          "-executionpolicy",
+          "-ep",
+          "-ex",
+          "-exec",
+          "-exe"
+        ],
+        "value": true,
+        "only_with": [
+          "bypass",
+          "unrestricted",
+          "b",
+          "by",
+          "byp",
+          "u",
+          "unr"
+        ],
+        "signs": [
+          "bypass"
+        ],
+        "what": {
+          "en": "Changes the protection that stops unknown scripts.",
+          "es": "Cambia la protección que frena los scripts desconocidos."
+        }
+      },
+      {
+        "names": [
+          "-windowstyle",
+          "-w",
+          "-wi",
+          "-win",
+          "-window"
+        ],
+        "value": true,
+        "only_with": [
+          "hidden",
+          "hid",
+          "h",
+          "hi",
+          "1"
+        ],
+        "signs": [
+          "hidden_window"
+        ],
+        "what": {
+          "en": "How the window looks. “Hidden” means you won't see it.",
+          "es": "Cómo se ve la ventana. «Hidden» significa que no la verás."
+        }
+      },
+      {
+        "names": [
+          "-noprofile",
+          "-nop",
+          "-noexit",
+          "-noe",
+          "-nologo",
+          "-nol",
+          "-noninteractive",
+          "-noni",
+          "-sta",
+          "-mta"
+        ],
+        "what": {
+          "en": "Changes how it opens.",
+          "es": "Cambia cómo se abre."
+        }
+      },
+      {
+        "names": [
+          "-version",
+          "-v"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which version.",
+          "es": "Qué versión."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "start"
+    ],
+    "runs": "rest",
+    "what": {
+      "en": "Opens a program, a file or a web page in another window.",
+      "es": "Abre en otra ventana un programa, un archivo o una página web."
+    },
+    "options": [
+      {
+        "names": [
+          "/min",
+          "/b",
+          "/wait",
+          "/max",
+          "/w",
+          "/high",
+          "/normal"
+        ],
+        "what": {
+          "en": "How to open it.",
+          "es": "Cómo lo abre."
+        }
+      },
+      {
+        "names": [
+          "/d"
+        ],
+        "value": true,
+        "what": {
+          "en": "In this folder.",
+          "es": "En esta carpeta."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "call"
+    ],
+    "runs": "rest",
+    "what": {
+      "en": "Runs another command or script.",
+      "es": "Ejecuta otro comando o script."
+    }
+  },
+  {
+    "names": [
+      "runas"
+    ],
+    "runs": "rest",
+    "signs": [
+      "admin"
+    ],
+    "what": {
+      "en": "Runs a program as another user, normally the administrator.",
+      "es": "Ejecuta un programa como otro usuario, normalmente el administrador."
+    },
+    "options": [
+      {
+        "names": [
+          "/user",
+          "/savecred",
+          "/noprofile",
+          "/env",
+          "/netonly"
+        ],
+        "what": {
+          "en": "As which user.",
+          "es": "Como qué usuario."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "wsl"
+    ],
+    "runs": "linux",
+    "what": {
+      "en": "Uses the Linux that is inside Windows.",
+      "es": "Usa el Linux que hay dentro de Windows."
+    },
+    "options": [
+      {
+        "names": [
+          "--install",
+          "--update",
+          "--shutdown",
+          "--unregister",
+          "--set-default-version",
+          "--set-version",
+          "--import",
+          "--export"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Installs or changes it.",
+          "es": "Lo instala o lo cambia."
+        }
+      },
+      {
+        "names": [
+          "-l",
+          "--list",
+          "-v",
+          "--status",
+          "-o",
+          "--online"
+        ],
+        "what": {
+          "en": "Shows how it is.",
+          "es": "Muestra cómo está."
+        }
+      },
+      {
+        "names": [
+          "-d",
+          "-u"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which one or with which user.",
+          "es": "Cuál o con qué usuario."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "mshta"
+    ],
+    "risk": "change",
+    "signs": [
+      "hidden_page"
+    ],
+    "what": {
+      "en": "Runs a web page with the same power as a program. Today almost only scams use it.",
+      "es": "Ejecuta una página web con el mismo poder que un programa. Hoy casi solo la usan las estafas."
+    }
+  },
+  {
+    "names": [
+      "rundll32",
+      "regsvr32",
+      "wscript",
+      "cscript",
+      "wmic",
+      "installutil",
+      "msbuild",
+      "forfiles",
+      "odbcconf",
+      "cmstp"
+    ],
+    "risk": "change",
+    "signs": [
+      "code"
+    ],
+    "what": {
+      "en": "Runs pieces of programs. It has honest uses, but it is also used to hide what is done.",
+      "es": "Ejecuta piezas de programas. Tiene usos honrados, pero también sirve para esconder lo que se hace."
+    }
+  },
+  {
+    "names": [
+      "certutil"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Handles certificates. It can also download and convert files.",
+      "es": "Maneja certificados. También puede descargar y convertir archivos."
+    },
+    "options": [
+      {
+        "names": [
+          "-urlcache",
+          "-split",
+          "/urlcache",
+          "/split"
+        ],
+        "signs": [
+          "download"
+        ],
+        "what": {
+          "en": "Downloads from the internet.",
+          "es": "Descarga de internet."
+        }
+      },
+      {
+        "names": [
+          "-f",
+          "/f"
+        ],
+        "what": {
+          "en": "Even if it already exists.",
+          "es": "Aunque ya exista."
+        }
+      },
+      {
+        "names": [
+          "-hashfile"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Works out the fingerprint of a file.",
+          "es": "Calcula la huella de un archivo."
+        }
+      },
+      {
+        "names": [
+          "-decode",
+          "-decodehex",
+          "/decode"
+        ],
+        "signs": [
+          "decode_file"
+        ],
+        "what": {
+          "en": "Turns a file written in code into the original.",
+          "es": "Convierte un archivo escrito en clave en el original."
+        }
+      },
+      {
+        "names": [
+          "-encode"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Writes a file in code.",
+          "es": "Escribe un archivo en clave."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "bitsadmin"
+    ],
+    "risk": "change",
+    "signs": [
+      "download"
+    ],
+    "what": {
+      "en": "Downloads files in the background.",
+      "es": "Descarga archivos de fondo."
+    },
+    "options": [
+      {
+        "names": [
+          "/transfer",
+          "/download",
+          "/priority",
+          "/create",
+          "/addfile",
+          "/resume",
+          "/complete"
+        ],
+        "what": {
+          "en": "How to download.",
+          "es": "Cómo descarga."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "manage-bde"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Handles the encryption of a disk (BitLocker).",
+      "es": "Maneja el cifrado de un disco (BitLocker)."
+    },
+    "options": [
+      {
+        "names": [
+          "-status"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Shows how it is.",
+          "es": "Muestra cómo está."
+        }
+      },
+      {
+        "names": [
+          "-off"
+        ],
+        "signs": [
+          "security_off"
+        ],
+        "what": {
+          "en": "Removes it.",
+          "es": "Lo quita."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "slmgr",
+      "slmgr.vbs"
+    ],
+    "risk": "change",
+    "signs": [
+      "activation"
+    ],
+    "what": {
+      "en": "Changes the Windows licence.",
+      "es": "Cambia la licencia de Windows."
+    },
+    "options": [
+      {
+        "names": [
+          "/ipk",
+          "/skms",
+          "/ato",
+          "/upk",
+          "/rearm"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Puts a key or activates it.",
+          "es": "Pone una clave o la activa."
+        }
+      },
+      {
+        "names": [
+          "/xpr",
+          "/dlv",
+          "/dli"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Only shows it.",
+          "es": "Solo la muestra."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "nvidia",
+    "name": {
+      "en": "NVIDIA graphics card",
+      "es": "Tarjeta gráfica NVIDIA"
+    },
+    "category": "hardware",
+    "executables": [
+      "nvcontainer.exe",
+      "NVDisplay.Container.exe",
+      "NVIDIA Overlay.exe",
+      "NVIDIA App.exe",
+      "NVIDIA Share.exe",
+      "NVIDIA Web Helper.exe",
+      "nvsphelper64.exe",
+      "nvidia-persistenced"
+    ],
+    "what": {
+      "en": "Programs that come with your graphics card: settings, updates and game recording.",
+      "es": "Programas que acompañan a tu tarjeta gráfica: ajustes, actualizaciones y grabación de juegos."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "amd",
+    "name": {
+      "en": "AMD graphics",
+      "es": "Gráfica AMD"
+    },
+    "category": "hardware",
+    "executables": [
+      "atiesrxx.exe",
+      "atieclxx.exe",
+      "amdfendrsr.exe",
+      "RadeonSoftware.exe",
+      "AMDRSServ.exe",
+      "cncmd.exe"
+    ],
+    "what": {
+      "en": "Programs that come with your AMD graphics.",
+      "es": "Programas que acompañan a tu gráfica AMD."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "intel",
+    "name": {
+      "en": "Intel components",
+      "es": "Componentes Intel"
+    },
+    "category": "hardware",
+    "executables": [
+      "igfxEM.exe",
+      "igfxCUIService.exe",
+      "IntelCpHDCPSvc.exe",
+      "IntelCpHeciSvc.exe",
+      "RstMwService.exe",
+      "jhi_service.exe",
+      "esif_uf.exe"
+    ],
+    "what": {
+      "en": "They help Intel graphics, disks or power control.",
+      "es": "Ayudan a los gráficos, los discos o el control de energía de Intel."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "realtek",
+    "name": {
+      "en": "Realtek sound",
+      "es": "Sonido Realtek"
+    },
+    "category": "hardware",
+    "executables": [
+      "RtkAudUService64.exe",
+      "RtkNGUI64.exe",
+      "RAVCpl64.exe",
+      "RtkAudioService64.exe"
+    ],
+    "what": {
+      "en": "Goes with your sound card. For example, it notices when you plug in headphones.",
+      "es": "Acompaña a la tarjeta de sonido. Detecta, por ejemplo, cuándo enchufas unos auriculares."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "nahimic",
+    "name": {
+      "en": "Nahimic sound effects",
+      "es": "Efectos de sonido Nahimic"
+    },
+    "category": "hardware",
+    "executables": [
+      "NahimicService.exe",
+      "NahimicAPO4Volume.exe",
+      "NhNotifSys.exe",
+      "NahimicSvc64.exe",
+      "NahimicSvc32.exe"
+    ],
+    "what": {
+      "en": "Adds sound effects. It comes with many gaming laptops.",
+      "es": "Añade efectos de sonido. Viene instalado en muchos portátiles de juegos."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "lenovo",
+    "name": {
+      "en": "Lenovo utilities",
+      "es": "Utilidades Lenovo"
+    },
+    "category": "hardware",
+    "executables": [
+      "Lenovo.Modern.ImController.exe",
+      "LenovoUtilityService.exe",
+      "LenovoVantage*",
+      "VantageBridgePlugin.exe",
+      "FnHotkeyUtility.exe",
+      "FnHotkeyCapsLKNumLK.exe"
+    ],
+    "what": {
+      "en": "Special keys, settings and updates for your Lenovo computer.",
+      "es": "Las teclas especiales, los ajustes y las actualizaciones de tu equipo Lenovo."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "hp",
+    "name": {
+      "en": "HP utilities",
+      "es": "Utilidades HP"
+    },
+    "category": "hardware",
+    "executables": [
+      "HPPrintScanDoctorService.exe",
+      "HPAccessoryCenter.exe",
+      "HPSupportSolutionsFrameworkService.exe",
+      "HP.*"
+    ],
+    "what": {
+      "en": "HP programs for its computers, printers or accessories.",
+      "es": "Programas de HP para su ordenador, impresora o accesorios."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "asus",
+    "name": {
+      "en": "ASUS utilities",
+      "es": "Utilidades ASUS"
+    },
+    "category": "hardware",
+    "executables": [
+      "ArmouryCrate*",
+      "AsusCertService.exe",
+      "asus_framework.exe",
+      "AsusOptimization.exe"
+    ],
+    "what": {
+      "en": "Lights, fans and settings for ASUS computers.",
+      "es": "Luces, ventiladores y ajustes de los equipos ASUS."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "logitech",
+    "name": {
+      "en": "Logitech",
+      "es": "Logitech"
+    },
+    "category": "hardware",
+    "executables": [
+      "LogiOptions*",
+      "lghub*",
+      "LCore.exe"
+    ],
+    "what": {
+      "en": "Settings for your Logitech mouse, keyboard or headset.",
+      "es": "Ajustes de tu ratón, teclado o auriculares Logitech."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "epson",
+    "name": {
+      "en": "Epson scanner",
+      "es": "Escáner Epson"
+    },
+    "category": "hardware",
+    "executables": [
+      "escsvc64.exe",
+      "escsvc.exe",
+      "E_YAT*"
+    ],
+    "what": {
+      "en": "Lets you use the scanner of an Epson printer.",
+      "es": "Permite usar el escáner de una impresora Epson."
+    },
+    "if_closed": "feature"
+  }
+]

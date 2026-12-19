@@ -1,0 +1,138 @@
+[
+  {
+    "id": "spotify",
+    "name": {
+      "en": "Spotify",
+      "es": "Spotify"
+    },
+    "category": "entertainment",
+    "executables": [
+      "Spotify.exe",
+      "spotify"
+    ],
+    "what": {
+      "en": "Music and podcasts over the internet.",
+      "es": "Música y pódcast por internet."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "vlc",
+    "name": {
+      "en": "VLC",
+      "es": "VLC"
+    },
+    "category": "entertainment",
+    "executables": [
+      "vlc.exe",
+      "vlc"
+    ],
+    "what": {
+      "en": "Video and music player.",
+      "es": "Reproductor de vídeo y música."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "obs",
+    "name": {
+      "en": "OBS Studio",
+      "es": "OBS Studio"
+    },
+    "category": "entertainment",
+    "executables": [
+      "obs64.exe",
+      "obs"
+    ],
+    "what": {
+      "en": "Records or broadcasts what happens on your screen.",
+      "es": "Graba o emite en directo lo que pasa en tu pantalla."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "steam",
+    "name": {
+      "en": "Steam",
+      "es": "Steam"
+    },
+    "category": "entertainment",
+    "executables": [
+      "steam.exe",
+      "steamwebhelper.exe",
+      "steam",
+      "steamwebhelper",
+      "SteamService.exe"
+    ],
+    "what": {
+      "en": "Game store and library. It may download updates in the background.",
+      "es": "Tienda y biblioteca de juegos. Puede descargar actualizaciones por detrás."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "epic",
+    "name": {
+      "en": "Epic Games",
+      "es": "Epic Games"
+    },
+    "category": "entertainment",
+    "executables": [
+      "EpicGamesLauncher.exe",
+      "EpicWebHelper.exe"
+    ],
+    "what": {
+      "en": "Game store and library.",
+      "es": "Tienda y biblioteca de juegos."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "battlenet",
+    "name": {
+      "en": "Battle.net",
+      "es": "Battle.net"
+    },
+    "category": "entertainment",
+    "executables": [
+      "Battle.net.exe"
+    ],
+    "what": {
+      "en": "Blizzard's games.",
+      "es": "Los juegos de Blizzard."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "gimp",
+    "name": {
+      "en": "GIMP",
+      "es": "GIMP"
+    },
+    "category": "entertainment",
+    "executables": [
+      "gimp*"
+    ],
+    "what": {
+      "en": "A free image editor.",
+      "es": "Un editor de imágenes gratuito."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "photoshop",
+    "name": {
+      "en": "Adobe Photoshop",
+      "es": "Adobe Photoshop"
+    },
+    "category": "entertainment",
+    "executables": [
+      "Photoshop.exe"
+    ],
+    "what": {
+      "en": "An image editor.",
+      "es": "Un editor de imágenes."
+    },
+    "if_closed": "save"
+  }
+]

@@ -1,0 +1,854 @@
+[
+  {
+    "id": "security-icon",
+    "name": {
+      "en": "Windows Security icon",
+      "es": "Icono de Seguridad de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "SecurityHealthSystray.exe"
+    ],
+    "what": {
+      "en": "The shield next to the clock. The antivirus protects you just the same without it.",
+      "es": "El escudo que hay junto al reloj. El antivirus te protege igual sin él."
+    },
+    "if_off": "spare"
+  },
+  {
+    "id": "google-updater",
+    "name": {
+      "en": "Google updater",
+      "es": "Actualizador de Google"
+    },
+    "category": "utilities",
+    "executables": [
+      "GoogleUpdate.exe",
+      "GoogleUpdateTaskMachine*"
+    ],
+    "commands": [
+      "*/google/googleupdater/*",
+      "*/google/update/*"
+    ],
+    "what": {
+      "en": "Looks for new versions of Chrome and other Google programs and installs them.",
+      "es": "Busca versiones nuevas de Chrome y otros programas de Google y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "chrome-helper",
+    "name": {
+      "en": "Chrome suggestions",
+      "es": "Sugerencias de Chrome"
+    },
+    "category": "browser",
+    "executables": [
+      "platform_experience_helper.exe"
+    ],
+    "what": {
+      "en": "Chrome uses it to suggest things in Windows, such as setting it as your browser, and to measure how it is used.",
+      "es": "Chrome lo usa para sugerirte cosas en Windows, como ponerlo de navegador, y para medir su uso."
+    },
+    "if_off": "spare"
+  },
+  {
+    "id": "edge-updater",
+    "name": {
+      "en": "Edge updater",
+      "es": "Actualizador de Edge"
+    },
+    "category": "utilities",
+    "executables": [
+      "MicrosoftEdgeUpdate.exe"
+    ],
+    "what": {
+      "en": "Looks for new versions of Edge and installs them.",
+      "es": "Busca versiones nuevas de Edge y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "brave-updater",
+    "name": {
+      "en": "Brave updater",
+      "es": "Actualizador de Brave"
+    },
+    "category": "utilities",
+    "executables": [
+      "BraveUpdate.exe",
+      "BraveUpdater.exe"
+    ],
+    "commands": [
+      "*/bravesoftware/update/*"
+    ],
+    "what": {
+      "en": "Looks for new versions of Brave and installs them.",
+      "es": "Busca versiones nuevas de Brave y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "opera-updater",
+    "name": {
+      "en": "Opera updater",
+      "es": "Actualizador de Opera"
+    },
+    "category": "utilities",
+    "executables": [
+      "opera_autoupdate.exe"
+    ],
+    "commands": [
+      "*/opera*launcher.exe *--scheduledautoupdate*"
+    ],
+    "what": {
+      "en": "Looks for new versions of Opera and installs them.",
+      "es": "Busca versiones nuevas de Opera y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "comet-updater",
+    "name": {
+      "en": "Comet updater",
+      "es": "Actualizador de Comet"
+    },
+    "category": "utilities",
+    "commands": [
+      "*/perplexity/cometupdater/*"
+    ],
+    "what": {
+      "en": "Looks for new versions of Comet and installs them.",
+      "es": "Busca versiones nuevas de Comet y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "firefox-updater",
+    "name": {
+      "en": "Firefox updater",
+      "es": "Actualizador de Firefox"
+    },
+    "category": "utilities",
+    "executables": [
+      "maintenanceservice.exe"
+    ],
+    "commands": [
+      "*firefox* backgroundupdate"
+    ],
+    "what": {
+      "en": "Looks for new versions of Firefox and installs them.",
+      "es": "Busca versiones nuevas de Firefox y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "firefox-default",
+    "name": {
+      "en": "Firefox's default browser check",
+      "es": "Comprobación de navegador de Firefox"
+    },
+    "category": "browser",
+    "executables": [
+      "default-browser-agent.exe"
+    ],
+    "what": {
+      "en": "Checks whether Firefox is still your main browser and tells Mozilla.",
+      "es": "Comprueba si Firefox sigue siendo tu navegador principal y se lo cuenta a Mozilla."
+    },
+    "if_off": "spare"
+  },
+  {
+    "id": "adobe-updater",
+    "name": {
+      "en": "Adobe updater",
+      "es": "Actualizador de Adobe"
+    },
+    "category": "utilities",
+    "executables": [
+      "armsvc.exe",
+      "AdobeARM.exe",
+      "AdobeARMHelper.exe",
+      "AGSService.exe",
+      "AGMService.exe"
+    ],
+    "what": {
+      "en": "Looks for new versions of Adobe Acrobat and other Adobe programs and installs them.",
+      "es": "Busca versiones nuevas de Adobe Acrobat y otros programas de Adobe y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "adobe-helpers",
+    "name": {
+      "en": "Adobe Creative Cloud",
+      "es": "Adobe Creative Cloud"
+    },
+    "category": "work",
+    "executables": [
+      "CCXProcess.exe",
+      "Creative Cloud.exe",
+      "Creative Cloud Helper.exe",
+      "CoreSync.exe",
+      "Adobe Desktop Service.exe",
+      "AdobeUpdateService.exe"
+    ],
+    "what": {
+      "en": "Keeps Adobe's programs, fonts and files ready in the background.",
+      "es": "Tiene preparados en segundo plano los programas, las fuentes y los archivos de Adobe."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "acrobat-sync",
+    "name": {
+      "en": "Acrobat shared reviews",
+      "es": "Revisiones compartidas de Acrobat"
+    },
+    "category": "work",
+    "executables": [
+      "AdobeCollabSync.exe"
+    ],
+    "what": {
+      "en": "Keeps up to date the PDF files that you review together with other people.",
+      "es": "Mantiene al día los PDF que revisas junto con otras personas."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "java-updater",
+    "name": {
+      "en": "Java updater",
+      "es": "Actualizador de Java"
+    },
+    "category": "utilities",
+    "executables": [
+      "jusched.exe",
+      "jucheck.exe"
+    ],
+    "what": {
+      "en": "Looks for new versions of Java and installs them.",
+      "es": "Busca versiones nuevas de Java y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "onedrive-updater",
+    "name": {
+      "en": "OneDrive updater",
+      "es": "Actualizador de OneDrive"
+    },
+    "category": "utilities",
+    "executables": [
+      "OneDriveStandaloneUpdater.exe",
+      "OneDriveLauncher.exe"
+    ],
+    "what": {
+      "en": "Looks for new versions of OneDrive and installs them.",
+      "es": "Busca versiones nuevas de OneDrive y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "dropbox-updater",
+    "name": {
+      "en": "Dropbox updater",
+      "es": "Actualizador de Dropbox"
+    },
+    "category": "utilities",
+    "executables": [
+      "DropboxUpdate.exe",
+      "DropboxUpdater.exe"
+    ],
+    "what": {
+      "en": "Looks for new versions of Dropbox and installs them.",
+      "es": "Busca versiones nuevas de Dropbox y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "pdf-xchange-updater",
+    "name": {
+      "en": "PDF-XChange updater",
+      "es": "Actualizador de PDF-XChange"
+    },
+    "category": "utilities",
+    "executables": [
+      "PXCUpdater.exe"
+    ],
+    "what": {
+      "en": "Looks for new versions of PDF-XChange and installs them.",
+      "es": "Busca versiones nuevas de PDF-XChange y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "zoom-updater",
+    "name": {
+      "en": "Zoom updater",
+      "es": "Actualizador de Zoom"
+    },
+    "category": "utilities",
+    "executables": [
+      "CptService.exe",
+      "ZoomUpdater.exe"
+    ],
+    "what": {
+      "en": "Looks for new versions of Zoom and installs them.",
+      "es": "Busca versiones nuevas de Zoom y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "winget-updater",
+    "name": {
+      "en": "App Installer updater",
+      "es": "Actualizador de App Installer"
+    },
+    "category": "utilities",
+    "executables": [
+      "WinGetUI.exe",
+      "UniGetUI.exe"
+    ],
+    "what": {
+      "en": "Looks for new versions of your programs and installs them.",
+      "es": "Busca versiones nuevas de tus programas y las instala."
+    },
+    "if_off": "updates"
+  },
+  {
+    "id": "ubisoft",
+    "name": {
+      "en": "Ubisoft Connect",
+      "es": "Ubisoft Connect"
+    },
+    "category": "entertainment",
+    "executables": [
+      "upc.exe",
+      "UbisoftConnect.exe",
+      "UplayWebCore.exe"
+    ],
+    "what": {
+      "en": "Ubisoft's store and game library.",
+      "es": "La tienda y biblioteca de juegos de Ubisoft."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "ea",
+    "name": {
+      "en": "EA app",
+      "es": "EA app"
+    },
+    "category": "entertainment",
+    "executables": [
+      "EADesktop.exe",
+      "EABackgroundService.exe",
+      "EALauncher.exe",
+      "Origin.exe"
+    ],
+    "what": {
+      "en": "EA's store and game library.",
+      "es": "La tienda y biblioteca de juegos de EA."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "gog",
+    "name": {
+      "en": "GOG Galaxy",
+      "es": "GOG Galaxy"
+    },
+    "category": "entertainment",
+    "executables": [
+      "GalaxyClient.exe",
+      "GalaxyCommunication.exe"
+    ],
+    "what": {
+      "en": "GOG's store and game library.",
+      "es": "La tienda y biblioteca de juegos de GOG."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "riot",
+    "name": {
+      "en": "Riot Games",
+      "es": "Riot Games"
+    },
+    "category": "entertainment",
+    "executables": [
+      "RiotClientServices.exe",
+      "RiotClientUx.exe"
+    ],
+    "what": {
+      "en": "Opens Riot's games, such as League of Legends and Valorant.",
+      "es": "Abre los juegos de Riot, como League of Legends y Valorant."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "anticheat",
+    "name": {
+      "en": "Anti-cheat",
+      "es": "Antitrampas"
+    },
+    "category": "entertainment",
+    "executables": [
+      "vgc.exe",
+      "vgtray.exe",
+      "EasyAntiCheat*",
+      "BEService*"
+    ],
+    "what": {
+      "en": "Watches for cheating in games. Some games won't open without it.",
+      "es": "Vigila que no se hagan trampas en los juegos. Algunos no se abren sin él."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "parsec",
+    "name": {
+      "en": "Parsec",
+      "es": "Parsec"
+    },
+    "category": "utilities",
+    "executables": [
+      "parsecd.exe",
+      "pservice.exe"
+    ],
+    "what": {
+      "en": "Lets you use this computer from another one, mostly to play games.",
+      "es": "Permite usar este ordenador desde otro, sobre todo para jugar."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "zerotier",
+    "name": {
+      "en": "ZeroTier",
+      "es": "ZeroTier"
+    },
+    "category": "utilities",
+    "executables": [
+      "zerotier_desktop_ui.exe",
+      "zerotier-one*"
+    ],
+    "what": {
+      "en": "Joins several devices in a private network, as if they were in the same house.",
+      "es": "Une varios dispositivos en una red privada, como si estuvieran en la misma casa."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "vpn",
+    "name": {
+      "en": "VPN",
+      "es": "VPN"
+    },
+    "category": "utilities",
+    "executables": [
+      "openvpn*",
+      "wireguard*",
+      "NordVPN*",
+      "nordvpn-service.exe",
+      "ProtonVPN*",
+      "ExpressVPN*",
+      "Surfshark*",
+      "vpnagent.exe"
+    ],
+    "what": {
+      "en": "Connects you to the internet through a private tunnel.",
+      "es": "Te conecta a internet a través de un túnel privado."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "splashtop",
+    "name": {
+      "en": "Splashtop",
+      "es": "Splashtop"
+    },
+    "category": "utilities",
+    "executables": [
+      "Splashtop*",
+      "SRService.exe"
+    ],
+    "commands": [
+      "*/splashtop/*"
+    ],
+    "what": {
+      "en": "Uses a tablet or a phone as another screen, or lets you use this computer from afar.",
+      "es": "Usa una tableta o un móvil como otra pantalla, o permite usar este ordenador a distancia."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "mathworks",
+    "name": {
+      "en": "MATLAB helper",
+      "es": "Ayudante de MATLAB"
+    },
+    "category": "work",
+    "executables": [
+      "MathWorksServiceHost.exe"
+    ],
+    "what": {
+      "en": "Signs in to MATLAB and keeps it up to date in the background.",
+      "es": "Inicia la sesión de MATLAB y lo mantiene al día en segundo plano."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "power-automate",
+    "name": {
+      "en": "Power Automate",
+      "es": "Power Automate"
+    },
+    "category": "work",
+    "executables": [
+      "PAD.Console.Host.exe"
+    ],
+    "what": {
+      "en": "Runs repetitive tasks that you have taught it.",
+      "es": "Hace tareas repetitivas que le has enseñado."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "wondershare",
+    "name": {
+      "en": "Wondershare helpers",
+      "es": "Ayudantes de Wondershare"
+    },
+    "category": "utilities",
+    "commands": [
+      "*/wondershare/*"
+    ],
+    "what": {
+      "en": "Background pieces of Wondershare's programs, such as Filmora or Dr.Fone.",
+      "es": "Piezas en segundo plano de los programas de Wondershare, como Filmora o Dr.Fone."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "vivo",
+    "name": {
+      "en": "vivo PC Suite",
+      "es": "vivo PC Suite"
+    },
+    "category": "utilities",
+    "executables": [
+      "vivoesService*",
+      "vivoSyncService.exe"
+    ],
+    "commands": [
+      "*/pcsuite/vivo*"
+    ],
+    "what": {
+      "en": "Connects a vivo phone with the computer to share files and the screen.",
+      "es": "Conecta un móvil vivo con el ordenador para compartir archivos y la pantalla."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "sdrplay",
+    "name": {
+      "en": "SDRplay",
+      "es": "SDRplay"
+    },
+    "category": "hardware",
+    "executables": [
+      "sdrplay_apiService.exe"
+    ],
+    "what": {
+      "en": "Makes SDRplay radio receivers work.",
+      "es": "Hace que funcionen los receptores de radio SDRplay."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "ups-monitor",
+    "name": {
+      "en": "UPS monitor",
+      "es": "Vigilante del SAI"
+    },
+    "category": "hardware",
+    "executables": [
+      "upsMonitor.exe",
+      "ViewPower*",
+      "PowerChute*",
+      "apcsystray.exe"
+    ],
+    "what": {
+      "en": "Watches the battery that keeps the computer on when the power goes out, and turns it off in time.",
+      "es": "Vigila la batería que mantiene encendido el ordenador cuando se va la luz, y lo apaga a tiempo."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "virtualbox-guest",
+    "name": {
+      "en": "VirtualBox add-ons",
+      "es": "Complementos de VirtualBox"
+    },
+    "category": "system",
+    "executables": [
+      "VBoxTray.exe",
+      "VBoxService*",
+      "VBoxClient*"
+    ],
+    "what": {
+      "en": "Shares the screen, the mouse and the clipboard with the computer that runs this virtual machine.",
+      "es": "Comparte la pantalla, el ratón y el portapapeles con el ordenador que ejecuta esta máquina virtual."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "lenovo-bridge",
+    "name": {
+      "en": "Lenovo Service Bridge",
+      "es": "Lenovo Service Bridge"
+    },
+    "category": "hardware",
+    "executables": [
+      "LSBUpdater.exe",
+      "LSB.exe"
+    ],
+    "what": {
+      "en": "Tells Lenovo's support website which computer you have.",
+      "es": "Le dice a la web de asistencia de Lenovo qué ordenador tienes."
+    },
+    "if_off": "spare"
+  },
+  {
+    "id": "lenovo-diagnostics",
+    "name": {
+      "en": "Lenovo diagnostics",
+      "es": "Diagnóstico de Lenovo"
+    },
+    "category": "hardware",
+    "executables": [
+      "UDClientService.exe",
+      "UDCUserAgent.exe"
+    ],
+    "commands": [
+      "* udcservice *"
+    ],
+    "what": {
+      "en": "Checks the computer and sends Lenovo data about how it works.",
+      "es": "Revisa el ordenador y envía a Lenovo datos de cómo funciona."
+    },
+    "if_off": "spare"
+  },
+  {
+    "id": "amd-launcher",
+    "name": {
+      "en": "AMD software",
+      "es": "Programa de AMD"
+    },
+    "category": "hardware",
+    "executables": [
+      "launcherrsxruntime*",
+      "RSXLauncher.exe"
+    ],
+    "commands": [
+      "*/*amdradeonsoftware*"
+    ],
+    "what": {
+      "en": "Opens the settings of your AMD graphics card.",
+      "es": "Abre los ajustes de tu tarjeta gráfica AMD."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "telegram-start",
+    "name": {
+      "en": "Telegram",
+      "es": "Telegram"
+    },
+    "category": "messages",
+    "commands": [
+      "*/*telegramdesktop*"
+    ],
+    "what": {
+      "en": "Messages, calls and groups.",
+      "es": "Mensajes, llamadas y grupos."
+    },
+    "if_off": "messages"
+  },
+  {
+    "id": "whatsapp-start",
+    "name": {
+      "en": "WhatsApp",
+      "es": "WhatsApp"
+    },
+    "category": "messages",
+    "commands": [
+      "*/*whatsappdesktop*"
+    ],
+    "what": {
+      "en": "Messages and calls.",
+      "es": "Mensajes y llamadas."
+    },
+    "if_off": "messages"
+  },
+  {
+    "id": "terminal-start",
+    "name": {
+      "en": "Windows Terminal",
+      "es": "Windows Terminal"
+    },
+    "category": "work",
+    "commands": [
+      "*/microsoft.windowsterminal_*"
+    ],
+    "what": {
+      "en": "The window for typed commands.",
+      "es": "La ventana para escribir órdenes."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "phone-link",
+    "name": {
+      "en": "Phone Link",
+      "es": "Enlace Móvil"
+    },
+    "category": "system",
+    "commands": [
+      "*/microsoft.yourphone_*",
+      "*/microsoftwindows.crossdevice_*"
+    ],
+    "what": {
+      "en": "Shows your phone's messages, calls and photos on the computer.",
+      "es": "Muestra en el ordenador los mensajes, llamadas y fotos de tu móvil."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "xbox-app",
+    "name": {
+      "en": "Xbox",
+      "es": "Xbox"
+    },
+    "category": "entertainment",
+    "commands": [
+      "*/microsoft.gamingapp_*"
+    ],
+    "what": {
+      "en": "The Xbox app: games, friends and achievements.",
+      "es": "La aplicación de Xbox: juegos, amistades y logros."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "copilot",
+    "name": {
+      "en": "Copilot",
+      "es": "Copilot"
+    },
+    "category": "utilities",
+    "executables": [
+      "Copilot.exe"
+    ],
+    "commands": [
+      "*/microsoft.copilot_*"
+    ],
+    "what": {
+      "en": "Microsoft's artificial intelligence assistant.",
+      "es": "El asistente de inteligencia artificial de Microsoft."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "itunes",
+    "name": {
+      "en": "iTunes helper",
+      "es": "Ayudante de iTunes"
+    },
+    "category": "entertainment",
+    "executables": [
+      "iTunesHelper.exe",
+      "iPodService.exe"
+    ],
+    "what": {
+      "en": "Opens iTunes when you plug in an iPhone or an iPad.",
+      "es": "Abre iTunes cuando conectas un iPhone o un iPad."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "ccleaner",
+    "name": {
+      "en": "CCleaner",
+      "es": "CCleaner"
+    },
+    "category": "utilities",
+    "executables": [
+      "CCleaner*",
+      "CCUpdate.exe"
+    ],
+    "what": {
+      "en": "Looks for files to clean and shows offers.",
+      "es": "Busca archivos que limpiar y muestra ofertas."
+    },
+    "if_off": "optional"
+  },
+  {
+    "id": "gaming-gear",
+    "name": {
+      "en": "Mouse, keyboard and lights",
+      "es": "Ratón, teclado y luces"
+    },
+    "category": "hardware",
+    "executables": [
+      "Razer*",
+      "RzSDK*",
+      "iCUE.exe",
+      "Corsair*",
+      "SteelSeries*"
+    ],
+    "what": {
+      "en": "Controls the lights and special buttons of Razer, Corsair or SteelSeries accessories.",
+      "es": "Controla las luces y los botones especiales de los accesorios de Razer, Corsair o SteelSeries."
+    },
+    "if_off": "feature"
+  },
+  {
+    "id": "dell-support",
+    "name": {
+      "en": "Dell support",
+      "es": "Asistencia de Dell"
+    },
+    "category": "hardware",
+    "executables": [
+      "SupportAssist*",
+      "DellSupportAssist*",
+      "Dell.TechHub*",
+      "DellUpdate*"
+    ],
+    "what": {
+      "en": "Checks the computer and looks for updates from Dell.",
+      "es": "Revisa el ordenador y busca actualizaciones de Dell."
+    },
+    "if_off": "spare"
+  },
+  {
+    "id": "linux-docker",
+    "name": {
+      "en": "Docker",
+      "es": "Docker"
+    },
+    "category": "work",
+    "executables": [
+      "dockerd",
+      "containerd"
+    ],
+    "what": {
+      "en": "Runs boxed programs, called containers. If you have any, they won't start without it.",
+      "es": "Ejecuta programas en cajas, llamadas contenedores. Si tienes alguno, no arrancará sin él."
+    },
+    "if_off": "feature"
+  }
+]

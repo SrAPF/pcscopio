@@ -1,0 +1,688 @@
+[
+  {
+    "id": "system",
+    "name": {
+      "en": "Windows kernel",
+      "es": "Núcleo de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "System"
+    ],
+    "what": {
+      "en": "The heart of Windows. It handles disks, network and drivers.",
+      "es": "El corazón de Windows. Se encarga de los discos, la red y los controladores."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "registry",
+    "name": {
+      "en": "Windows registry",
+      "es": "Registro de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "Registry"
+    ],
+    "what": {
+      "en": "Keeps the settings of Windows and your programs in memory.",
+      "es": "Mantiene en memoria la configuración de Windows y de tus programas."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "memcompression",
+    "name": {
+      "en": "Memory compression",
+      "es": "Compresión de memoria"
+    },
+    "category": "system",
+    "executables": [
+      "MemCompression",
+      "Memory Compression"
+    ],
+    "what": {
+      "en": "Squeezes what you are not using so more fits in memory. Being large is not bad: it is saving space.",
+      "es": "Comprime lo que no estás usando para que quepa más en la memoria. Que sea grande no es malo: está ahorrando sitio."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "smss",
+    "name": {
+      "en": "Session manager",
+      "es": "Gestor de sesiones"
+    },
+    "category": "system",
+    "executables": [
+      "smss.exe"
+    ],
+    "what": {
+      "en": "One of the first things to start. It prepares Windows so you can sign in.",
+      "es": "Es de lo primero que arranca. Prepara Windows para que puedas iniciar sesión."
+    },
+    "if_closed": "no",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "csrss",
+    "name": {
+      "en": "Core Windows process",
+      "es": "Proceso básico de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "csrss.exe"
+    ],
+    "what": {
+      "en": "A basic piece of Windows for windows and programs. Seeing two or more is normal.",
+      "es": "Una pieza básica de Windows para las ventanas y los programas. Es normal ver dos o más."
+    },
+    "if_closed": "no",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "wininit",
+    "name": {
+      "en": "Windows start-up",
+      "es": "Arranque de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "wininit.exe"
+    ],
+    "what": {
+      "en": "Starts the basic services when the computer turns on.",
+      "es": "Pone en marcha los servicios básicos al encender el ordenador."
+    },
+    "if_closed": "no",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "winlogon",
+    "name": {
+      "en": "Sign-in",
+      "es": "Inicio de sesión"
+    },
+    "category": "system",
+    "executables": [
+      "winlogon.exe"
+    ],
+    "what": {
+      "en": "Lets you sign in, lock the screen and sign out.",
+      "es": "Se ocupa de que puedas entrar con tu usuario, bloquear la pantalla y cerrar sesión."
+    },
+    "if_closed": "no",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "services",
+    "name": {
+      "en": "Services manager",
+      "es": "Encargado de los servicios"
+    },
+    "category": "system",
+    "executables": [
+      "services.exe"
+    ],
+    "what": {
+      "en": "Starts and watches services: programs that work without a window.",
+      "es": "Arranca y vigila los servicios: programas que trabajan sin ventana."
+    },
+    "if_closed": "no",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "lsass",
+    "name": {
+      "en": "Password guard",
+      "es": "Guardián de contraseñas"
+    },
+    "category": "system",
+    "executables": [
+      "lsass.exe",
+      "LsaIso.exe",
+      "NgcIso.exe"
+    ],
+    "what": {
+      "en": "Checks your password or PIN and protects your credentials.",
+      "es": "Comprueba tu contraseña o PIN y protege tus credenciales."
+    },
+    "if_closed": "no",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "svchost",
+    "name": {
+      "en": "Windows services",
+      "es": "Servicios de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "svchost.exe"
+    ],
+    "what": {
+      "en": "A container where Windows runs its services: updates, sound, network... Seeing dozens at once is normal.",
+      "es": "Un contenedor donde Windows mete sus servicios: actualizaciones, sonido, red... Es normal ver decenas a la vez."
+    },
+    "if_closed": "no",
+    "folder": "%WINDIR%",
+    "network": {
+      "en": "Connecting to Microsoft is normal, and so are companies that deliver its updates, such as Akamai, and those that check certificates. Those checks are usually unencrypted.",
+      "es": "Es normal que se conecte a Microsoft, a empresas que reparten sus actualizaciones, como Akamai, y a las que comprueban certificados. Esas comprobaciones suelen ir sin cifrar."
+    }
+  },
+  {
+    "id": "dwm",
+    "name": {
+      "en": "Window painter",
+      "es": "Dibujante de ventanas"
+    },
+    "category": "system",
+    "executables": [
+      "dwm.exe"
+    ],
+    "what": {
+      "en": "Draws the windows, shadows and animations on screen.",
+      "es": "Dibuja en pantalla las ventanas, sombras y animaciones."
+    },
+    "if_closed": "no",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "explorer",
+    "name": {
+      "en": "Windows Explorer",
+      "es": "Explorador de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "explorer.exe"
+    ],
+    "what": {
+      "en": "The taskbar, the desktop and your folders.",
+      "es": "La barra de tareas, el escritorio y las carpetas."
+    },
+    "if_closed": "returns",
+    "folder": "%WINDIR%",
+    "note": {
+      "en": "If the taskbar freezes, restarting it from Task Manager usually fixes it.",
+      "es": "Si la barra de tareas se queda colgada, reiniciarlo desde el Administrador de tareas suele arreglarlo."
+    }
+  },
+  {
+    "id": "sihost",
+    "name": {
+      "en": "Windows interface",
+      "es": "Interfaz de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "sihost.exe",
+      "ShellHost.exe"
+    ],
+    "what": {
+      "en": "Supports parts of the desktop, such as the Start menu and notifications.",
+      "es": "Sostiene partes del escritorio, como el menú Inicio y los avisos."
+    },
+    "if_closed": "returns",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "ctfmon",
+    "name": {
+      "en": "Keyboard and typing",
+      "es": "Teclado y escritura"
+    },
+    "category": "system",
+    "executables": [
+      "ctfmon.exe",
+      "TextInputHost.exe"
+    ],
+    "what": {
+      "en": "Handles keyboard languages, emoji and touch typing.",
+      "es": "Se ocupa de los idiomas del teclado, los emojis y la escritura táctil."
+    },
+    "if_closed": "returns"
+  },
+  {
+    "id": "conhost",
+    "name": {
+      "en": "Console window",
+      "es": "Ventana de consola"
+    },
+    "category": "system",
+    "executables": [
+      "conhost.exe",
+      "OpenConsole.exe"
+    ],
+    "what": {
+      "en": "Goes along with text programs, the black-screen kind. There is usually one for each of them.",
+      "es": "Acompaña a los programas de texto, los de pantalla negra. Suele aparecer uno por cada programa de ese tipo."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "dllhost",
+    "name": {
+      "en": "Windows helper",
+      "es": "Ayudante de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "dllhost.exe"
+    ],
+    "what": {
+      "en": "Runs small pieces of Windows separately, such as photo thumbnails, so one failure does not spread.",
+      "es": "Ejecuta aparte pequeñas piezas de Windows, como las miniaturas de las fotos, para que un fallo no arrastre al resto."
+    },
+    "if_closed": "returns",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "runtimebroker",
+    "name": {
+      "en": "Permissions watcher",
+      "es": "Vigilante de permisos"
+    },
+    "category": "system",
+    "executables": [
+      "RuntimeBroker.exe"
+    ],
+    "what": {
+      "en": "Checks that Store apps respect the permissions you gave them, such as camera or location.",
+      "es": "Comprueba que las aplicaciones de la Tienda respetan los permisos que les diste, como cámara o ubicación."
+    },
+    "if_closed": "returns",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "taskhostw",
+    "name": {
+      "en": "Background tasks",
+      "es": "Tareas en segundo plano"
+    },
+    "category": "system",
+    "executables": [
+      "taskhostw.exe",
+      "backgroundTaskHost.exe"
+    ],
+    "what": {
+      "en": "Runs scheduled tasks and jobs you do not see.",
+      "es": "Ejecuta tareas programadas y trabajos que se hacen sin que los veas."
+    },
+    "if_closed": "returns",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "fontdrvhost",
+    "name": {
+      "en": "Fonts",
+      "es": "Tipos de letra"
+    },
+    "category": "system",
+    "executables": [
+      "fontdrvhost.exe"
+    ],
+    "what": {
+      "en": "Handles fonts in an isolated space, for safety.",
+      "es": "Maneja las fuentes de letra en un espacio aislado, por seguridad."
+    },
+    "if_closed": "returns",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "wmi",
+    "name": {
+      "en": "Computer information",
+      "es": "Información del equipo"
+    },
+    "category": "system",
+    "executables": [
+      "WmiPrvSE.exe",
+      "unsecapp.exe"
+    ],
+    "what": {
+      "en": "Answers other programs when they ask about the state of the computer.",
+      "es": "Responde a otros programas cuando preguntan por el estado del ordenador."
+    },
+    "if_closed": "returns",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "audiodg",
+    "name": {
+      "en": "Windows sound",
+      "es": "Sonido de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "audiodg.exe"
+    ],
+    "what": {
+      "en": "Processes sound before it reaches your speakers.",
+      "es": "Procesa el sonido antes de que salga por los altavoces."
+    },
+    "if_closed": "returns",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "spoolsv",
+    "name": {
+      "en": "Print queue",
+      "es": "Cola de impresión"
+    },
+    "category": "system",
+    "executables": [
+      "spoolsv.exe"
+    ],
+    "what": {
+      "en": "Holds waiting documents and sends them to the printer.",
+      "es": "Guarda los documentos en espera y los manda a la impresora."
+    },
+    "if_closed": "feature",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "windows-search",
+    "name": {
+      "en": "Windows Search",
+      "es": "Buscador de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "SearchIndexer.exe",
+      "SearchHost.exe",
+      "SearchApp.exe",
+      "SearchProtocolHost.exe",
+      "SearchFilterHost.exe"
+    ],
+    "what": {
+      "en": "Keeps a list of your files so searches are fast. It works harder at times, especially after copying many files.",
+      "es": "Hace una lista de tus archivos para que las búsquedas sean rápidas. A ratos trabaja más, sobre todo tras copiar muchos archivos."
+    },
+    "if_closed": "returns"
+  },
+  {
+    "id": "start-menu",
+    "name": {
+      "en": "Start menu",
+      "es": "Menú Inicio"
+    },
+    "category": "system",
+    "executables": [
+      "StartMenuExperienceHost.exe",
+      "ShellExperienceHost.exe"
+    ],
+    "what": {
+      "en": "Draws the Start menu, the calendar and the taskbar panels.",
+      "es": "Dibuja el menú Inicio, el calendario y los paneles de la barra de tareas."
+    },
+    "if_closed": "returns",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "appframe",
+    "name": {
+      "en": "App frame",
+      "es": "Marco de aplicaciones"
+    },
+    "category": "system",
+    "executables": [
+      "ApplicationFrameHost.exe"
+    ],
+    "what": {
+      "en": "Provides the window for Microsoft Store apps.",
+      "es": "Pone la ventana a las aplicaciones de la Tienda de Microsoft."
+    },
+    "if_closed": "feature",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "settings",
+    "name": {
+      "en": "Windows Settings",
+      "es": "Configuración de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "SystemSettings.exe"
+    ],
+    "what": {
+      "en": "The Settings window. It often stays asleep after you close it.",
+      "es": "La ventana de Configuración. Suele quedarse dormida después de cerrarla."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "wudfhost",
+    "name": {
+      "en": "Connected devices",
+      "es": "Dispositivos conectados"
+    },
+    "category": "system",
+    "executables": [
+      "WUDFHost.exe",
+      "dasHost.exe"
+    ],
+    "what": {
+      "en": "Bridges Windows with devices such as sensors, readers or wireless speakers.",
+      "es": "Hace de puente con aparatos como sensores, lectores o altavoces inalámbricos."
+    },
+    "if_closed": "no",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "widgets",
+    "name": {
+      "en": "Windows widgets",
+      "es": "Widgets de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "WidgetBoard.exe",
+      "WidgetService.exe",
+      "Widgets.exe",
+      "MicrosoftStartFeedProvider.exe"
+    ],
+    "what": {
+      "en": "The weather and news panel. If you do not use it, you can turn it off in the taskbar settings.",
+      "es": "El panel con el tiempo y las noticias. Si no lo usas, puedes quitarlo en la configuración de la barra de tareas."
+    },
+    "if_closed": "returns"
+  },
+  {
+    "id": "webview2",
+    "name": {
+      "en": "Embedded browser",
+      "es": "Navegador incrustado"
+    },
+    "category": "system",
+    "executables": [
+      "msedgewebview2.exe"
+    ],
+    "what": {
+      "en": "A windowless Edge that other apps use to show their content. It does not mean Edge is open.",
+      "es": "Un Edge sin ventana que usan otras aplicaciones para mostrar su contenido. No significa que tengas Edge abierto."
+    },
+    "if_closed": "feature",
+    "network": {
+      "en": "It connects to whatever the app using it asks for.",
+      "es": "Se conecta a lo que pida la aplicación que lo está usando."
+    }
+  },
+  {
+    "id": "crossdevice",
+    "name": {
+      "en": "Phone link",
+      "es": "Enlace con el móvil"
+    },
+    "category": "system",
+    "executables": [
+      "CrossDeviceService.exe",
+      "CrossDeviceResume.exe",
+      "PhoneExperienceHost.exe"
+    ],
+    "what": {
+      "en": "Connects Windows with your phone to see notifications, photos or messages.",
+      "es": "Conecta Windows con tu teléfono para ver avisos, fotos o mensajes."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "hyperv",
+    "name": {
+      "en": "Windows virtual machines",
+      "es": "Máquinas virtuales de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "vmms.exe",
+      "vmcompute.exe",
+      "vmwp.exe"
+    ],
+    "what": {
+      "en": "Lets you run computers «inside» yours. Linux for Windows and Docker use it too.",
+      "es": "Permite tener ordenadores «dentro» del tuyo. También lo usan Linux para Windows y Docker."
+    },
+    "if_closed": "feature",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "wsl",
+    "name": {
+      "en": "Linux inside Windows",
+      "es": "Linux dentro de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "wslservice.exe",
+      "wslhost.exe",
+      "wsl.exe",
+      "vmmem",
+      "vmmemWSL",
+      "vmmemWSL.exe",
+      "Relay(*",
+      "SessionLeader",
+      "wsl-pro-service"
+    ],
+    "what": {
+      "en": "Runs Linux inside Windows (WSL). It can reserve a lot of memory while open.",
+      "es": "Hace funcionar Linux dentro de Windows (WSL). Puede reservar bastante memoria mientras está abierto."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "xbox",
+    "name": {
+      "en": "Gaming services",
+      "es": "Servicios de juegos"
+    },
+    "category": "system",
+    "executables": [
+      "gamingservices.exe",
+      "gamingservicesnet.exe",
+      "XboxService.exe",
+      "GameInputRedistService.exe",
+      "GameInputRawInputProxy.exe",
+      "GameBar.exe",
+      "XboxPcApp.exe"
+    ],
+    "what": {
+      "en": "Microsoft pieces for games, controllers and Xbox.",
+      "es": "Piezas de Microsoft para juegos, mandos y Xbox."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "windows-update",
+    "name": {
+      "en": "Windows updates",
+      "es": "Actualizaciones de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "TiWorker.exe",
+      "TrustedInstaller.exe",
+      "MoUsoCoreWorker.exe",
+      "UsoClient.exe",
+      "wuauclt.exe"
+    ],
+    "what": {
+      "en": "Looks for or installs updates. It can work hard for a while and then calm down.",
+      "es": "Busca o instala actualizaciones. Puede gastar mucho durante un rato y luego calmarse."
+    },
+    "if_closed": "no",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "telemetry",
+    "name": {
+      "en": "Windows diagnostics",
+      "es": "Diagnóstico de Windows"
+    },
+    "category": "system",
+    "executables": [
+      "CompatTelRunner.exe",
+      "AggregatorHost.exe"
+    ],
+    "what": {
+      "en": "Collects Windows diagnostic and compatibility data.",
+      "es": "Reúne datos de diagnóstico y compatibilidad de Windows."
+    },
+    "if_closed": "returns",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "taskmgr",
+    "name": {
+      "en": "Task Manager",
+      "es": "Administrador de tareas"
+    },
+    "category": "system",
+    "executables": [
+      "Taskmgr.exe"
+    ],
+    "what": {
+      "en": "The Windows tool to see and close programs.",
+      "es": "La herramienta de Windows para ver y cerrar programas."
+    },
+    "if_closed": "safe",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "welcome",
+    "name": {
+      "en": "Welcome assistant",
+      "es": "Asistente de bienvenida"
+    },
+    "category": "system",
+    "executables": [
+      "UserOOBEBroker.exe"
+    ],
+    "what": {
+      "en": "Used when setting up Windows for the first time; it sometimes stays open.",
+      "es": "Se usa al configurar Windows por primera vez y a veces se queda abierto."
+    },
+    "if_closed": "safe",
+    "folder": "%WINDIR%"
+  },
+  {
+    "id": "wlanext",
+    "name": {
+      "en": "Wi-Fi extension",
+      "es": "Extensión del wifi"
+    },
+    "category": "system",
+    "executables": [
+      "wlanext.exe"
+    ],
+    "what": {
+      "en": "Helps the driver of your Wi-Fi card.",
+      "es": "Ayuda al controlador de tu tarjeta wifi."
+    },
+    "if_closed": "no",
+    "folder": "%WINDIR%"
+  }
+]

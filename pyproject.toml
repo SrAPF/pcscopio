@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pcscopio"
+description = "Explains in plain language what your computer is doing."
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE", "pcscopio/data/UNICODE-LICENSE.txt"]
+authors = [{ name = "SrAPF" }]
+requires-python = ">=3.9"
+dependencies = ["psutil>=5.9"]
+dynamic = ["version"]
+
+[project.scripts]
+pcscopio = "pcscopio.__main__:main"
+
+[tool.setuptools]
+packages = ["pcscopio"]
+
+[tool.setuptools.dynamic]
+version = { attr = "pcscopio.__version__" }
+
+[tool.setuptools.package-data]
+pcscopio = ["web/*", "data/*", "data/programs/*", "data/texts/*/*", "data/commands/*", "data/errors/*", "data/devices/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

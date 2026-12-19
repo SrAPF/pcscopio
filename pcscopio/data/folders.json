@@ -1,0 +1,977 @@
+[
+  {
+    "id": "windows",
+    "name": {
+      "en": "Windows",
+      "es": "Windows"
+    },
+    "what": {
+      "en": "The operating system.",
+      "es": "El sistema operativo."
+    },
+    "kind": "keep",
+    "windows": [
+      "Windows"
+    ]
+  },
+  {
+    "id": "winsxs",
+    "name": {
+      "en": "Windows parts",
+      "es": "Piezas de Windows"
+    },
+    "what": {
+      "en": "Copies of Windows parts, used to update and repair itself. Its size is misleading: many files are shared with the rest of Windows and counted twice.",
+      "es": "Copias de las piezas de Windows, para actualizarse y repararse. Su tamaño engaña: muchos archivos están compartidos con el resto de Windows y se cuentan dos veces."
+    },
+    "kind": "keep",
+    "windows": [
+      "Windows/WinSxS"
+    ],
+    "how": {
+      "en": "Don't delete it by hand. Anything left over shows up as “Windows Update Cleanup” in Settings > System > Storage > Temporary files.",
+      "es": "No la borres a mano. Si sobra algo, aparece como «Limpieza de Windows Update» en Configuración > Sistema > Almacenamiento > Archivos temporales."
+    }
+  },
+  {
+    "id": "installer",
+    "name": {
+      "en": "Stored installers",
+      "es": "Instaladores guardados"
+    },
+    "what": {
+      "en": "Windows needs them to repair, update or uninstall your programs.",
+      "es": "Windows los necesita para reparar, actualizar o desinstalar tus programas."
+    },
+    "kind": "keep",
+    "windows": [
+      "Windows/Installer"
+    ]
+  },
+  {
+    "id": "windows-update",
+    "name": {
+      "en": "Windows Update downloads",
+      "es": "Descargas de Windows Update"
+    },
+    "what": {
+      "en": "Downloaded updates. Windows clears them on its own.",
+      "es": "Actualizaciones descargadas. Windows las va borrando solo."
+    },
+    "kind": "keep",
+    "windows": [
+      "Windows/SoftwareDistribution"
+    ]
+  },
+  {
+    "id": "system32",
+    "name": {
+      "en": "Heart of Windows",
+      "es": "Corazón de Windows"
+    },
+    "what": {
+      "en": "The basic Windows files and the drivers for your devices.",
+      "es": "Los archivos básicos de Windows y los controladores de tus aparatos."
+    },
+    "kind": "keep",
+    "windows": [
+      "Windows/System32",
+      "Windows/SysWOW64"
+    ]
+  },
+  {
+    "id": "windows-temp",
+    "name": {
+      "en": "Windows temporary files",
+      "es": "Temporales de Windows"
+    },
+    "what": {
+      "en": "Leftover working files from Windows and installers.",
+      "es": "Archivos de paso que dejan Windows y los instaladores."
+    },
+    "kind": "clean",
+    "windows": [
+      "Windows/Temp"
+    ],
+    "how": {
+      "en": "Clean it from Settings > System > Storage > Temporary files.",
+      "es": "Se limpia desde Configuración > Sistema > Almacenamiento > Archivos temporales."
+    },
+    "recoverable": true
+  },
+  {
+    "id": "windows-old",
+    "name": {
+      "en": "Previous Windows",
+      "es": "Windows anterior"
+    },
+    "what": {
+      "en": "Your previous version of Windows, kept after a big update in case you want to go back.",
+      "es": "Tu versión anterior de Windows, guardada tras una actualización grande por si quieres volver atrás."
+    },
+    "kind": "clean",
+    "windows": [
+      "Windows.old",
+      "$Windows.~BT",
+      "$Windows.~WS"
+    ],
+    "how": {
+      "en": "Clean it from Settings > System > Storage > Temporary files. After that you can't go back to the previous version.",
+      "es": "Se limpia desde Configuración > Sistema > Almacenamiento > Archivos temporales. Después ya no podrás volver a la versión anterior."
+    },
+    "recoverable": true
+  },
+  {
+    "id": "trash",
+    "name": {
+      "en": "Recycle Bin",
+      "es": "Papelera de reciclaje"
+    },
+    "what": {
+      "en": "Things you deleted that still take up space.",
+      "es": "Lo que borraste, pero sigue ocupando sitio."
+    },
+    "kind": "clean",
+    "windows": [
+      "$Recycle.Bin"
+    ],
+    "linux": [
+      "home/*/.local/share/Trash",
+      "root/.local/share/Trash"
+    ],
+    "how": {
+      "en": "Right-click the bin and choose to empty it. Check first for anything you want back.",
+      "es": "Pulsa con el botón derecho en la papelera y elige vaciarla. Mira antes si hay algo que quieras recuperar."
+    },
+    "recoverable": true
+  },
+  {
+    "id": "restore-points",
+    "name": {
+      "en": "Restore points",
+      "es": "Puntos de restauración"
+    },
+    "what": {
+      "en": "Copies Windows makes so it can go back if something fails.",
+      "es": "Copias que hace Windows para volver atrás si algo falla."
+    },
+    "kind": "keep",
+    "windows": [
+      "System Volume Information"
+    ]
+  },
+  {
+    "id": "recovery",
+    "name": {
+      "en": "Windows recovery",
+      "es": "Recuperación de Windows"
+    },
+    "what": {
+      "en": "Used to repair Windows when it won't start.",
+      "es": "Sirve para reparar Windows cuando no arranca."
+    },
+    "kind": "keep",
+    "windows": [
+      "Recovery"
+    ]
+  },
+  {
+    "id": "programs",
+    "name": {
+      "en": "Installed programs",
+      "es": "Programas instalados"
+    },
+    "what": {
+      "en": "The programs you installed live here.",
+      "es": "Aquí están los programas que has instalado."
+    },
+    "kind": "app",
+    "windows": [
+      "Program Files",
+      "Program Files (x86)",
+      "Users/*/AppData/Local/Programs"
+    ],
+    "linux": [
+      "opt",
+      "snap",
+      "var/lib/flatpak",
+      "var/lib/snapd",
+      "home/*/snap",
+      "home/*/.local/share/flatpak"
+    ]
+  },
+  {
+    "id": "programdata",
+    "name": {
+      "en": "Shared program data",
+      "es": "Datos comunes de los programas"
+    },
+    "what": {
+      "en": "Data that programs share between all users.",
+      "es": "Datos que los programas comparten entre todos los usuarios."
+    },
+    "kind": "keep",
+    "windows": [
+      "ProgramData"
+    ]
+  },
+  {
+    "id": "package-cache",
+    "name": {
+      "en": "Program installers",
+      "es": "Instaladores de programas"
+    },
+    "what": {
+      "en": "Some programs use them to repair or uninstall themselves.",
+      "es": "Los usan algunos programas para repararse o desinstalarse."
+    },
+    "kind": "keep",
+    "windows": [
+      "ProgramData/Package Cache"
+    ]
+  },
+  {
+    "id": "appdata",
+    "name": {
+      "en": "Your programs' data",
+      "es": "Datos de tus programas"
+    },
+    "what": {
+      "en": "Settings, saved games, profiles and working files of your programs.",
+      "es": "Ajustes, partidas, perfiles y archivos de trabajo de tus programas."
+    },
+    "kind": "keep",
+    "windows": [
+      "Users/*/AppData"
+    ],
+    "linux": [
+      "home/*/.config",
+      "home/*/.local"
+    ]
+  },
+  {
+    "id": "store-apps",
+    "name": {
+      "en": "Store apps",
+      "es": "Aplicaciones de la Tienda"
+    },
+    "what": {
+      "en": "Data of the apps from the Microsoft Store.",
+      "es": "Datos de las aplicaciones de la Tienda de Microsoft."
+    },
+    "kind": "app",
+    "windows": [
+      "Users/*/AppData/Local/Packages",
+      "Program Files/WindowsApps"
+    ]
+  },
+  {
+    "id": "temp",
+    "name": {
+      "en": "Your temporary files",
+      "es": "Tus archivos temporales"
+    },
+    "what": {
+      "en": "Working files that programs don't always clean up.",
+      "es": "Archivos de paso que los programas no siempre recogen."
+    },
+    "kind": "clean",
+    "windows": [
+      "Users/*/AppData/Local/Temp"
+    ],
+    "how": {
+      "en": "Clean it from Settings > System > Storage > Temporary files.",
+      "es": "Se limpia desde Configuración > Sistema > Almacenamiento > Archivos temporales."
+    },
+    "recoverable": true
+  },
+  {
+    "id": "crash-dumps",
+    "name": {
+      "en": "Crash reports",
+      "es": "Informes de fallos"
+    },
+    "what": {
+      "en": "What Windows saved when a program crashed. Only useful to investigate the failure.",
+      "es": "Lo que guardó Windows cuando un programa se cerró de golpe. Solo sirve para investigar el fallo."
+    },
+    "kind": "clean",
+    "windows": [
+      "Users/*/AppData/Local/CrashDumps"
+    ],
+    "how": {
+      "en": "You can delete the files inside.",
+      "es": "Puedes borrar los archivos que hay dentro."
+    },
+    "recoverable": true
+  },
+  {
+    "id": "shader-cache",
+    "name": {
+      "en": "Graphics cache",
+      "es": "Caché de gráficos"
+    },
+    "what": {
+      "en": "Saved calculations so games load faster. It is rebuilt on its own.",
+      "es": "Cálculos guardados para que los juegos carguen antes. Se vuelve a crear sola."
+    },
+    "kind": "clean",
+    "windows": [
+      "Users/*/AppData/Local/D3DSCache",
+      "Users/*/AppData/Local/NVIDIA/GLCache",
+      "Users/*/AppData/Local/NVIDIA/DXCache"
+    ],
+    "how": {
+      "en": "The Windows part shows up as “DirectX Shader Cache” in Settings > System > Storage > Temporary files. For the NVIDIA part, close your games and delete what is inside the “GLCache” and “DXCache” folders.",
+      "es": "La parte de Windows aparece como «Caché de sombreador de DirectX» en Configuración > Sistema > Almacenamiento > Archivos temporales. Para la de NVIDIA, cierra los juegos y borra lo que hay dentro de las carpetas «GLCache» y «DXCache»."
+    },
+    "recoverable": true
+  },
+  {
+    "id": "browser-cache",
+    "name": {
+      "en": "Browser cache",
+      "es": "Caché del navegador"
+    },
+    "what": {
+      "en": "Copies of pages so they open faster. The browser creates them again.",
+      "es": "Copias de páginas para que abran antes. El navegador las vuelve a crear."
+    },
+    "kind": "clean",
+    "windows": [
+      "Users/*/AppData/Local/Google/Chrome/User Data/*/Cache",
+      "Users/*/AppData/Local/Google/Chrome/User Data/*/Code Cache",
+      "Users/*/AppData/Local/Microsoft/Edge/User Data/*/Cache",
+      "Users/*/AppData/Local/Microsoft/Edge/User Data/*/Code Cache",
+      "Users/*/AppData/Local/BraveSoftware/Brave-Browser/User Data/*/Cache",
+      "Users/*/AppData/Local/BraveSoftware/Brave-Browser/User Data/*/Code Cache",
+      "Users/*/AppData/Local/Vivaldi/User Data/*/Cache",
+      "Users/*/AppData/Local/Vivaldi/User Data/*/Code Cache",
+      "Users/*/AppData/Local/Mozilla/Firefox/Profiles/*/cache2"
+    ],
+    "linux": [
+      "home/*/.cache/google-chrome",
+      "home/*/.cache/chromium",
+      "home/*/.cache/mozilla",
+      "home/*/.cache/BraveSoftware",
+      "home/*/.cache/microsoft-edge",
+      "home/*/.cache/vivaldi"
+    ],
+    "how": {
+      "en": "In the browser, open “Clear browsing data” and tick only cached images and files. That way you keep passwords and sessions.",
+      "es": "En el navegador, abre «Borrar datos de navegación» y marca solo las imágenes y archivos en caché. Así no pierdes contraseñas ni sesiones."
+    },
+    "recoverable": true
+  },
+  {
+    "id": "pip",
+    "name": {
+      "en": "Python cache",
+      "es": "Caché de Python"
+    },
+    "what": {
+      "en": "Copies of downloaded Python pieces. If needed, they are downloaded again.",
+      "es": "Copias de piezas de Python ya descargadas. Si hacen falta, se bajan otra vez."
+    },
+    "kind": "clean",
+    "windows": [
+      "Users/*/AppData/Local/pip/cache"
+    ],
+    "linux": [
+      "home/*/.cache/pip"
+    ],
+    "how": {
+      "en": "In a console, type: python -m pip cache purge",
+      "es": "En una consola, escribe: python -m pip cache purge"
+    },
+    "recoverable": true
+  },
+  {
+    "id": "npm",
+    "name": {
+      "en": "Node.js cache",
+      "es": "Caché de Node.js"
+    },
+    "what": {
+      "en": "Copies of downloaded JavaScript pieces. If needed, they are downloaded again.",
+      "es": "Copias de piezas de JavaScript ya descargadas. Si hacen falta, se bajan otra vez."
+    },
+    "kind": "clean",
+    "windows": [
+      "Users/*/AppData/Local/npm-cache"
+    ],
+    "linux": [
+      "home/*/.npm"
+    ],
+    "how": {
+      "en": "In a console, type: npm cache clean --force",
+      "es": "En una consola, escribe: npm cache clean --force"
+    },
+    "recoverable": true
+  },
+  {
+    "id": "nuget",
+    "name": {
+      "en": ".NET cache",
+      "es": "Caché de .NET"
+    },
+    "what": {
+      "en": "Pieces downloaded for .NET programming. If needed, they are downloaded again.",
+      "es": "Piezas descargadas para programar en .NET. Si hacen falta, se bajan otra vez."
+    },
+    "kind": "clean",
+    "windows": [
+      "Users/*/.nuget/packages"
+    ],
+    "linux": [
+      "home/*/.nuget/packages"
+    ],
+    "how": {
+      "en": "In a console, type: dotnet nuget locals all --clear",
+      "es": "En una consola, escribe: dotnet nuget locals all --clear"
+    },
+    "recoverable": true
+  },
+  {
+    "id": "node-modules",
+    "name": {
+      "en": "Pieces of a JavaScript project",
+      "es": "Piezas de un proyecto JavaScript"
+    },
+    "what": {
+      "en": "They come back with “npm install”, so in an unused project of yours you can delete it. If it is inside an installed program, leave it alone.",
+      "es": "Se recuperan con «npm install», así que en un proyecto tuyo que no uses puedes borrarla. Si está dentro de un programa instalado, no la toques."
+    },
+    "kind": "depends",
+    "windows": [
+      "**/node_modules"
+    ],
+    "linux": [
+      "**/node_modules"
+    ]
+  },
+  {
+    "id": "git",
+    "name": {
+      "en": "Project history",
+      "es": "Historial de un proyecto"
+    },
+    "what": {
+      "en": "It keeps every previous version of a project. Delete it and they are gone.",
+      "es": "Guarda todas las versiones anteriores de un proyecto. Si la borras, las pierdes."
+    },
+    "kind": "keep",
+    "windows": [
+      "**/.git"
+    ],
+    "linux": [
+      "**/.git"
+    ]
+  },
+  {
+    "id": "users",
+    "name": {
+      "en": "Users' folders",
+      "es": "Carpetas de los usuarios"
+    },
+    "what": {
+      "en": "One folder for each person who uses the computer.",
+      "es": "Una carpeta por cada persona que usa el ordenador."
+    },
+    "kind": "yours",
+    "windows": [
+      "Users"
+    ],
+    "linux": [
+      "home"
+    ]
+  },
+  {
+    "id": "user",
+    "name": {
+      "en": "A user's folder",
+      "es": "Carpeta de un usuario"
+    },
+    "what": {
+      "en": "One person's documents, photos, downloads and settings.",
+      "es": "Los documentos, fotos, descargas y ajustes de una persona."
+    },
+    "kind": "yours",
+    "windows": [
+      "Users/*"
+    ],
+    "linux": [
+      "home/*"
+    ]
+  },
+  {
+    "id": "downloads",
+    "name": {
+      "en": "Downloads",
+      "es": "Descargas"
+    },
+    "what": {
+      "en": "What you have downloaded from the internet.",
+      "es": "Lo que has bajado de internet."
+    },
+    "kind": "yours",
+    "windows": [
+      "Users/*/Downloads"
+    ],
+    "linux": [
+      "home/*/Downloads",
+      "home/*/Descargas"
+    ],
+    "how": {
+      "en": "Sort the folder by date and delete what you no longer use. I only count as recoverable what hasn't changed in over 90 days.",
+      "es": "Ordena la carpeta por fecha y borra lo que ya no uses. Solo cuento como recuperable lo que lleva más de 90 días sin cambios."
+    },
+    "recoverable": true,
+    "days": 90
+  },
+  {
+    "id": "documents",
+    "name": {
+      "en": "Documents",
+      "es": "Documentos"
+    },
+    "what": {
+      "en": "Your documents. Some games keep their saves here.",
+      "es": "Tus documentos. Algunos juegos guardan aquí las partidas."
+    },
+    "kind": "yours",
+    "windows": [
+      "Users/*/Documents"
+    ],
+    "linux": [
+      "home/*/Documents",
+      "home/*/Documentos"
+    ]
+  },
+  {
+    "id": "pictures",
+    "name": {
+      "en": "Pictures",
+      "es": "Imágenes"
+    },
+    "what": {
+      "en": "Your photos and pictures.",
+      "es": "Tus fotos e imágenes."
+    },
+    "kind": "yours",
+    "windows": [
+      "Users/*/Pictures"
+    ],
+    "linux": [
+      "home/*/Pictures",
+      "home/*/Imágenes"
+    ]
+  },
+  {
+    "id": "videos",
+    "name": {
+      "en": "Videos",
+      "es": "Vídeos"
+    },
+    "what": {
+      "en": "Your videos. Screen and game recordings go here too.",
+      "es": "Tus vídeos. También van aquí las grabaciones de pantalla y de juegos."
+    },
+    "kind": "yours",
+    "windows": [
+      "Users/*/Videos"
+    ],
+    "linux": [
+      "home/*/Videos",
+      "home/*/Vídeos"
+    ]
+  },
+  {
+    "id": "music",
+    "name": {
+      "en": "Music",
+      "es": "Música"
+    },
+    "what": {
+      "en": "Your music.",
+      "es": "Tu música."
+    },
+    "kind": "yours",
+    "windows": [
+      "Users/*/Music"
+    ],
+    "linux": [
+      "home/*/Music",
+      "home/*/Música"
+    ]
+  },
+  {
+    "id": "desktop",
+    "name": {
+      "en": "Desktop",
+      "es": "Escritorio"
+    },
+    "what": {
+      "en": "What you see on the desktop.",
+      "es": "Lo que ves en el escritorio."
+    },
+    "kind": "yours",
+    "windows": [
+      "Users/*/Desktop"
+    ],
+    "linux": [
+      "home/*/Desktop",
+      "home/*/Escritorio"
+    ]
+  },
+  {
+    "id": "onedrive",
+    "name": {
+      "en": "OneDrive",
+      "es": "OneDrive"
+    },
+    "what": {
+      "en": "Your files from Microsoft's cloud. I only count those taking space here. Careful: deleting one also deletes it from the cloud.",
+      "es": "Tus archivos de la nube de Microsoft. Solo cuento los que ocupan sitio aquí. Ojo: si borras uno, se borra también de la nube."
+    },
+    "kind": "yours",
+    "windows": [
+      "Users/*/OneDrive*"
+    ],
+    "how": {
+      "en": "To gain space without losing anything, right-click a folder and choose “Free up space”.",
+      "es": "Para ganar sitio sin perder nada, pulsa con el botón derecho en una carpeta y elige «Liberar espacio»."
+    }
+  },
+  {
+    "id": "iphone",
+    "name": {
+      "en": "iPhone or iPad backups",
+      "es": "Copias del iPhone o iPad"
+    },
+    "what": {
+      "en": "Backups made with iTunes or Apple Devices.",
+      "es": "Copias de seguridad hechas con iTunes o Dispositivos Apple."
+    },
+    "kind": "yours",
+    "windows": [
+      "Users/*/Apple/MobileSync/Backup",
+      "Users/*/AppData/Roaming/Apple Computer/MobileSync/Backup"
+    ],
+    "how": {
+      "en": "Delete old ones from that same program, not by hand.",
+      "es": "Borra las antiguas desde ese mismo programa, no a mano."
+    }
+  },
+  {
+    "id": "games",
+    "name": {
+      "en": "Games",
+      "es": "Juegos"
+    },
+    "what": {
+      "en": "Installed games.",
+      "es": "Juegos instalados."
+    },
+    "kind": "app",
+    "windows": [
+      "**/steamapps",
+      "**/Epic Games",
+      "**/XboxGames",
+      "**/GOG Galaxy",
+      "**/Riot Games"
+    ],
+    "linux": [
+      "**/steamapps"
+    ],
+    "how": {
+      "en": "Uninstall them from their store, such as Steam or Epic. Check first that your saves are in the cloud.",
+      "es": "Desinstálalos desde su tienda, como Steam o Epic. Comprueba antes que la partida está guardada en la nube."
+    }
+  },
+  {
+    "id": "virtual-machines",
+    "name": {
+      "en": "Virtual machines",
+      "es": "Máquinas virtuales"
+    },
+    "what": {
+      "en": "Complete virtual computers. Deleting one is like throwing that computer away.",
+      "es": "Ordenadores virtuales completos. Borrar uno es como tirar ese ordenador."
+    },
+    "kind": "yours",
+    "windows": [
+      "**/VirtualBox VMs",
+      "**/Virtual Machines"
+    ],
+    "linux": [
+      "**/VirtualBox VMs"
+    ],
+    "how": {
+      "en": "Remove them from their program, such as VirtualBox.",
+      "es": "Elimínalas desde su programa, como VirtualBox."
+    }
+  },
+  {
+    "id": "wsl",
+    "name": {
+      "en": "Linux inside Windows",
+      "es": "Linux dentro de Windows"
+    },
+    "what": {
+      "en": "The disk of Linux for Windows (WSL), with all your Linux files.",
+      "es": "El disco de Linux para Windows (WSL), con todos tus archivos de Linux."
+    },
+    "kind": "keep",
+    "windows": [
+      "Users/*/AppData/Local/wsl",
+      "Users/*/AppData/Local/Packages/CanonicalGroupLimited*"
+    ]
+  },
+  {
+    "id": "docker",
+    "name": {
+      "en": "Docker",
+      "es": "Docker"
+    },
+    "what": {
+      "en": "Docker images, containers and data.",
+      "es": "Imágenes, contenedores y datos de Docker."
+    },
+    "kind": "keep",
+    "windows": [
+      "Users/*/AppData/Local/Docker"
+    ],
+    "linux": [
+      "var/lib/docker",
+      "var/lib/containerd"
+    ],
+    "how": {
+      "en": "“docker system df” shows what is left over. Be careful when cleaning: there may be data from your applications.",
+      "es": "Con «docker system df» ves qué sobra. Ten cuidado al limpiar: puede haber datos de tus aplicaciones."
+    }
+  },
+  {
+    "id": "linux",
+    "name": {
+      "en": "Part of Linux",
+      "es": "Parte de Linux"
+    },
+    "what": {
+      "en": "The operating system and its settings.",
+      "es": "El sistema operativo y sus ajustes."
+    },
+    "kind": "keep",
+    "linux": [
+      "usr",
+      "boot",
+      "etc",
+      "lib",
+      "lib64",
+      "bin",
+      "sbin",
+      "root"
+    ]
+  },
+  {
+    "id": "var",
+    "name": {
+      "en": "System data",
+      "es": "Datos del sistema"
+    },
+    "what": {
+      "en": "Logs, databases and caches of programs.",
+      "es": "Registros, bases de datos y cachés de los programas."
+    },
+    "kind": "keep",
+    "linux": [
+      "var",
+      "var/lib"
+    ]
+  },
+  {
+    "id": "apt",
+    "name": {
+      "en": "Already installed packages",
+      "es": "Paquetes ya instalados"
+    },
+    "what": {
+      "en": "Installers that were already used. If needed, they are downloaded again.",
+      "es": "Instaladores que ya se usaron. Si hacen falta, se bajan otra vez."
+    },
+    "kind": "clean",
+    "linux": [
+      "var/cache/apt",
+      "var/cache/dnf",
+      "var/cache/pacman"
+    ],
+    "how": {
+      "en": "In a console: “sudo apt clean”, “sudo dnf clean all” or “sudo pacman -Sc”, depending on your Linux.",
+      "es": "En una consola: «sudo apt clean», «sudo dnf clean all» o «sudo pacman -Sc», según tu Linux."
+    },
+    "recoverable": true
+  },
+  {
+    "id": "journal",
+    "name": {
+      "en": "System journal",
+      "es": "Diario del sistema"
+    },
+    "what": {
+      "en": "Everything Linux has been writing down. Only useful to investigate failures.",
+      "es": "Todo lo que ha ido anotando Linux. Solo sirve para investigar fallos."
+    },
+    "kind": "clean",
+    "linux": [
+      "var/log/journal"
+    ],
+    "how": {
+      "en": "To keep the last two weeks: sudo journalctl --vacuum-time=2weeks",
+      "es": "Para quedarte con las últimas dos semanas: sudo journalctl --vacuum-time=2weeks"
+    },
+    "recoverable": true
+  },
+  {
+    "id": "linux-cache",
+    "name": {
+      "en": "Your programs' cache",
+      "es": "Caché de tus programas"
+    },
+    "what": {
+      "en": "Copies that programs create again if needed.",
+      "es": "Copias que los programas vuelven a crear si hacen falta."
+    },
+    "kind": "clean",
+    "linux": [
+      "home/*/.cache"
+    ],
+    "how": {
+      "en": "Close your programs and delete what is inside. They will open more slowly the first time.",
+      "es": "Cierra los programas y borra lo que hay dentro. La primera vez abrirán más despacio."
+    },
+    "recoverable": true
+  },
+  {
+    "id": "tmp",
+    "name": {
+      "en": "Temporary files",
+      "es": "Archivos temporales"
+    },
+    "what": {
+      "en": "Working files. Linux cleans them on its own, usually when restarting.",
+      "es": "Archivos de paso. Linux los limpia solo, normalmente al reiniciar."
+    },
+    "kind": "keep",
+    "linux": [
+      "tmp",
+      "var/tmp"
+    ]
+  },
+  {
+    "id": "pagefile",
+    "name": {
+      "en": "Backup memory",
+      "es": "Memoria de apoyo"
+    },
+    "what": {
+      "en": "Windows uses it when memory fills up. It can't be deleted and Windows adjusts its size.",
+      "es": "Windows lo usa cuando se llena la memoria. No se puede borrar y Windows ajusta su tamaño."
+    },
+    "kind": "keep",
+    "windows": [
+      "pagefile.sys",
+      "swapfile.sys"
+    ],
+    "linux": [
+      "swapfile",
+      "swap.img"
+    ],
+    "is_file": true
+  },
+  {
+    "id": "hiberfil",
+    "name": {
+      "en": "Hibernation",
+      "es": "Hibernación"
+    },
+    "what": {
+      "en": "Stores what you had open so the computer starts faster.",
+      "es": "Guarda lo que tenías abierto para arrancar más rápido."
+    },
+    "kind": "keep",
+    "windows": [
+      "hiberfil.sys"
+    ],
+    "how": {
+      "en": "If you never hibernate, remove it from an administrator console with: powercfg /h off. Start-up will be a bit slower.",
+      "es": "Si nunca hibernas, se quita desde una consola de administrador con: powercfg /h off. El arranque será algo más lento."
+    },
+    "is_file": true
+  },
+  {
+    "id": "virtual-disk",
+    "name": {
+      "en": "Virtual computer's disk",
+      "es": "Disco de un ordenador virtual"
+    },
+    "what": {
+      "en": "It holds a whole system with its files. Don't delete it by hand.",
+      "es": "Dentro hay un sistema entero, con sus archivos. No lo borres a mano."
+    },
+    "kind": "keep",
+    "windows": [
+      "*.vhdx",
+      "*.vhd",
+      "*.vdi",
+      "*.vmdk",
+      "*.qcow2"
+    ],
+    "linux": [
+      "*.vhdx",
+      "*.vhd",
+      "*.vdi",
+      "*.vmdk",
+      "*.qcow2"
+    ],
+    "is_file": true
+  },
+  {
+    "id": "iso",
+    "name": {
+      "en": "Disc image",
+      "es": "Imagen de disco"
+    },
+    "what": {
+      "en": "Usually an installer, for example of Windows or Linux. If you already used it and can download it again, you don't need it.",
+      "es": "Suele ser un instalador, por ejemplo de Windows o Linux. Si ya lo usaste y puedes volver a bajarlo, sobra."
+    },
+    "kind": "yours",
+    "windows": [
+      "*.iso"
+    ],
+    "linux": [
+      "*.iso"
+    ],
+    "is_file": true
+  },
+  {
+    "id": "windows-dump",
+    "name": {
+      "en": "Windows crash report",
+      "es": "Informe de un fallo de Windows"
+    },
+    "what": {
+      "en": "Windows saved it after a blue screen. Only useful to investigate it.",
+      "es": "Lo guardó Windows tras un pantallazo azul. Solo sirve para investigarlo."
+    },
+    "kind": "clean",
+    "windows": [
+      "*.dmp"
+    ],
+    "how": {
+      "en": "Clean it from Settings > System > Storage > Temporary files.",
+      "es": "Se limpia desde Configuración > Sistema > Almacenamiento > Archivos temporales."
+    },
+    "is_file": true
+  }
+]

@@ -1,0 +1,1215 @@
+[
+ {
+  "id": "errno_enoent",
+  "names": [
+   "ENOENT"
+  ],
+  "phrases": [
+   "no such file or directory",
+   "no existe el archivo o el directorio",
+   "no existe el fichero o el directorio"
+  ],
+  "title": {
+   "en": "That file or folder doesn't exist",
+   "es": "Ese archivo o carpeta no existe"
+  },
+  "what": {
+   "en": "The path points to something that is not there: a typing mistake, a different folder, or a file that was deleted or never created. With a script, it can also mean its first line names a program that is not installed.",
+   "es": "La ruta apunta a algo que no está: una errata, otra carpeta, o un archivo que se borró o nunca se creó. Con un script, también puede significar que su primera línea nombra un programa que no está instalado."
+  },
+  "steps": {
+   "en": [
+    "Check the spelling, capital letters included: on Linux “File” and “file” are different.",
+    "Run pwd to see which folder you are in, and ls to see what is there.",
+    "For a script, look at its first line (#!...) and check that program exists. Scripts written on Windows may have hidden line ends: dos2unix fixes them."
+   ],
+   "es": [
+    "Revisa cómo está escrito, mayúsculas incluidas: en Linux «Archivo» y «archivo» son distintos.",
+    "Escribe pwd para ver en qué carpeta estás, y ls para ver qué hay.",
+    "Para un script, mira su primera línea (#!...) y comprueba que ese programa existe. Los scripts escritos en Windows pueden llevar finales de línea ocultos: dos2unix los arregla."
+   ]
+  }
+ },
+ {
+  "id": "errno_eacces",
+  "names": [
+   "EACCES"
+  ],
+  "phrases": [
+   "permission denied",
+   "permiso denegado"
+  ],
+  "title": {
+   "en": "Permission denied",
+   "es": "Permiso denegado"
+  },
+  "what": {
+   "en": "Your user is not allowed to read, change or run that file or folder. A script also needs permission to run.",
+   "es": "Tu usuario no tiene permiso para leer, cambiar o ejecutar ese archivo o carpeta. Un script también necesita permiso para ejecutarse."
+  },
+  "steps": {
+   "en": [
+    "Look at its permissions with ls -l, or paste them in the Permissions screen of PCscopio.",
+    "To run your own script: chmod +x script.sh",
+    "If it is a system file, use sudo only if you know why it is needed.",
+    "On a USB drive or a folder mounted with “noexec”, programs can't run at all."
+   ],
+   "es": [
+    "Mira sus permisos con ls -l, o pégalos en la pantalla Permisos de PCscopio.",
+    "Para ejecutar tu propio script: chmod +x script.sh",
+    "Si es un archivo del sistema, usa sudo solo si sabes por qué hace falta.",
+    "En un USB o una carpeta montada con «noexec», no se pueden ejecutar programas."
+   ]
+  }
+ },
+ {
+  "id": "errno_eperm",
+  "names": [
+   "EPERM"
+  ],
+  "phrases": [
+   "operation not permitted",
+   "operación no permitida"
+  ],
+  "title": {
+   "en": "Operation not permitted",
+   "es": "Operación no permitida"
+  },
+  "what": {
+   "en": "The system doesn't allow this action for your user, sometimes not even for the administrator: protected files (chattr +i), containers, or macOS privacy protections.",
+   "es": "El sistema no permite esta acción a tu usuario, a veces ni al administrador: archivos protegidos (chattr +i), contenedores o las protecciones de privacidad de macOS."
+  },
+  "steps": {
+   "en": [
+    "If it is a change to the system, it may need sudo.",
+    "Check whether the file is protected: lsattr file",
+    "On macOS, give the Terminal “Full Disk Access” in Privacy settings."
+   ],
+   "es": [
+    "Si es un cambio en el sistema, puede necesitar sudo.",
+    "Mira si el archivo está protegido: lsattr archivo",
+    "En macOS, da a la Terminal «Acceso total al disco» en los ajustes de Privacidad."
+   ]
+  }
+ },
+ {
+  "id": "errno_enospc",
+  "names": [
+   "ENOSPC"
+  ],
+  "phrases": [
+   "no space left on device",
+   "no queda espacio en el dispositivo"
+  ],
+  "title": {
+   "en": "The disk is full",
+   "es": "El disco está lleno"
+  },
+  "what": {
+   "en": "There is no room left on that disk or partition. Sometimes there is space but no free “inodes”, because of millions of tiny files.",
+   "es": "No queda sitio en ese disco o partición. A veces hay espacio pero no quedan «inodos» libres, por millones de archivos diminutos."
+  },
+  "steps": {
+   "en": [
+    "See how full each disk is: df -h (and df -i for inodes).",
+    "Find what takes space: du -sh /var/* | sort -h",
+    "Common culprits: old logs (journalctl --vacuum-size=200M), package caches (sudo apt clean) and Docker images (docker system df)."
+   ],
+   "es": [
+    "Mira cómo de lleno está cada disco: df -h (y df -i para los inodos).",
+    "Busca qué ocupa espacio: du -sh /var/* | sort -h",
+    "Culpables habituales: registros antiguos (journalctl --vacuum-size=200M), cachés de paquetes (sudo apt clean) e imágenes de Docker (docker system df)."
+   ]
+  }
+ },
+ {
+  "id": "errno_erofs",
+  "names": [
+   "EROFS"
+  ],
+  "phrases": [
+   "read-only file system",
+   "sistema de archivos de solo lectura",
+   "sistema de ficheros de sólo lectura"
+  ],
+  "title": {
+   "en": "The disk is read-only",
+   "es": "El disco es de solo lectura"
+  },
+  "what": {
+   "en": "The disk can be read but not changed. Linux often does this on its own when it finds errors on the disk, to protect your data.",
+   "es": "El disco se puede leer pero no cambiar. Linux lo hace a menudo por su cuenta cuando encuentra errores en el disco, para proteger tus datos."
+  },
+  "steps": {
+   "en": [
+    "Look for disk errors: sudo dmesg | grep -i error",
+    "Back up important files.",
+    "Check the disk with fsck from a live USB, and look at the Health screen of PCscopio."
+   ],
+   "es": [
+    "Busca errores de disco: sudo dmesg | grep -i error",
+    "Haz copia de los archivos importantes.",
+    "Revisa el disco con fsck desde un USB de arranque, y mira la pantalla Salud de PCscopio."
+   ]
+  }
+ },
+ {
+  "id": "errno_eio",
+  "names": [
+   "EIO"
+  ],
+  "phrases": [
+   "input/output error",
+   "error de entrada/salida"
+  ],
+  "title": {
+   "en": "The device couldn't read or write",
+   "es": "El dispositivo no pudo leer o escribir"
+  },
+  "what": {
+   "en": "A real problem with the disk, USB or card: a bad sector, a loose cable or a device that is failing.",
+   "es": "Un problema real con el disco, USB o tarjeta: un sector dañado, un cable suelto o un dispositivo que falla."
+  },
+  "steps": {
+   "en": [
+    "Back up what you can, now.",
+    "Look at the messages: sudo dmesg | tail -50",
+    "Look at the Health screen of PCscopio for that disk."
+   ],
+   "es": [
+    "Copia lo que puedas, ya.",
+    "Mira los mensajes: sudo dmesg | tail -50",
+    "Mira la pantalla Salud de PCscopio para ese disco."
+   ]
+  }
+ },
+ {
+  "id": "errno_ebusy",
+  "names": [
+   "EBUSY",
+   "ETXTBSY"
+  ],
+  "phrases": [
+   "device or resource busy",
+   "text file busy",
+   "target is busy",
+   "dispositivo o recurso ocupado"
+  ],
+  "title": {
+   "en": "It is in use",
+   "es": "Está en uso"
+  },
+  "what": {
+   "en": "A program is using that file, disk or device, so it can't be changed, unmounted or replaced right now.",
+   "es": "Un programa está usando ese archivo, disco o dispositivo, así que ahora no se puede cambiar, desmontar ni reemplazar."
+  },
+  "steps": {
+   "en": [
+    "Find who uses it: lsof +f -- /mount/point or fuser -vm /mount/point",
+    "Close that program (or leave that folder in your terminals) and try again."
+   ],
+   "es": [
+    "Mira quién lo usa: lsof +f -- /punto/de/montaje o fuser -vm /punto/de/montaje",
+    "Cierra ese programa (o sal de esa carpeta en tus terminales) y vuelve a intentarlo."
+   ]
+  }
+ },
+ {
+  "id": "errno_emfile",
+  "names": [
+   "EMFILE",
+   "ENFILE"
+  ],
+  "phrases": [
+   "too many open files",
+   "demasiados archivos abiertos"
+  ],
+  "title": {
+   "en": "Too many open files",
+   "es": "Demasiados archivos abiertos"
+  },
+  "what": {
+   "en": "Each program can only have a limited number of files and connections open at once, and it reached it. Often a program that forgets to close them.",
+   "es": "Cada programa solo puede tener abiertos a la vez un número limitado de archivos y conexiones, y llegó al límite. A menudo un programa que olvida cerrarlos."
+  },
+  "steps": {
+   "en": [
+    "Restart the program.",
+    "See the limit with ulimit -n; raise it for the service in its settings (LimitNOFILE in systemd) if it really needs more."
+   ],
+   "es": [
+    "Reinicia el programa.",
+    "Mira el límite con ulimit -n; súbelo en los ajustes del servicio (LimitNOFILE en systemd) si de verdad necesita más."
+   ]
+  }
+ },
+ {
+  "id": "errno_econnrefused",
+  "names": [
+   "ECONNREFUSED"
+  ],
+  "phrases": [
+   "connection refused",
+   "conexión rehusada",
+   "conexión rechazada"
+  ],
+  "title": {
+   "en": "The connection was refused",
+   "es": "La conexión fue rechazada"
+  },
+  "what": {
+   "en": "The computer answered, but nothing is listening on that port: the service is stopped, listens on another port or only on the computer itself.",
+   "es": "El ordenador respondió, pero nada escucha en ese puerto: el servicio está parado, escucha en otro puerto o solo en el propio ordenador."
+  },
+  "steps": {
+   "en": [
+    "Check that the service is running: systemctl status name",
+    "See what is listening: ss -tlnp, or the “Who is using this port?” screen of PCscopio.",
+    "Check the address and the port."
+   ],
+   "es": [
+    "Comprueba que el servicio esté en marcha: systemctl status nombre",
+    "Mira qué está escuchando: ss -tlnp, o la pantalla «¿Quién usa este puerto?» de PCscopio.",
+    "Revisa la dirección y el puerto."
+   ]
+  }
+ },
+ {
+  "id": "errno_etimedout",
+  "names": [
+   "ETIMEDOUT"
+  ],
+  "phrases": [
+   "connection timed out",
+   "operation timed out",
+   "tiempo de conexión agotado",
+   "se agotó el tiempo de conexión"
+  ],
+  "title": {
+   "en": "No answer in time",
+   "es": "Sin respuesta a tiempo"
+  },
+  "what": {
+   "en": "The other computer didn't answer: it is off, the address is wrong or a firewall drops the connection silently.",
+   "es": "El otro ordenador no respondió: está apagado, la dirección está mal o un cortafuegos descarta la conexión sin avisar."
+  },
+  "steps": {
+   "en": [
+    "Check the address and that the other computer is on.",
+    "Check firewalls on both sides (ufw, firewalld, the cloud provider's rules).",
+    "Check your own connection with the Internet screen of PCscopio."
+   ],
+   "es": [
+    "Revisa la dirección y que el otro ordenador esté encendido.",
+    "Revisa los cortafuegos de los dos lados (ufw, firewalld, las reglas del proveedor de la nube).",
+    "Revisa tu propia conexión con la pantalla Internet de PCscopio."
+   ]
+  }
+ },
+ {
+  "id": "errno_eaddrinuse",
+  "names": [
+   "EADDRINUSE"
+  ],
+  "phrases": [
+   "address already in use",
+   "la dirección ya se está usando",
+   "dirección ya en uso"
+  ],
+  "title": {
+   "en": "That port is already taken",
+   "es": "Ese puerto ya está ocupado"
+  },
+  "what": {
+   "en": "A program wanted to listen on a port that another one is already using, often an older copy of the same program still running.",
+   "es": "Un programa quiso escuchar en un puerto que ya usa otro, a menudo una copia anterior del mismo programa que sigue en marcha."
+  },
+  "steps": {
+   "en": [
+    "Find who has it: ss -tlnp | grep :PORT, or the “Who is using this port?” screen of PCscopio.",
+    "Close that program, or use another port."
+   ],
+   "es": [
+    "Mira quién lo tiene: ss -tlnp | grep :PUERTO, o la pantalla «¿Quién usa este puerto?» de PCscopio.",
+    "Cierra ese programa, o usa otro puerto."
+   ]
+  }
+ },
+ {
+  "id": "errno_enetunreach",
+  "names": [
+   "ENETUNREACH",
+   "EHOSTUNREACH"
+  ],
+  "phrases": [
+   "network is unreachable",
+   "no route to host",
+   "la red es inaccesible",
+   "no hay ruta hasta el host",
+   "no hay ruta al anfitrión"
+  ],
+  "title": {
+   "en": "There is no way to reach that network",
+   "es": "No hay forma de llegar a esa red"
+  },
+  "what": {
+   "en": "The computer doesn't know how to get there: no connection, no default gateway, IPv6 without support, or a firewall that rejects it.",
+   "es": "El ordenador no sabe cómo llegar: sin conexión, sin puerta de enlace, IPv6 sin soporte o un cortafuegos que lo rechaza."
+  },
+  "steps": {
+   "en": [
+    "Check that you are connected: ip addr and ip route.",
+    "Look at the Internet screen of PCscopio.",
+    "If only IPv6 addresses fail, the network may not support IPv6."
+   ],
+   "es": [
+    "Comprueba que estés conectado: ip addr e ip route.",
+    "Mira la pantalla Internet de PCscopio.",
+    "Si solo fallan las direcciones IPv6, puede que la red no admita IPv6."
+   ]
+  }
+ },
+ {
+  "id": "errno_econnreset",
+  "names": [
+   "ECONNRESET",
+   "EPIPE"
+  ],
+  "phrases": [
+   "connection reset by peer",
+   "broken pipe",
+   "conexión reinicializada por la máquina remota",
+   "tubería rota"
+  ],
+  "title": {
+   "en": "The other side closed the connection",
+   "es": "El otro lado cerró la conexión"
+  },
+  "what": {
+   "en": "The connection, or the program at the other end of a pipe, closed while data was still being sent. With SSH, the session was idle too long or the network dropped.",
+   "es": "La conexión, o el programa al otro lado de una tubería, se cerró mientras aún se enviaban datos. Con SSH, la sesión estuvo inactiva demasiado tiempo o se cortó la red."
+  },
+  "steps": {
+   "en": [
+    "Try again.",
+    "For SSH, add ServerAliveInterval 60 to ~/.ssh/config.",
+    "With “broken pipe” after commands like head, it is normal and harmless."
+   ],
+   "es": [
+    "Vuelve a intentarlo.",
+    "Para SSH, añade ServerAliveInterval 60 a ~/.ssh/config.",
+    "Con «broken pipe» tras órdenes como head, es normal e inofensivo."
+   ]
+  }
+ },
+ {
+  "id": "errno_enomem",
+  "names": [
+   "ENOMEM"
+  ],
+  "phrases": [
+   "cannot allocate memory",
+   "no se puede asignar memoria"
+  ],
+  "title": {
+   "en": "There is not enough memory",
+   "es": "No hay memoria suficiente"
+  },
+  "what": {
+   "en": "The system couldn't give the program the memory it asked for.",
+   "es": "El sistema no pudo dar al programa la memoria que pidió."
+  },
+  "steps": {
+   "en": [
+    "See memory use with free -h and top.",
+    "Close programs or add swap.",
+    "Look at the Memory screen of PCscopio."
+   ],
+   "es": [
+    "Mira el uso de memoria con free -h y top.",
+    "Cierra programas o añade swap.",
+    "Mira la pantalla Memoria de PCscopio."
+   ]
+  }
+ },
+ {
+  "id": "errno_folders",
+  "names": [
+   "EISDIR",
+   "ENOTDIR",
+   "ENOTEMPTY",
+   "EEXIST"
+  ],
+  "phrases": [
+   "is a directory",
+   "not a directory",
+   "directory not empty",
+   "file exists",
+   "es un directorio",
+   "no es un directorio",
+   "el directorio no está vacío",
+   "el archivo ya existe",
+   "el fichero ya existe"
+  ],
+  "title": {
+   "en": "A file and a folder got mixed up, or the name is taken",
+   "es": "Se confundió un archivo con una carpeta, o el nombre ya existe"
+  },
+  "what": {
+   "en": "The command expected a file and found a folder, or the other way round; or the folder to delete still has things inside; or the name already exists.",
+   "es": "La orden esperaba un archivo y encontró una carpeta, o al revés; o la carpeta a borrar aún tiene cosas dentro; o el nombre ya existe."
+  },
+  "steps": {
+   "en": [
+    "Check the path with ls -la.",
+    "Choose another name, or move the existing one first.",
+    "Before deleting a folder with things inside, look at what is there."
+   ],
+   "es": [
+    "Revisa la ruta con ls -la.",
+    "Elige otro nombre, o mueve antes el que ya existe.",
+    "Antes de borrar una carpeta con cosas dentro, mira qué hay."
+   ]
+  }
+ },
+ {
+  "id": "errno_einval",
+  "names": [
+   "EINVAL",
+   "E2BIG",
+   "ENAMETOOLONG",
+   "ELOOP"
+  ],
+  "phrases": [
+   "invalid argument",
+   "argument list too long",
+   "file name too long",
+   "too many levels of symbolic links",
+   "argumento inválido",
+   "la lista de argumentos es demasiado larga"
+  ],
+  "title": {
+   "en": "The command got something it can't use",
+   "es": "La orden recibió algo que no puede usar"
+  },
+  "what": {
+   "en": "A value is not valid, the list of files is too long for one command (for example a * that matches thousands), a name is too long, or links point to each other in a circle.",
+   "es": "Un valor no es válido, la lista de archivos es demasiado larga para una orden (por ejemplo un * que coincide con miles), un nombre es demasiado largo, o los enlaces se apuntan en círculo."
+  },
+  "steps": {
+   "en": [
+    "For “argument list too long”, use find . -name '...' -exec ... {} + instead of *.",
+    "Check the values and options with the command's help (--help).",
+    "For links, see where they point with ls -l."
+   ],
+   "es": [
+    "Para «argument list too long», usa find . -name '...' -exec ... {} + en vez de *.",
+    "Revisa los valores y opciones con la ayuda de la orden (--help).",
+    "Para los enlaces, mira adónde apuntan con ls -l."
+   ]
+  }
+ },
+ {
+  "id": "errno_euclean",
+  "names": [
+   "EUCLEAN"
+  ],
+  "phrases": [
+   "structure needs cleaning",
+   "la estructura necesita limpieza"
+  ],
+  "title": {
+   "en": "The disk's file system has errors",
+   "es": "El sistema de archivos del disco tiene errores"
+  },
+  "what": {
+   "en": "Linux found damage in the way files are organised on that disk.",
+   "es": "Linux encontró daños en cómo están organizados los archivos de ese disco."
+  },
+  "steps": {
+   "en": [
+    "Back up what you can.",
+    "Unmount the disk and check it with fsck (for the system disk, from a live USB)."
+   ],
+   "es": [
+    "Copia lo que puedas.",
+    "Desmonta el disco y revísalo con fsck (para el disco del sistema, desde un USB de arranque)."
+   ]
+  }
+ },
+ {
+  "id": "errno_edquot",
+  "names": [
+   "EDQUOT"
+  ],
+  "phrases": [
+   "disk quota exceeded",
+   "cuota de disco excedida"
+  ],
+  "title": {
+   "en": "You used all the space you are allowed",
+   "es": "Has usado todo el espacio que te permiten"
+  },
+  "what": {
+   "en": "On shared servers each user has a quota. Yours is full, even if the disk is not.",
+   "es": "En los servidores compartidos cada usuario tiene una cuota. La tuya está llena, aunque el disco no."
+  },
+  "steps": {
+   "en": [
+    "See your quota with quota -s.",
+    "Delete or move files from your home folder, or ask the administrator for more."
+   ],
+   "es": [
+    "Mira tu cuota con quota -s.",
+    "Borra o mueve archivos de tu carpeta personal, o pide más al administrador."
+   ]
+  }
+ },
+ {
+  "id": "sh_not_found",
+  "codes": [
+   "exit:127"
+  ],
+  "phrases": [
+   "command not found",
+   "orden no encontrada",
+   "no se encontró la orden",
+   "comando no encontrado"
+  ],
+  "title": {
+   "en": "That command doesn't exist here",
+   "es": "Esa orden no existe aquí"
+  },
+  "what": {
+   "en": "The terminal didn't find any program with that name: it is misspelt, not installed, or its folder is not in the PATH. Exit code 127 means exactly this.",
+   "es": "La terminal no encontró ningún programa con ese nombre: está mal escrito, no está instalado o su carpeta no está en el PATH. El código de salida 127 significa justo esto."
+  },
+  "steps": {
+   "en": [
+    "Check the spelling.",
+    "Install it: Ubuntu often suggests the package name just below the error.",
+    "If you just installed it, open a new terminal or run hash -r.",
+    "Look at the PATH screen of PCscopio."
+   ],
+   "es": [
+    "Revisa cómo está escrito.",
+    "Instálalo: Ubuntu suele sugerir el nombre del paquete justo debajo del error.",
+    "Si acabas de instalarlo, abre una terminal nueva o escribe hash -r.",
+    "Mira la pantalla PATH de PCscopio."
+   ]
+  }
+ },
+ {
+  "id": "sh_cannot_execute",
+  "codes": [
+   "exit:126"
+  ],
+  "names": [
+   "ENOEXEC"
+  ],
+  "phrases": [
+   "cannot execute binary file",
+   "exec format error",
+   "bad interpreter",
+   "no se puede ejecutar el fichero binario",
+   "intérprete erróneo"
+  ],
+  "title": {
+   "en": "The file was found but can't be run",
+   "es": "El archivo se encontró pero no se puede ejecutar"
+  },
+  "what": {
+   "en": "It has no permission to run, it is for another processor (such as ARM instead of x86), or the program named in its first line is missing. Exit code 126 means this.",
+   "es": "No tiene permiso para ejecutarse, es para otro procesador (como ARM en vez de x86), o falta el programa nombrado en su primera línea. El código de salida 126 significa esto."
+  },
+  "steps": {
+   "en": [
+    "Give it permission: chmod +x file",
+    "Check its type with file name: it says the processor it was made for.",
+    "For “bad interpreter” with ^M, the script has Windows line ends: dos2unix script.sh"
+   ],
+   "es": [
+    "Dale permiso: chmod +x archivo",
+    "Mira su tipo con file nombre: dice para qué procesador está hecho.",
+    "Para «bad interpreter» con ^M, el script tiene finales de línea de Windows: dos2unix script.sh"
+   ]
+  }
+ },
+ {
+  "id": "sh_segfault",
+  "codes": [
+   "exit:139"
+  ],
+  "names": [
+   "SIGSEGV"
+  ],
+  "phrases": [
+   "segmentation fault",
+   "violación de segmento"
+  ],
+  "title": {
+   "en": "The program crashed (segmentation fault)",
+   "es": "El programa se cerró de golpe (violación de segmento)"
+  },
+  "what": {
+   "en": "It touched memory that was not its own and the system stopped it. It is a bug in the program or in a library it uses, and less often faulty memory.",
+   "es": "Tocó memoria que no era suya y el sistema lo paró. Es un fallo del programa o de una biblioteca que usa, y con menos frecuencia memoria defectuosa."
+  },
+  "steps": {
+   "en": [
+    "Update the program and the system (sudo apt update && sudo apt upgrade).",
+    "If it happens with a particular file, the cause may be that file.",
+    "If many programs crash, test the memory (memtest86+ from the boot menu)."
+   ],
+   "es": [
+    "Actualiza el programa y el sistema (sudo apt update && sudo apt upgrade).",
+    "Si pasa con un archivo concreto, la causa puede ser ese archivo.",
+    "Si se cierran muchos programas, prueba la memoria (memtest86+ desde el menú de arranque)."
+   ]
+  }
+ },
+ {
+  "id": "sh_killed",
+  "codes": [
+   "exit:137"
+  ],
+  "names": [
+   "SIGKILL",
+   "OOMKilled"
+  ],
+  "phrases": [
+   "killed",
+   "out of memory: killed process",
+   "oom-killer",
+   "oom killer",
+   "terminado (killed)"
+  ],
+  "title": {
+   "en": "The program was stopped by force, probably for lack of memory",
+   "es": "Al programa lo pararon a la fuerza, seguramente por falta de memoria"
+  },
+  "what": {
+   "en": "When memory runs out, Linux stops the program using the most (the “OOM killer”). Exit code 137 is 128 + 9, the signal that stops a program by force. In Docker it often means the container reached its memory limit.",
+   "es": "Cuando se acaba la memoria, Linux para el programa que más usa (el «OOM killer»). El código de salida 137 es 128 + 9, la señal que para un programa a la fuerza. En Docker suele significar que el contenedor llegó a su límite de memoria."
+  },
+  "steps": {
+   "en": [
+    "Check whether it was for memory: sudo dmesg | grep -i -E 'killed process|out of memory'",
+    "Close other programs, add swap or give the container more memory.",
+    "Look at the Memory screen of PCscopio."
+   ],
+   "es": [
+    "Comprueba si fue por memoria: sudo dmesg | grep -i -E 'killed process|out of memory'",
+    "Cierra otros programas, añade swap o da más memoria al contenedor.",
+    "Mira la pantalla Memoria de PCscopio."
+   ]
+  }
+ },
+ {
+  "id": "sh_terminated",
+  "codes": [
+   "exit:143",
+   "exit:130"
+  ],
+  "names": [
+   "SIGTERM",
+   "SIGINT"
+  ],
+  "phrases": [
+   "terminated"
+  ],
+  "title": {
+   "en": "The program was asked to stop",
+   "es": "Se pidió al programa que parase"
+  },
+  "what": {
+   "en": "143 is 128 + 15 (SIGTERM): someone or the system asked it to stop, for example when shutting down or restarting a service. 130 is 128 + 2: someone pressed Ctrl+C. It is not a crash.",
+   "es": "143 es 128 + 15 (SIGTERM): alguien o el sistema le pidió parar, por ejemplo al apagar o reiniciar un servicio. 130 es 128 + 2: alguien pulsó Ctrl+C. No es un fallo."
+  },
+  "steps": {
+   "en": [
+    "If nobody stopped it on purpose, look at who did: journalctl -u service-name, or the logs of Docker or Kubernetes."
+   ],
+   "es": [
+    "Si nadie lo paró a propósito, mira quién fue: journalctl -u nombre-del-servicio, o los registros de Docker o Kubernetes."
+   ]
+  }
+ },
+ {
+  "id": "sh_aborted",
+  "codes": [
+   "exit:134"
+  ],
+  "names": [
+   "SIGABRT"
+  ],
+  "phrases": [
+   "aborted (core dumped)",
+   "abortado (`core' generado)",
+   "core dumped"
+  ],
+  "title": {
+   "en": "The program stopped itself because something went wrong",
+   "es": "El programa se detuvo a sí mismo porque algo salió mal"
+  },
+  "what": {
+   "en": "The program detected a problem it couldn't recover from and stopped. The lines just before usually say what.",
+   "es": "El programa detectó un problema del que no podía recuperarse y se paró. Las líneas justo anteriores suelen decir qué."
+  },
+  "steps": {
+   "en": [
+    "Read the lines above the error: they usually name the cause.",
+    "Update the program."
+   ],
+   "es": [
+    "Lee las líneas de encima del error: suelen nombrar la causa.",
+    "Actualiza el programa."
+   ]
+  }
+ },
+ {
+  "id": "sh_bus_fpe",
+  "codes": [
+   "exit:135",
+   "exit:136",
+   "exit:132"
+  ],
+  "names": [
+   "SIGBUS",
+   "SIGFPE",
+   "SIGILL"
+  ],
+  "phrases": [
+   "bus error",
+   "floating point exception",
+   "illegal instruction",
+   "error del bus",
+   "excepción de coma flotante",
+   "instrucción ilegal"
+  ],
+  "title": {
+   "en": "The program crashed",
+   "es": "El programa se cerró de golpe"
+  },
+  "what": {
+   "en": "A bus error means it read memory or a file that is not really there (often a file that changed or a full disk). Floating point exception is an impossible calculation such as dividing by zero. Illegal instruction usually means a program made for a newer processor.",
+   "es": "Un error de bus significa que leyó memoria o un archivo que en realidad no está (a menudo un archivo que cambió o un disco lleno). La excepción de coma flotante es un cálculo imposible como dividir entre cero. Instrucción ilegal suele significar un programa hecho para un procesador más nuevo."
+  },
+  "steps": {
+   "en": [
+    "Update or reinstall the program.",
+    "Check that the disk is not full: df -h",
+    "For illegal instruction, check the program's processor requirements."
+   ],
+   "es": [
+    "Actualiza o reinstala el programa.",
+    "Comprueba que el disco no esté lleno: df -h",
+    "Para instrucción ilegal, mira los requisitos de procesador del programa."
+   ]
+  }
+ },
+ {
+  "id": "exit_1",
+  "codes": [
+   "exit:1"
+  ],
+  "title": {
+   "en": "The program ended with a general error",
+   "es": "El programa terminó con un error general"
+  },
+  "what": {
+   "en": "Exit code 1 only means “something went wrong”. Each program uses it for its own reasons; the real explanation is in the lines it printed before.",
+   "es": "El código de salida 1 solo significa «algo salió mal». Cada programa lo usa por sus propios motivos; la explicación de verdad está en las líneas que imprimió antes."
+  },
+  "steps": {
+   "en": [
+    "Read the lines above it and paste them here: they usually say what failed."
+   ],
+   "es": [
+    "Lee las líneas de encima y pégalas aquí: suelen decir qué falló."
+   ]
+  }
+ },
+ {
+  "id": "exit_2",
+  "codes": [
+   "exit:2"
+  ],
+  "title": {
+   "en": "The command was used the wrong way",
+   "es": "La orden se usó de forma incorrecta"
+  },
+  "what": {
+   "en": "Many programs return 2 when an option or argument is wrong, or a file is missing. In make, “Error 2” means a step inside failed.",
+   "es": "Muchos programas devuelven 2 cuando una opción o argumento está mal, o falta un archivo. En make, «Error 2» significa que falló un paso de dentro."
+  },
+  "steps": {
+   "en": [
+    "Check the options with --help.",
+    "With make, look higher up for the first error: that is the real one."
+   ],
+   "es": [
+    "Revisa las opciones con --help.",
+    "Con make, busca más arriba el primer error: ese es el de verdad."
+   ]
+  }
+ },
+ {
+  "id": "exit_0",
+  "codes": [
+   "exit:0"
+  ],
+  "title": {
+   "en": "It finished well",
+   "es": "Terminó bien"
+  },
+  "what": {
+   "en": "Exit code 0 means success. If something still looks wrong, the problem is elsewhere.",
+   "es": "El código de salida 0 significa éxito. Si algo sigue pareciendo mal, el problema está en otra parte."
+  },
+  "steps": {
+   "en": [
+    "Look for other messages around it."
+   ],
+   "es": [
+    "Busca otros mensajes alrededor."
+   ]
+  }
+ },
+ {
+  "id": "sh_syntax",
+  "phrases": [
+   "syntax error near unexpected token",
+   "unexpected end of file",
+   "error sintáctico cerca del elemento inesperado",
+   "fin de fichero inesperado"
+  ],
+  "title": {
+   "en": "The terminal didn't understand how the command is written",
+   "es": "La terminal no entendió cómo está escrita la orden"
+  },
+  "what": {
+   "en": "Something is not closed or is in the wrong place: a quote, a bracket, a missing “fi” or “done”, or a symbol such as ( or > in a name.",
+   "es": "Algo no está cerrado o está en un mal sitio: unas comillas, un paréntesis, un «fi» o «done» que falta, o un símbolo como ( o > en un nombre."
+  },
+  "steps": {
+   "en": [
+    "Check that every quote and bracket is closed.",
+    "Put names with spaces or symbols in quotes.",
+    "Paste the command in the Commands screen of PCscopio to see it piece by piece."
+   ],
+   "es": [
+    "Comprueba que todas las comillas y paréntesis estén cerrados.",
+    "Pon entre comillas los nombres con espacios o símbolos.",
+    "Pega la orden en la pantalla Comandos de PCscopio para verla pieza a pieza."
+   ]
+  }
+ },
+ {
+  "id": "sh_sudoers",
+  "phrases": [
+   "is not in the sudoers file",
+   "no está en el archivo sudoers",
+   "is not allowed to run sudo",
+   "no tiene permitido ejecutar sudo"
+  ],
+  "title": {
+   "en": "Your user can't use sudo",
+   "es": "Tu usuario no puede usar sudo"
+  },
+  "what": {
+   "en": "Only some users are allowed to act as administrator, and yours is not one of them.",
+   "es": "Solo algunos usuarios pueden actuar como administrador, y el tuyo no es uno de ellos."
+  },
+  "steps": {
+   "en": [
+    "Ask the administrator of the computer.",
+    "If it is your computer, an administrator can add you with: usermod -aG sudo yourname (on Fedora, the group is wheel)."
+   ],
+   "es": [
+    "Pídeselo al administrador del ordenador.",
+    "Si es tu ordenador, un administrador puede añadirte con: usermod -aG sudo tunombre (en Fedora, el grupo es wheel)."
+   ]
+  }
+ },
+ {
+  "id": "sh_resolve_host",
+  "phrases": [
+   "unable to resolve host",
+   "no se puede resolver el anfitrión",
+   "no se puede resolver el host"
+  ],
+  "title": {
+   "en": "The computer doesn't recognise its own name",
+   "es": "El ordenador no reconoce su propio nombre"
+  },
+  "what": {
+   "en": "After changing the computer's name, /etc/hosts still has the old one. sudo still works, but it takes longer.",
+   "es": "Tras cambiar el nombre del ordenador, /etc/hosts sigue teniendo el antiguo. sudo funciona, pero tarda más."
+  },
+  "steps": {
+   "en": [
+    "See the name with hostname, and add it to the line 127.0.1.1 in /etc/hosts."
+   ],
+   "es": [
+    "Mira el nombre con hostname, y añádelo a la línea 127.0.1.1 de /etc/hosts."
+   ]
+  }
+ },
+ {
+  "id": "dns_linux",
+  "phrases": [
+   "temporary failure in name resolution",
+   "name or service not known",
+   "could not resolve host",
+   "temporary failure resolving",
+   "fallo temporal en la resolución del nombre",
+   "nombre o servicio desconocido",
+   "no se pudo resolver el anfitrión"
+  ],
+  "names": [
+   "EAI_AGAIN",
+   "EAI_NONAME",
+   "ENOTFOUND"
+  ],
+  "title": {
+   "en": "It couldn't find the address of that name",
+   "es": "No encontró la dirección de ese nombre"
+  },
+  "what": {
+   "en": "Turning a name such as example.com into an address (DNS) failed: no internet, a broken DNS setting or a misspelt name.",
+   "es": "Convertir un nombre como example.com en una dirección (DNS) falló: sin internet, un ajuste de DNS roto o un nombre mal escrito."
+  },
+  "steps": {
+   "en": [
+    "Check the spelling of the name.",
+    "Check that there is internet: ping -c 3 1.1.1.1",
+    "If addresses work but names don't, the DNS is the problem: resolvectl status shows which one is used."
+   ],
+   "es": [
+    "Revisa cómo está escrito el nombre.",
+    "Comprueba que haya internet: ping -c 3 1.1.1.1",
+    "Si las direcciones funcionan pero los nombres no, el problema es el DNS: resolvectl status muestra cuál se usa."
+   ]
+  }
+ },
+ {
+  "id": "apt_lock",
+  "phrases": [
+   "could not get lock /var/lib/dpkg/lock",
+   "could not get lock /var/lib/apt/lists/lock",
+   "unable to acquire the dpkg frontend lock",
+   "no se pudo bloquear /var/lib/dpkg/lock"
+  ],
+  "title": {
+   "en": "Another program is installing or updating",
+   "es": "Otro programa está instalando o actualizando"
+  },
+  "what": {
+   "en": "Only one program can install packages at a time. Often the automatic updates are running in the background.",
+   "es": "Solo un programa puede instalar paquetes a la vez. A menudo son las actualizaciones automáticas en segundo plano."
+  },
+  "steps": {
+   "en": [
+    "Wait a few minutes and try again.",
+    "See who holds it: ps aux | grep -E 'apt|dpkg'",
+    "Don't delete the lock files by hand while something is installing: it can break the system."
+   ],
+   "es": [
+    "Espera unos minutos y vuelve a intentarlo.",
+    "Mira quién lo tiene: ps aux | grep -E 'apt|dpkg'",
+    "No borres a mano los archivos de bloqueo mientras algo se instala: puede romper el sistema."
+   ]
+  }
+ },
+ {
+  "id": "apt_interrupted",
+  "phrases": [
+   "dpkg was interrupted",
+   "se interrumpió la ejecución de dpkg"
+  ],
+  "title": {
+   "en": "An earlier installation was left halfway",
+   "es": "Una instalación anterior quedó a medias"
+  },
+  "what": {
+   "en": "dpkg was stopped while installing (a power cut, a closed terminal) and must finish before installing anything else.",
+   "es": "dpkg se paró mientras instalaba (un corte de luz, una terminal cerrada) y debe terminar antes de instalar nada más."
+  },
+  "steps": {
+   "en": [
+    "Run: sudo dpkg --configure -a",
+    "Then: sudo apt -f install"
+   ],
+   "es": [
+    "Escribe: sudo dpkg --configure -a",
+    "Después: sudo apt -f install"
+   ]
+  }
+ },
+ {
+  "id": "apt_locate",
+  "phrases": [
+   "unable to locate package",
+   "no se ha podido localizar el paquete",
+   "has no installation candidate",
+   "no tiene un candidato para la instalación"
+  ],
+  "title": {
+   "en": "The package was not found",
+   "es": "No se encontró el paquete"
+  },
+  "what": {
+   "en": "The list of packages is old, the name is different on this system, or the package is in a repository that is not enabled.",
+   "es": "La lista de paquetes es antigua, el nombre es otro en este sistema, o el paquete está en un repositorio que no está activado."
+  },
+  "steps": {
+   "en": [
+    "Update the list first: sudo apt update",
+    "Search for the right name: apt search word",
+    "Some packages need the “universe” repository: sudo add-apt-repository universe"
+   ],
+   "es": [
+    "Actualiza antes la lista: sudo apt update",
+    "Busca el nombre correcto: apt search palabra",
+    "Algunos paquetes necesitan el repositorio «universe»: sudo add-apt-repository universe"
+   ]
+  }
+ },
+ {
+  "id": "apt_pubkey",
+  "names": [
+   "NO_PUBKEY"
+  ],
+  "phrases": [
+   "the following signatures couldn't be verified because the public key is not available",
+   "is not signed",
+   "no está firmado"
+  ],
+  "title": {
+   "en": "A package source is not signed with a known key",
+   "es": "Una fuente de paquetes no está firmada con una clave conocida"
+  },
+  "what": {
+   "en": "apt checks that packages come from who they say. The key of one of the sources is missing or expired.",
+   "es": "apt comprueba que los paquetes vienen de quien dicen. Falta o caducó la clave de una de las fuentes."
+  },
+  "steps": {
+   "en": [
+    "Find which source it is in the message and get its key from the official website of that program.",
+    "If you don't recognise the source, remove it from /etc/apt/sources.list.d/."
+   ],
+   "es": [
+    "Mira en el mensaje qué fuente es y consigue su clave en la web oficial de ese programa.",
+    "Si no reconoces la fuente, quítala de /etc/apt/sources.list.d/."
+   ]
+  }
+ },
+ {
+  "id": "apt_hash",
+  "phrases": [
+   "hash sum mismatch",
+   "is not valid yet",
+   "suma hash no coincide",
+   "aún no es válido"
+  ],
+  "title": {
+   "en": "The downloaded package lists don't add up",
+   "es": "Las listas de paquetes descargadas no cuadran"
+  },
+  "what": {
+   "en": "A download was damaged or a mirror was half updated. “Not valid yet” means the computer's clock is behind.",
+   "es": "Una descarga se dañó o un servidor espejo estaba a medio actualizar. «Aún no es válido» significa que el reloj del ordenador va atrasado."
+  },
+  "steps": {
+   "en": [
+    "Check the date: date (and timedatectl to set it automatically).",
+    "Clean and retry: sudo rm -rf /var/lib/apt/lists/partial/* && sudo apt update"
+   ],
+   "es": [
+    "Revisa la fecha: date (y timedatectl para ponerla automática).",
+    "Limpia y reintenta: sudo rm -rf /var/lib/apt/lists/partial/* && sudo apt update"
+   ]
+  }
+ },
+ {
+  "id": "systemd_failed",
+  "phrases": [
+   "failed because the control process exited with error code",
+   "main process exited, code=exited",
+   "failed with result 'exit-code'"
+  ],
+  "title": {
+   "en": "A service failed to start",
+   "es": "Un servicio no pudo arrancar"
+  },
+  "what": {
+   "en": "systemd started the service and it stopped with an error. The reason is in its log.",
+   "es": "systemd arrancó el servicio y se paró con un error. El motivo está en su registro."
+  },
+  "steps": {
+   "en": [
+    "Read its log: journalctl -xeu service-name",
+    "Check its settings file: many services have a test, such as nginx -t."
+   ],
+   "es": [
+    "Lee su registro: journalctl -xeu nombre-del-servicio",
+    "Revisa su archivo de ajustes: muchos servicios tienen una prueba, como nginx -t."
+   ]
+  }
+ },
+ {
+  "id": "kernel_panic",
+  "phrases": [
+   "kernel panic - not syncing",
+   "kernel panic"
+  ],
+  "title": {
+   "en": "The heart of Linux stopped",
+   "es": "El corazón de Linux se paró"
+  },
+  "what": {
+   "en": "It is Linux's blue screen. Common causes: a new kernel or driver that fails, the disk not found at boot, or faulty hardware.",
+   "es": "Es la pantalla azul de Linux. Causas frecuentes: un núcleo o controlador nuevo que falla, el disco no encontrado al arrancar, o hardware defectuoso."
+  },
+  "steps": {
+   "en": [
+    "In the boot menu (GRUB), choose “Advanced options” and start an older kernel.",
+    "Note the lines just above “Kernel panic”: they say what failed.",
+    "If it happens with every kernel, test the memory and the disk."
+   ],
+   "es": [
+    "En el menú de arranque (GRUB), elige «Opciones avanzadas» y arranca un núcleo anterior.",
+    "Apunta las líneas justo encima de «Kernel panic»: dicen qué falló.",
+    "Si pasa con todos los núcleos, prueba la memoria y el disco."
+   ]
+  }
+ },
+ {
+  "id": "grub_rescue",
+  "phrases": [
+   "grub rescue",
+   "error: no such partition",
+   "error: unknown filesystem",
+   "minimal bash-like line editing is supported"
+  ],
+  "title": {
+   "en": "The boot menu can't find the system",
+   "es": "El menú de arranque no encuentra el sistema"
+  },
+  "what": {
+   "en": "GRUB, which starts Linux, doesn't find its files: a partition was deleted, moved or resized, or Windows overwrote the boot.",
+   "es": "GRUB, que arranca Linux, no encuentra sus archivos: se borró, movió o cambió de tamaño una partición, o Windows sobrescribió el arranque."
+  },
+  "steps": {
+   "en": [
+    "Start from a live USB of your distribution and use “Boot-Repair” or reinstall GRUB.",
+    "Don't create or delete partitions until it is fixed."
+   ],
+   "es": [
+    "Arranca desde un USB de tu distribución y usa «Boot-Repair» o reinstala GRUB.",
+    "No crees ni borres particiones hasta arreglarlo."
+   ]
+  }
+ }
+]

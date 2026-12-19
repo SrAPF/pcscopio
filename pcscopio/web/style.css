@@ -1,0 +1,851 @@
+/* The colours come from the microscope: the pink and violet used to stain samples. */
+:root {
+  color-scheme: dark;
+  --bg: #15151a; --plate: #1d1c24; --line: #322f3c; --ink: #edeaf0; --dim: #a7a2b3;
+  --pink: #e58aa8; --violet: #8f86e0; --ok: #74c7a5; --warning: #e8b765; --critical: #f07f6e;
+  --on-pink: #2a0f1a;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f7f5f8; --plate: #ffffff; --line: #dcd7e2; --ink: #26222e; --dim: #665f73;
+  --pink: #b23a67; --violet: #5b4fb5; --ok: #1f7a58; --warning: #8d5b00; --critical: #b83422;
+  --on-pink: #ffffff;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0 auto; max-width: 1120px; padding: 0 24px 32px; min-height: 100vh; display: flex; flex-direction: column;
+  background: var(--bg); color: var(--ink);
+  font: 16px/1.55 "Segoe UI Variable Text", "Segoe UI", Ubuntu, Cantarell, "Noto Sans", system-ui, sans-serif;
+}
+h1, h2, h3, p, dl, dd, ul, ol { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.15; font-weight: 600; letter-spacing: -.015em; text-wrap: balance; }
+h2 { font-size: 1.45rem; line-height: 1.2; font-weight: 600; }
+h3, .sentences h2, .talk h2 { font-size: 1rem; line-height: 1.55; font-weight: 600; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; }
+:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; border-radius: 6px; }
+.dim { color: var(--dim); }
+
+.top { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding: 18px 0 10px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--dim); }
+.brand strong { color: var(--ink); font-size: 1.1rem; }
+.buttons { display: flex; gap: 4px; }
+.buttons button { padding: 6px 10px; border-radius: 6px; color: var(--dim); display: flex; align-items: center; font-size: .92rem; }
+.buttons button:hover { color: var(--ink); background: var(--plate); }
+
+/* Find a screen */
+.find { position: relative; flex: 1 1 220px; max-width: 360px; }
+.find input { width: 100%; padding: 7px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--plate); }
+.find input::placeholder { color: var(--dim); }
+.find-list { position: absolute; z-index: 20; top: calc(100% + 6px); left: 0; right: 0; max-height: 70vh; overflow-y: auto;
+  padding: 6px; border: 1px solid var(--line); border-radius: 10px; background: var(--plate); box-shadow: 0 12px 32px #0006; }
+.find-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 12px; padding: 8px 10px; border-radius: 6px; cursor: pointer; }
+.find-list li span { color: var(--dim); font-size: .85rem; }
+.find-list li small { grid-column: 1 / -1; color: var(--dim); }
+.find-list li[aria-selected="true"], .find-list li:hover { background: var(--bg); box-shadow: inset 0 0 0 1px var(--pink); }
+.find-list .find-none { display: block; color: var(--dim); cursor: default; }
+
+#nav { border-bottom: 1px solid var(--line); margin-bottom: 36px; }
+#nav > div { display: flex; overflow-x: auto; scrollbar-width: none; }
+#nav button { color: var(--dim); white-space: nowrap; }
+#nav button:hover { color: var(--ink); }
+#nav button:focus-visible { outline-offset: -2px; }
+.groups { gap: 4px 28px; border-bottom: 1px solid var(--line); }
+.groups button { padding: 10px 0 12px; font-weight: 600; border-bottom: 3px solid transparent; }
+.groups button[aria-current] { color: var(--ink); border-color: var(--pink); }
+.views { gap: 6px; padding: 12px 0; }
+.views button { padding: 5px 14px; border-radius: 999px; }
+.views button[aria-current] { color: var(--ink); background: var(--plate); box-shadow: inset 0 0 0 1px var(--pink); }
+main { flex: 1; }
+footer { margin-top: 48px; color: var(--dim); font-size: .9rem; }
+.failed { color: var(--warning); margin: -16px 0 20px; }
+
+/* How is it doing? */
+.status { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: 48px; align-items: start; }
+.sentences { margin-top: 28px; }
+.sentences li { display: grid; grid-template-columns: 10px 1fr; gap: 0 16px; padding: 14px 0; border-top: 1px solid var(--line); }
+.sentences li::before { content: ""; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%; background: var(--level); }
+.sentences li > * { grid-column: 2; }
+.sentences p { color: var(--dim); }
+.sentences .tip { color: var(--ink); margin-top: 4px; }
+.l-ok { --level: var(--ok); } .l-warning { --level: var(--warning); } .l-critical { --level: var(--critical); }
+
+.lens svg { display: block; width: 100%; height: auto; overflow: visible; }
+.lens .rim { fill: var(--plate); stroke: var(--line); stroke-width: 6; }
+.cell { cursor: pointer; transition: transform .6s ease; }
+.cell circle { fill: var(--c); fill-opacity: .22; stroke: var(--c); stroke-width: 1.6; transition: r .6s ease, fill-opacity .15s; }
+.cell .nucleus { fill-opacity: .55; stroke: none; }
+.cell:hover circle:first-child, .cell:focus-visible circle:first-child { fill-opacity: .42; }
+.cell.still { cursor: default; }
+.cell:focus-visible { outline: none; }
+.cell:focus-visible circle:first-child { stroke-width: 4; }
+.cell text { fill: var(--ink); text-anchor: middle; pointer-events: none; font-size: 15px; font-weight: 600; }
+.cell .weight { font-size: 13px; font-weight: 400; }
+.c-system { --c: var(--violet); } .c-yours { --c: var(--pink); } .c-unknown { --c: var(--dim); } .c-clean { --c: var(--ok); }
+.c-unknown circle:first-child { stroke-dasharray: 5 4; fill-opacity: .06; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 16px; color: var(--dim); font-size: .92rem; }
+.legend p { flex-basis: 100%; }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 1.6px solid var(--c); margin-right: 7px; background: color-mix(in srgb, var(--c) 35%, transparent); }
+.legend .c-unknown::before { border-style: dashed; background: none; }
+
+/* What is it doing? */
+.programs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 40px; align-items: start; }
+.filters { display: flex; gap: 10px; margin-bottom: 12px; }
+.filters input { flex: 1; min-width: 0; }
+.filters input, .filters select { background: var(--plate); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; }
+.filters input::placeholder { color: var(--dim); opacity: 1; }
+.list button { width: 100%; text-align: left; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 16px; padding: 9px 12px; border-radius: 8px; }
+.list button:hover { background: var(--plate); }
+.list button[aria-pressed="true"] { background: var(--plate); box-shadow: inset 3px 0 var(--pink); }
+.list .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.list .value { color: var(--dim); font-variant-numeric: tabular-nums; }
+.list .warned .name { color: var(--critical); font-weight: 600; }
+.card { background: var(--plate); border-radius: 14px; padding: 26px 28px; position: sticky; top: 20px; max-height: calc(100vh - 40px); overflow-y: auto; }
+.card > * + * { margin-top: 14px; }
+.card .category { color: var(--dim); margin-top: 2px; }
+.card .what { font-size: 1.1rem; }
+.card .alert { color: var(--critical); font-weight: 600; overflow-wrap: anywhere; }
+.figures { display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 12px 0; border-block: 1px solid var(--line); }
+.figures dt { color: var(--dim); font-size: .88rem; }
+.figures dd { font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+details summary { cursor: pointer; color: var(--dim); }
+details li { overflow-wrap: anywhere; font-size: .92rem; }
+details h3 { font-size: .92rem; margin-top: 10px; }
+.back { display: none; color: var(--pink); padding: 4px 0; }
+
+/* What takes up space? */
+.plain { border: 1px solid var(--line); border-radius: 8px; padding: 7px 16px; }
+.plain:hover { border-color: var(--dim); }
+.disks { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.disks button { display: grid; gap: 6px; text-align: left; min-width: 220px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--plate); }
+.disks button:hover { border-color: var(--dim); }
+.disks button[aria-pressed="true"] { border-color: var(--pink); }
+.disks span { color: var(--dim); font-size: .92rem; }
+meter, progress { appearance: none; width: 100%; height: 6px; border: 0; border-radius: 3px; background: var(--line); overflow: hidden; }
+meter::-webkit-meter-inner-element { display: block; }
+meter::-webkit-meter-bar, progress::-webkit-progress-bar { height: 6px; border: 0; border-radius: 3px; background: var(--line); }
+meter::-webkit-meter-optimum-value, progress::-webkit-progress-value { background: var(--violet); border-radius: 3px; }
+meter::-webkit-meter-suboptimum-value, meter::-webkit-meter-even-less-good-value { background: var(--critical); border-radius: 3px; }
+meter::-moz-meter-bar, progress::-moz-progress-bar { background: var(--violet); border-radius: 3px; }
+.working { display: grid; grid-template-columns: 1fr auto; gap: 8px 20px; align-items: center; margin-top: 24px; font-variant-numeric: tabular-nums; }
+.working progress { grid-column: 1 / -1; }
+.cleanable, .biggest { margin-top: 36px; }
+.cleanable h2, .biggest h2 { margin-bottom: 10px; }
+.cleanable details { border-top: 1px solid var(--line); }
+.cleanable summary { display: flex; gap: 12px; padding: 10px 0; color: var(--ink); margin: 0 !important; }
+.cleanable summary::before { content: "+"; width: 12px; color: var(--ok); font-weight: 600; }
+.cleanable details[open] summary::before { content: "−"; }
+.cleanable summary .name { flex: 1; }
+.cleanable summary .value { color: var(--dim); font-variant-numeric: tabular-nums; }
+.cleanable details p { margin: 0 0 8px 24px; max-width: 70ch; }
+.cleanable details p:last-child { padding-bottom: 8px; }
+.explorer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: 48px; align-items: start; margin-top: 36px; }
+.explorer .side { position: sticky; top: 20px; }
+.explorer .card { position: static; max-height: none; padding: 20px 24px; margin-bottom: 12px; }
+.trail { display: flex; flex-wrap: wrap; margin-bottom: 12px; color: var(--dim); overflow-wrap: anywhere; scroll-margin-top: 16px; }
+.trail button { padding: 0; color: var(--pink); text-align: left; }
+.trail button:hover { text-decoration: underline; }
+.trail > * + *::before { content: "›"; display: inline-block; margin: 0 8px; color: var(--dim); }
+.list div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 16px; padding: 9px 12px; }
+.list small { color: var(--dim); font-size: .88rem; }
+.explorer .list .name { padding-left: 20px; position: relative; }
+.explorer .list .name::before { content: ""; position: absolute; left: 0; top: .5em; width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+.explorer .list .c-unknown .name::before { background: none; border: 1.5px dashed var(--c); }
+.explorer .list small { margin-left: 10px; }
+.biggest .list small { grid-column: 1 / -1; overflow-wrap: anywhere; }
+
+/* Who is it talking to? */
+.note { color: var(--dim); margin-top: 10px; max-width: 70ch; }
+.talks { margin-top: 30px; }
+.talk { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 4px 32px; padding: 18px 0; border-top: 1px solid var(--line); }
+.talk > div > p { color: var(--dim); font-size: .94rem; }
+.destinations li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 16px; padding: 3px 0; }
+.destinations small { color: var(--dim); font-size: .92rem; grid-column: 1 / -1; }
+.destinations .count { color: var(--dim); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Why is my internet down? */
+.primary { background: var(--pink); color: var(--on-pink); font-weight: 600; padding: 11px 22px; border-radius: 8px; margin: 24px 0 8px; }
+.primary:hover { filter: brightness(1.08); }
+.primary:disabled { opacity: .6; cursor: default; }
+.internet { max-width: 720px; }
+.path { margin: 28px 0 0; }
+.path li { display: grid; grid-template-columns: 24px 1fr; gap: 0 18px; position: relative; padding-bottom: 22px; color: var(--dim); }
+.path li > * { grid-column: 2; }
+.path li::before { content: ""; grid-column: 1; grid-row: 1; width: 16px; height: 16px; margin: 4px; border-radius: 50%; border: 2px solid var(--line); background: var(--bg); z-index: 1; }
+.path li:not(:last-child)::after { content: ""; position: absolute; left: 11px; top: 22px; bottom: -4px; border-left: 2px solid var(--line); }
+.path li.done { color: var(--ink); }
+.path li.done::before { border-color: var(--level); background: var(--level); }
+.path li.l-ok:not(:last-child)::after { border-color: var(--ok); }
+.path li.l-critical:not(:last-child)::after { border-left: 2px dashed var(--critical); }
+.path li.now::before { border-color: var(--pink); animation: pulse 1s ease-in-out infinite alternate; }
+.path p { color: var(--dim); min-height: 1.55em; }
+.verdict { margin-top: 20px; }
+.verdict p { margin-top: 8px; font-size: 1.08rem; }
+@keyframes pulse { to { background: var(--pink); } }
+
+/* What is my memory full of? Drawn like a real memory stick, with its chips and contacts. */
+.stick { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 12px; margin-top: 26px; padding: 16px 16px 30px; border: 1px solid var(--line); border-radius: 8px; position: relative; overflow: hidden; background: color-mix(in srgb, var(--ok) 13%, var(--plate)); }
+.stick::after { content: ""; position: absolute; left: 16px; right: 16px; bottom: 0; height: 15px; background: linear-gradient(90deg, transparent 43%, color-mix(in srgb, var(--ok) 13%, var(--plate)) 43% 46%, transparent 46%), repeating-linear-gradient(90deg, #c9a24d 0 7px, transparent 7px 11px); }
+.chip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 2px; padding: 6px; border-radius: 4px; background: var(--bg); }
+.chip i { aspect-ratio: 1; border-radius: 2px; background: var(--m); border: 1px solid transparent; cursor: pointer; transition: background .5s ease, opacity .15s; }
+.stick.lit i:not(.on) { opacity: .25; }
+.chip i.on { border-color: var(--ink); }
+.scale { color: var(--dim); margin-top: 10px; font-size: .92rem; }
+.m-program0 { --m: var(--pink); }
+.m-program1 { --m: color-mix(in srgb, var(--pink) 58%, var(--bg)); }
+.m-program2 { --m: color-mix(in srgb, var(--pink) 82%, var(--ink)); }
+.m-program3 { --m: color-mix(in srgb, var(--pink) 42%, var(--bg)); }
+.m-program4 { --m: color-mix(in srgb, var(--pink) 78%, var(--bg)); }
+.m-others { --m: color-mix(in srgb, var(--pink) 27%, var(--bg)); }
+.m-background { --m: var(--violet); }
+.m-kernel { --m: color-mix(in srgb, var(--violet) 62%, var(--bg)); }
+.m-shared { --m: color-mix(in srgb, var(--violet) 36%, var(--bg)); }
+.m-compressed { --m: color-mix(in srgb, var(--violet) 65%, var(--ink)); }
+.m-cache, .m-available { --m: color-mix(in srgb, var(--ok) 60%, var(--bg)); }
+.m-free { --m: transparent; }
+.chip i.m-free:not(.on) { border-color: var(--line); }
+.filling { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 40px; align-items: start; margin: 30px 0 12px; }
+.filling h2 { margin-bottom: 8px; }
+.pieces .name { padding-left: 24px; position: relative; }
+.pieces .name::before { content: ""; position: absolute; left: 0; top: .4em; width: 13px; height: 13px; border-radius: 3px; background: var(--m); border: 1px solid transparent; }
+.pieces .m-free .name::before { border-color: var(--dim); }
+.pieces button.on { background: var(--plate); }
+@media (max-width: 860px) {
+  .stick { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; padding: 10px 10px 26px; }
+  .filling { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .filling .card { order: -1; }
+}
+
+/* What starts on its own? */
+.startup { margin-top: 30px; }
+.startup + .note { margin-top: 30px; }
+.startup .list .name { white-space: normal; }
+.startup .left section + section { margin-top: 26px; }
+.startup .left h2 { font-size: 1rem; line-height: 1.55; margin-bottom: 4px; padding: 0 12px; color: var(--dim); }
+.startup .card h2:focus { outline: none; }
+.startup .card p { overflow-wrap: anywhere; }
+
+/* Who can touch this file? */
+.permits { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 48px; align-items: start; margin-top: 26px; }
+.asking { display: grid; gap: 8px; }
+.asking textarea { font: .95rem/1.5 ui-monospace, "Cascadia Mono", Consolas, "Ubuntu Mono", monospace; color: inherit; background: var(--plate); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; width: 100%; resize: vertical; }
+.permits .primary { margin: 12px 0 0; }
+.permits code { display: block; width: fit-content; max-width: 100%; margin-top: 6px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); font: .95rem/1.5 ui-monospace, "Cascadia Mono", Consolas, "Ubuntu Mono", monospace; overflow-wrap: anywhere; user-select: all; }
+.answer { margin-top: 28px; overflow-wrap: anywhere; }
+.answer > * + * { margin-top: 12px; }
+.answer h2[class], .answer h3[class], .answer summary, .board .found { position: relative; padding-left: 24px; }
+.answer h2[class]::before, .answer h3[class]::before, .answer summary::before, .board .found::before { content: ""; position: absolute; left: 0; top: .42em; width: 11px; height: 11px; border-radius: 50%; background: var(--level); }
+.examples { display: flex; flex-wrap: wrap; gap: 8px; }
+.examples button { text-align: left; overflow-wrap: anywhere; font: .92rem/1.5 ui-monospace, "Cascadia Mono", Consolas, "Ubuntu Mono", monospace; }
+.rights { border-block: 1px solid var(--line); padding: 8px 0; }
+.rights > div { display: grid; grid-template-columns: 24px 1fr; padding: 5px 0; }
+.rights > div > * { grid-column: 2; }
+.rights dt { font-weight: 600; }
+.rights dd { color: var(--dim); }
+.rights > div::before { grid-column: 1; grid-row: 1; font-weight: 700; }
+.rights .yes::before { content: "✓"; color: var(--ok); }
+.rights .no::before { content: "✕"; color: var(--dim); }
+.answer .path { margin-top: 10px; }
+.answer .path li { padding-bottom: 12px; }
+.answer .path h3 { padding-left: 0; }
+.permit { padding-top: 14px; border-top: 1px solid var(--line); }
+.permit > * + * { margin-top: 8px; }
+.permit h3, .permit summary { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; color: var(--ink); }
+.permit h3 span, .permit summary span { color: var(--dim); font: .95rem/1.6 ui-monospace, "Cascadia Mono", Consolas, "Ubuntu Mono", monospace; white-space: pre; }
+.people li { padding: 3px 0; font-size: 1rem; }
+.people small { margin-left: 8px; padding: 1px 8px; border-radius: 20px; border: 1px solid var(--pink); color: var(--pink); white-space: nowrap; }
+.board { background: var(--plate); border-radius: 14px; padding: 24px 26px; position: sticky; top: 20px; }
+.board > * + * { margin-top: 16px; }
+.board .kinds { display: flex; gap: 8px; }
+.board .kinds [aria-pressed="true"] { border-color: var(--pink); }
+.board .grid { display: grid; grid-template-columns: minmax(0, 1fr) repeat(3, 64px) 34px; gap: 4px 4px; align-items: center; justify-items: center; }
+.board .grid strong { justify-self: start; }
+.board .grid p { grid-column: 1 / -1; justify-self: start; min-height: 2.9em; font-size: .92rem; line-height: 1.45; }
+.board .title { color: var(--dim); font-size: .86rem; text-align: center; line-height: 1.2; }
+.board .digit { font-size: 1.9rem; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; }
+.switch { width: 46px; height: 46px; padding: 0; border-radius: 50%; border: 1.6px dashed var(--dim); display: grid; place-items: center; transition: background .15s; }
+.switch:focus-visible { border-radius: 50%; }
+.switch:hover { border-color: var(--pink); }
+.switch[aria-checked="true"] { border: 1.6px solid var(--pink); background: color-mix(in srgb, var(--pink) 24%, transparent); }
+.switch[aria-checked="true"]::before { content: ""; width: 18px; height: 18px; border-radius: 50%; background: var(--pink); }
+.board .found { font-weight: 600; min-height: 3.1em; }
+.board .letters { display: block; margin-top: 6px; color: var(--dim); font: .95rem/1.6 ui-monospace, "Cascadia Mono", Consolas, "Ubuntu Mono", monospace; }
+@media (max-width: 860px) {
+  .permits { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .board { position: static; padding: 20px 18px; }
+  .board .grid { grid-template-columns: minmax(0, 1fr) repeat(3, 56px) 26px; }
+}
+
+/* What does this command do? */
+.command-ask { display: grid; gap: 8px; margin-top: 22px; max-width: 860px; }
+.command-ask textarea { width: 100%; resize: vertical; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--plate); color: inherit; font: .95rem/1.5 Consolas, "Ubuntu Mono", monospace; }
+.command-ask textarea::placeholder { color: var(--dim); opacity: 1; }
+.command-ask .primary { justify-self: start; margin: 6px 0; }
+.command-examples { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; color: var(--dim); }
+.command-examples button { color: var(--ink); }
+.command-result { max-width: 860px; margin-top: 28px; overflow-wrap: anywhere; }
+.command-result > h2 { margin-top: 32px; }
+.command-result .doubt { color: var(--warning); }
+.command-verdict { background: var(--plate); border-radius: 14px; padding: 22px 26px; border-left: 6px solid var(--level); }
+.command-verdict > p { margin-top: 8px; }
+.command-verdict .sentences { margin-top: 16px; }
+.command-verdict .sentences p { color: var(--ink); }
+.command-pieces li { padding: 18px 0; }
+.command-pieces li + li { border-top: 1px solid var(--line); }
+.command-pieces code { font: .93rem/1.5 Consolas, "Ubuntu Mono", monospace; white-space: pre-wrap; }
+.command-pieces li > code { display: block; padding: 8px 12px; border-radius: 8px; background: var(--plate); }
+.command-pieces li > .secret { border: 1px dashed var(--warning); }
+.command-pieces li > p { margin: 6px 0; }
+.command-pieces dl { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 5px 20px; margin: 10px 0 0 12px; }
+.command-pieces dt { color: var(--violet); }
+.command-pieces .command-pieces { margin-left: 12px; padding-left: 16px; border-left: 2px solid var(--line); }
+@media (max-width: 860px) {
+  .command-pieces dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .command-pieces dd { margin-bottom: 8px; }
+  .command-verdict { padding: 18px; }
+}
+
+/* How healthy are the disks and the battery? */
+.health { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; margin-top: 28px; align-items: start; }
+.health .card { position: static; max-height: none; }
+.health-title { display: flex; gap: 10px; align-items: baseline; }
+.health-title::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--level); transform: translateY(-1px); }
+.l-unknown { --level: var(--dim); }
+.health-facts { display: grid; gap: 4px; padding-top: 12px; border-top: 1px solid var(--line); font-size: .94rem; }
+.health-facts div { display: flex; justify-content: space-between; gap: 16px; }
+.health-facts dt { color: var(--dim); flex: none; max-width: 60%; }
+.health-facts dd { text-align: right; font-variant-numeric: tabular-nums; }
+.battery { display: block; width: 100%; max-width: 340px; height: auto; }
+.battery .shell { fill: none; stroke: var(--dim); stroke-width: 2; }
+.battery .kept { fill: color-mix(in srgb, var(--level) 22%, transparent); stroke: var(--level); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.battery .charge { fill: var(--level); opacity: .75; }
+.battery text { fill: var(--dim); font-size: 13px; }
+.battery-box .note { font-size: .88rem; margin-top: 4px; }
+.life-label { display: flex; justify-content: space-between; color: var(--dim); font-size: .92rem; margin-bottom: 4px; }
+.life meter { height: 10px; }
+.life meter::-webkit-meter-bar { height: 10px; }
+.health-notes { margin-top: 18px; }
+
+/* Why is it slow? */
+.slow-result { margin-top: 28px; max-width: 860px; }
+.slow-result > h2 { margin: 34px 0 4px; }
+.slow-result .sentences { margin-top: 0; }
+.slow-result .sentences li > * + * { margin-top: 6px; }
+.slow-result .sentences .plain { justify-self: start; margin-top: 10px; }
+.slow-who { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.slow-who p { color: var(--ink); flex: 1 1 260px; }
+.slow-hints li { --level: var(--violet); }
+.slow-timeline { margin-top: 34px; }
+.slow-timeline .note, .slow-result > .note { margin: 0 0 12px; }
+.slow-lane { display: grid; grid-template-columns: 110px minmax(0, 1fr) 140px; gap: 14px; align-items: center; padding: 6px 0; }
+.slow-lane svg { width: 100%; height: 44px; display: block; background: var(--plate); border-radius: 6px; }
+.slow-lane .area { fill: var(--violet); fill-opacity: .35; stroke: var(--violet); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.slow-lane .culprit { fill: none; stroke: var(--pink); stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+.slow-lane .value { color: var(--dim); font-variant-numeric: tabular-nums; text-align: right; font-size: .92rem; }
+.slow-busiest .value { font-size: .92rem; }
+@media (max-width: 860px) {
+  .slow-lane { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
+  .slow-lane svg { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* Are repeated files taking up space? */
+.duplicates { margin-top: 28px; max-width: 900px; }
+.duplicates > h2 { margin: 34px 0 6px; }
+.duplicates-honest { margin: 18px 0 8px; padding: 14px 18px; border-left: 4px solid var(--warning); background: var(--plate); border-radius: 8px; }
+.duplicates-honest p + p { margin-top: 6px; color: var(--dim); }
+.duplicates-groups > li { padding: 16px 0; border-top: 1px solid var(--line); }
+.duplicates-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; align-items: baseline; }
+.duplicates-head h3 { overflow-wrap: anywhere; min-width: 0; }
+.duplicates-head .value { color: var(--dim); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.duplicates-groups .note { margin-top: 2px; }
+.duplicates-files > li { display: grid; gap: 2px; padding: 10px 0 0 16px; border-left: 2px solid var(--line); margin-top: 10px; }
+.duplicates-files .name { overflow-wrap: anywhere; }
+.duplicates-files small { color: var(--dim); font-size: .88rem; }
+.duplicates-folder { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 6px; }
+.duplicates-folder > span { color: var(--dim); font-size: .92rem; overflow-wrap: anywhere; flex: 1 1 240px; min-width: 0; }
+.duplicates-folder .plain { padding: 4px 12px; font-size: .92rem; }
+.duplicates-folder .alert { color: var(--critical); flex-basis: 100%; font-size: .92rem; }
+.duplicates-where { margin-top: 18px; color: var(--dim); }
+.duplicates-where summary { cursor: pointer; }
+.duplicates-where li { overflow-wrap: anywhere; padding: 2px 0 2px 16px; }
+
+/* Programs you don't use */
+.unused { margin-top: 30px; }
+.unused .list .name { white-space: normal; }
+.unused .left > * + * { margin-top: 26px; }
+.unused .left h2 { font-size: 1rem; line-height: 1.55; padding: 0 12px; color: var(--dim); }
+.unused .left .note { margin: 2px 12px 6px; font-size: .92rem; }
+.unused-used summary { cursor: pointer; padding: 0 12px; color: var(--dim); font-weight: 600; }
+.unused .card h2:focus { outline: none; }
+.unused .card p { overflow-wrap: anywhere; }
+.unused-notes { margin-top: 30px; }
+
+/* Which versions do I have? */
+.versions-tools { margin-top: 30px; }
+.versions-notes { margin-top: 30px; }
+.versions-typing { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 18px; }
+.versions-typing > div { display: contents; }
+.versions-typing dd { overflow-wrap: anywhere; }
+.versions-typing code, .versions-uses { font-family: ui-monospace, "Cascadia Mono", Consolas, "Ubuntu Mono", monospace; }
+.versions-store dd { color: var(--critical); }
+.versions-copies li { display: grid; gap: 2px; padding: 10px 0; border-top: 1px solid var(--line); }
+.versions-copies small { color: var(--dim); font-size: .88rem; overflow-wrap: anywhere; }
+.versions-copies p { font-size: .94rem; }
+.versions-uses { color: var(--pink); font-size: .88rem; }
+.versions-old strong { color: var(--warning); }
+.versions-findings p, .versions-findings h2 { overflow-wrap: anywhere; }
+
+/* The PATH explained */
+.path-intro { margin-top: 10px; max-width: 70ch; }
+.path-frame { margin-top: 30px; }
+.path-frame > section > h2 { font-size: 1rem; color: var(--dim); padding: 0 12px; margin-bottom: 4px; }
+.path-folders .name { white-space: normal; }
+.path-place { color: var(--dim); font-size: .88rem; overflow-wrap: anywhere; grid-column: 1 / -1; }
+.path-commands { font-family: ui-monospace, "Cascadia Mono", Consolas, "Ubuntu Mono", monospace; font-size: .9rem; overflow-wrap: anywhere; margin-top: 6px; }
+.path-edit { margin-top: 36px; max-width: 70ch; }
+.path-how { list-style: decimal; padding-left: 22px; }
+.path-how li { margin-top: 8px; }
+.path-problems p, .path-problems h2 { overflow-wrap: anywhere; }
+.path-problems .plain { justify-self: start; margin-top: 8px; }
+.path-frame .card summary { overflow-wrap: anywhere; }
+
+/* What does this error mean? (the box, the examples and the result reuse the classes of the Commands screen) */
+.error-result > h2 { margin-top: 0; }
+.error-tips { margin-top: 12px; display: grid; gap: 6px; color: var(--dim); }
+.error-tips li::before { content: "· "; }
+.error-findings { margin-top: 14px; }
+.error-finding {
+  padding: 20px 22px; margin-top: 16px; background: var(--plate); border-radius: 14px; border-left: 6px solid var(--violet);
+}
+.error-finding.error-unknown { border-left-color: var(--warning); }
+.error-finding > * + * { margin-top: 8px; }
+.error-finding > .dim:first-child { font-size: .9rem; }
+.error-code { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+.error-code code { font: .93rem/1.5 Consolas, "Ubuntu Mono", monospace; white-space: pre-wrap; color: var(--pink); }
+.error-finding h3 { font-size: 1.15rem; }
+.error-official { color: var(--dim); font-style: italic; }
+.error-parts { color: var(--dim); display: grid; gap: 4px; }
+.error-steps-title { font-weight: 600; margin-top: 14px !important; }
+.error-steps { list-style: decimal; padding-left: 22px; display: grid; gap: 4px; }
+@media (max-width: 860px) { .error-finding { padding: 16px; } }
+
+/* Who can get in? */
+.remote { max-width: 860px; }
+.remote-title { margin: 34px 0 0; }
+.remote .sentences { margin-top: 8px; }
+.remote .sentences li > * + * { margin-top: 6px; }
+.remote-port { border-left: 3px solid var(--level); padding-left: 12px; }
+.remote-port p { color: var(--dim); }
+.remote-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.remote-actions:empty { display: none; }
+.remote-actions details { flex-basis: 100%; }
+.remote-folded { margin-top: 24px; }
+.remote-folded > summary { padding: 8px 0; }
+
+.remote-tech { margin: 6px 0 0 18px; list-style: disc; color: var(--dim); overflow-wrap: anywhere; }
+.remote .sentences .remote-tech li { display: list-item; padding: 2px 0; border: 0; }
+.remote .sentences .remote-tech li::before { content: none; }
+
+/* Who is using this port? */
+.ports .left section + section { margin-top: 26px; }
+.ports .left h2 { font-size: 1rem; color: var(--dim); margin-bottom: 6px; }
+.ports .list button { grid-template-columns: minmax(0, 1fr); }
+.ports-found { margin: 0 0 12px; padding: 10px 12px; border-radius: 8px; background: var(--plate); }
+.ports-code { display: block; width: fit-content; max-width: 100%; margin-top: 6px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); font: .93rem/1.5 ui-monospace, "Cascadia Mono", Consolas, "Ubuntu Mono", monospace; overflow-wrap: anywhere; user-select: all; }
+.ports { margin-top: 24px; }
+
+/* Server review */
+.server { max-width: 860px; margin-top: 18px; }
+.server .sentences li > * + * { margin-top: 6px; }
+.server-fix h3 { font-size: .92rem; color: var(--dim); font-weight: 600; }
+.server-fix code { display: block; width: fit-content; max-width: 100%; margin-top: 4px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--plate); color: var(--ink); font: .93rem/1.5 ui-monospace, "Cascadia Mono", Consolas, "Ubuntu Mono", monospace; overflow-wrap: anywhere; user-select: all; }
+.server-fine { margin-top: 24px; }
+.server-fine > summary { padding: 8px 0; }
+.server-list { margin: 16px 0 0 18px; list-style: disc; }
+.server-list li + li { margin-top: 4px; }
+.server-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.server-fix p { color: var(--ink); margin-top: 4px; }
+
+/* Are you protected? */
+.protection-summary { margin-top: 10px; font-size: 1.1rem; }
+.protection { max-width: 860px; }
+.protection li > * + * { margin-top: 4px; }
+.protection .plain { justify-self: start; margin-top: 10px; }
+
+/* Accounts */
+.accounts-summary { margin-top: 10px; font-size: 1.1rem; }
+.accounts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; margin-top: 28px; align-items: start; }
+.accounts-grid .card { position: static; max-height: none; }
+.accounts-card h2 { overflow-wrap: anywhere; }
+.accounts-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.accounts-tags span { font-size: .85rem; padding: 1px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--dim); }
+.accounts-card .tip { font-weight: 600; }
+.accounts-notes { margin-top: 18px; }
+
+/* Shared folders */
+.shared-rows { max-width: 860px; }
+.shared-rows li > * + * { margin-top: 4px; }
+.shared-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 16px; margin-top: 28px; align-items: start; }
+.shared-grid .card { position: static; max-height: none; }
+.shared-card h2, .shared-card dd { overflow-wrap: anywhere; }
+.shared-notes { margin-top: 18px; }
+
+/* About this computer */
+.machine-subtitle { color: var(--dim); font-size: 1.08rem; margin-top: 6px; }
+.machine-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: start; margin-top: 28px; }
+.machine-grid h2 { margin-bottom: 6px; }
+.machine-grid .sentences { margin-top: 0; }
+.machine-grid .sentences .plain { justify-self: start; margin-top: 8px; }
+.machine-grid .sentences + h2, .machine-w11 { margin-top: 28px; }
+.machine-sheet > div { display: grid; grid-template-columns: minmax(0, 130px) minmax(0, 1fr); gap: 4px 20px; padding: 12px 0; border-top: 1px solid var(--line); }
+.machine-sheet dt { color: var(--dim); }
+.machine-sheet dd { overflow-wrap: anywhere; }
+.machine-sheet dd p { color: var(--dim); font-size: .94rem; margin-top: 2px; }
+.machine-checks li { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); }
+.machine-checks p { color: var(--dim); font-size: .94rem; }
+.machine-state { font-weight: 600; font-size: .92rem; }
+.machine-checks .s-ok .machine-state { color: var(--ok); }
+.machine-checks .s-no .machine-state { color: var(--critical); }
+.machine-checks .s-unknown .machine-state { color: var(--dim); }
+@media (max-width: 860px) {
+  .machine-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .machine-sheet > div { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* When was it used? */
+.usage-days { margin-top: 28px; max-width: 900px; }
+.usage-row { display: grid; grid-template-columns: 70px minmax(0, 1fr) 96px; gap: 14px; align-items: center; padding: 3px 0; }
+.usage-row svg { width: 100%; height: 20px; display: block; background: var(--plate); border-radius: 4px; }
+.usage-row .value { color: var(--dim); font-variant-numeric: tabular-nums; text-align: right; font-size: .92rem; }
+.usage-label { color: var(--dim); font-size: .92rem; white-space: nowrap; }
+.usage-row.today .usage-label { color: var(--ink); font-weight: 600; }
+.usage-axis > div { display: flex; justify-content: space-between; color: var(--dim); font-size: .8rem; }
+.usage-on { --c: var(--pink); } .usage-asleep { --c: var(--violet); } .usage-off { --c: var(--dim); } .usage-unknown { --c: var(--line); }
+rect.usage-on, rect.usage-asleep { fill: var(--c); }
+rect.usage-asleep { fill-opacity: .6; }
+rect.usage-off { fill: var(--c); fill-opacity: .5; }
+rect.usage-unknown { fill: var(--c); }
+.usage-legend { max-width: 900px; }
+.usage-legend + .plain { margin-top: 14px; }
+.usage-facts { display: flex; flex-wrap: wrap; gap: 8px 36px; margin-top: 26px; padding: 12px 0; border-block: 1px solid var(--line); max-width: 900px; }
+.usage-facts dt { color: var(--dim); font-size: .88rem; }
+.usage-facts dd { font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.usage-unexpected { margin-top: 28px; max-width: 70ch; }
+.usage-unexpected li { padding: 3px 0; }
+.usage-unexpected .plain { margin-top: 12px; }
+@media (max-width: 860px) {
+  .usage-row { grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; }
+  .usage-row svg, .usage-axis > div { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* The event log explained */
+.events-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 16px; margin-top: 24px; align-items: start; }
+.events-cards .card { position: static; max-height: none; }
+.events-card h3 { font-size: .94rem; color: var(--dim); }
+.events-title { display: flex; gap: 10px; align-items: baseline; }
+.events-title::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--level); transform: translateY(-2px); }
+.events-list li { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; overflow-wrap: anywhere; }
+.events-list .value { color: var(--dim); font-variant-numeric: tabular-nums; flex: none; }
+.events-more { margin-top: 24px; max-width: 900px; }
+.events-more > h3 { margin-top: 14px; }
+.events-more > .events-list { max-width: 520px; }
+.events-card .plain { justify-self: start; }
+
+/* Who is on my Wi-Fi? */
+.devices-result { margin-top: 28px; max-width: 860px; }
+.devices-result > .note { margin-bottom: 18px; }
+.devices-list small { grid-column: 1 / -1; overflow-wrap: anywhere; }
+.devices-unknown .name { font-style: italic; }
+.devices-list .name { white-space: normal; overflow-wrap: anywhere; }
+
+/* How good is your Wi-Fi? */
+.wifi { max-width: 860px; }
+.wifi > section { margin-top: 28px; }
+.wifi-card { position: static; max-height: none; border-left: 6px solid var(--level); }
+.wifi-card .life-label { display: flex; justify-content: space-between; }
+.wifi-card meter { width: 100%; }
+.wifi-nearby .list div { grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; }
+.wifi-nearby .list small { margin-left: 10px; }
+.wifi-mine .name { font-weight: 600; }
+.wifi-shares small { color: var(--warning); }
+.wifi-bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
+.wifi-bars i { width: 4px; background: var(--line); border-radius: 1px; }
+.wifi-bars i:nth-child(1) { height: 25%; } .wifi-bars i:nth-child(2) { height: 50%; }
+.wifi-bars i:nth-child(3) { height: 75%; } .wifi-bars i:nth-child(4) { height: 100%; }
+.wifi-bars i.on { background: var(--violet); }
+@media (max-width: 520px) {
+  .wifi-nearby .list div { grid-template-columns: minmax(0, 1fr) auto; }
+  .wifi-nearby .list .value { grid-column: 1; grid-row: 2; font-size: .88rem; }
+  .wifi-nearby .list small { display: block; margin-left: 0; }
+}
+
+/* Which programs use the internet? */
+.traffic-live, .traffic-live + section, .traffic-live ~ section { margin-top: 28px; max-width: 860px; }
+.traffic-lane { display: grid; grid-template-columns: 110px minmax(0, 1fr) 110px; gap: 14px; align-items: center; padding: 6px 0; }
+.traffic-lane svg { width: 100%; height: 44px; display: block; background: var(--plate); border-radius: 6px; }
+.traffic-lane .value { color: var(--dim); font-variant-numeric: tabular-nums; text-align: right; }
+.traffic-down { fill: var(--violet); fill-opacity: .35; stroke: var(--violet); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.traffic-up { fill: var(--pink); fill-opacity: .3; stroke: var(--pink); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.traffic-past .name { color: var(--dim); }
+.traffic-live ~ section .list small { grid-column: 1 / -1; }
+@media (max-width: 860px) {
+  .traffic-lane { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
+  .traffic-lane svg { grid-column: 1 / -1; grid-row: 2; }
+}
+.traffic-live ~ section h3 { margin-top: 18px; }
+.traffic-track { grid-column: 1 / -1; display: block; height: 6px; margin: 6px 0 4px; background: var(--plate); border-radius: 3px; overflow: hidden; }
+.traffic-bar { display: block; height: 100%; background: var(--violet); border-radius: 3px; }
+.traffic-file { overflow-wrap: anywhere; }
+.traffic-history details > summary { margin-top: 18px; cursor: pointer; color: var(--dim); }
+@media (max-width: 520px) {
+  .traffic-live ~ section .list div { grid-template-columns: minmax(0, 1fr); }
+  .traffic-live ~ section .list .name { white-space: normal; }
+}
+
+/* Camera and microphone */
+.privacy { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 28px 40px; margin-top: 28px; }
+.privacy-block > * + * { margin-top: 10px; }
+.privacy-block .alert { color: var(--critical); font-weight: 600; }
+.privacy-block .list div { padding: 7px 0; }
+.privacy-block .list small { grid-column: 1 / -1; overflow-wrap: anywhere; }
+.privacy-block .list li + li { border-top: 1px solid var(--line); }
+.privacy-now .name, .privacy-now .value { color: var(--critical); font-weight: 600; }
+
+/* Browser extensions */
+.extensions-can li { position: relative; padding-left: 18px; margin-top: 4px; }
+.extensions-can li::before { content: "•"; position: absolute; left: 2px; color: var(--dim); }
+.extensions .card .plain { justify-self: start; }
+.extensions { margin-top: 24px; }
+
+/* Odd certificates */
+.certificates-list li > * + * { margin-top: 6px; }
+.certificates-list .category { color: var(--dim); font-size: .92rem; }
+.certificates-list details p { margin: 8px 0; max-width: 70ch; }
+.certificates-facts div { display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr); gap: 0 12px; font-size: .92rem; }
+.certificates-facts dt { color: var(--dim); }
+.certificates-facts dd { overflow-wrap: anywhere; }
+
+/* Has my network or browser been changed? */
+.hijack { max-width: 860px; }
+.hijack-group { margin-top: 30px; }
+.hijack-group .sentences { margin-top: 12px; }
+.hijack-group .sentences li > * + * { margin-top: 6px; }
+.hijack-group .l-unknown { --level: var(--dim); }
+.hijack-detail { overflow-wrap: anywhere; font-size: .92rem; }
+.hijack-group details p { margin-top: 6px; color: var(--ink); max-width: 70ch; }
+.hijack-group .plain { justify-self: start; }
+
+/* Screens */
+.screens .sentences { margin-top: 0; }
+.screens .sentences li:first-child { border-top: 0; padding-top: 4px; }
+.screens .sentences h3 { font-size: 1rem; }
+
+/* Why is there no sound? */
+.sound-part { margin-top: 32px; max-width: 860px; }
+.sound-part h2 { margin-bottom: 8px; }
+.sound-part .l-warning .value { color: var(--warning); }
+.sound-part summary { font-weight: 600; cursor: pointer; }
+.sound-part details ul, .sound-part > ul:not(.list) { margin: 10px 0 0 20px; list-style: disc; }
+.sound-part > ul:not(.list) li { margin-top: 8px; color: var(--dim); max-width: 70ch; }
+.sound-devices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 16px 40px; margin-top: 32px; }
+.sound-devices h2 { margin-bottom: 8px; }
+.sound-devices .list small, .sound-part .list small { grid-column: 1 / -1; overflow-wrap: anywhere; }
+.sound-devices .name { white-space: normal; }
+.sound-used { margin-right: 10px; padding: 1px 8px; border-radius: 20px; border: 1px solid var(--pink); color: var(--pink); font-size: .85rem; white-space: nowrap; }
+
+/* Why won't it print? */
+.printer-cards .card p { overflow-wrap: anywhere; }
+.printer-cards .list div { padding: 6px 0; }
+.printer-cards .list .l-warning .name { color: var(--warning); }
+.printer-cards summary { color: var(--dim); cursor: pointer; }
+.printer-default { margin-right: 10px; padding: 1px 8px; border-radius: 20px; border: 1px solid var(--pink); color: var(--pink); font-size: .85rem; white-space: nowrap; }
+.printer-part { margin-top: 32px; max-width: 860px; }
+.printer-part h2 { margin-bottom: 8px; }
+.printer-part summary { font-weight: 600; cursor: pointer; }
+.printer-part > ul:not(.list) { margin: 10px 0 0 20px; list-style: disc; }
+.printer-part > ul:not(.list) li { margin-top: 8px; color: var(--dim); max-width: 70ch; }
+
+/* Why won't it sleep? */
+.sleep-facts { margin-top: 32px; max-width: 520px; }
+.sleep-facts h2 { margin-bottom: 8px; }
+.sentences li p { overflow-wrap: anywhere; }
+
+/* USB and devices */
+.usb-part { margin-top: 30px; max-width: 860px; }
+.usb-part > h2, .usb-part > summary { margin-bottom: 6px; }
+details.usb-part > summary { cursor: pointer; font-weight: 600; }
+.usb-list summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 16px; padding: 9px 12px;
+  border-radius: 8px; cursor: pointer; }
+.usb-list summary:hover { background: var(--plate); }
+.usb-list summary .name { overflow-wrap: anywhere; }
+.usb-list details > :not(summary) { margin: 4px 12px 12px; }
+.usb-list .health-facts { border-top: 0; padding-top: 0; }
+.usb-list .health-facts div { display: flex; padding: 0; }
+
+/* Bluetooth */
+.bluetooth-radio { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center;
+  gap: 8px 16px; max-width: 70ch; }
+
+/* Devices with problems */
+.problems-firmware { margin-top: 28px; max-width: 860px; }
+.problems-firmware li { color: var(--dim); overflow-wrap: anywhere; margin-top: 6px; }
+.problems-card dd { overflow-wrap: anywhere; min-width: 0; }
+
+.remembered-group { margin-top: 28px; max-width: 860px; }
+.remembered-group .list small { grid-column: 1 / -1; overflow-wrap: anywhere; }
+@media (max-width: 520px) {
+  .remembered-group .list div { grid-template-columns: minmax(0, 1fr); }
+  .remembered-group .list .name { white-space: normal; overflow-wrap: anywhere; }
+}
+
+/* Services: the names under each finding are small buttons that open the card. */
+.services-names { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.services-names button { padding: 4px 10px; text-align: left; max-width: 100%; overflow-wrap: anywhere; }
+.services-group > summary { cursor: pointer; font-weight: 600; margin: 14px 0 4px; }
+.services-group > p { margin: 0 0 6px; }
+
+.activation-value { overflow-wrap: anywhere; min-width: 0; }
+.activation-facts { margin-top: 8px; }
+
+.updates-facts { margin-top: 20px; max-width: 520px; }
+.updates-title { overflow-wrap: anywhere; min-width: 0; }
+.updates-extra { grid-column: 1 / -1; overflow-wrap: anywhere; user-select: all; }
+
+.outdated .plain { justify-self: start; margin-top: 8px; }
+.outdated .plain + .plain { margin-top: 4px; }
+
+.sources-group { margin-top: 28px; }
+.sources-group .list .name { white-space: normal; overflow-wrap: anywhere; }
+.sources-group summary { cursor: pointer; padding: 4px 12px; color: var(--dim); font-weight: 600; }
+.sources-wide .list div { grid-template-columns: minmax(0, 1fr); }
+.sources-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+
+.defaults-wide { grid-column: 1 / -1; overflow-wrap: anywhere; }
+
+.notifications-group > summary { font-weight: 600; margin: 14px 0 4px; color: var(--ink); }
+.notifications-group > p { margin: 0 0 6px; }
+.notifications-wide { grid-column: 1 / -1; overflow-wrap: anywhere; }
+
+.graphics-programs { list-style: none; margin: 0.4rem 0 0; padding: 0; }
+.graphics-programs li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.2rem 1rem;
+  padding: 0.35rem 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.graphics-programs li:first-child { border-top: 0; }
+.graphics-choices { margin: 1.5rem 0; }
+
+.battery-devices { margin: 1.5rem 0; }
+.battery-list { list-style: none; margin: 0; padding: 0; }
+.battery-list li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+  gap: 0.2rem 1rem; padding: 0.45rem 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.battery-list li:first-child { border-top: 0; }
+.battery-list .alert { margin: 0; }
+.battery-level { font-variant-numeric: tabular-nums; }
+.battery-meter { width: 100%; height: 1.2rem; }
+.battery-link { justify-self: start; margin-top: 8px; }
+.battery-title { margin-top: 28px; }
+
+.camera-part { margin-top: 32px; max-width: 860px; }
+.camera-part h2 { margin-bottom: 8px; }
+.camera-part .list small { grid-column: 1 / -1; overflow-wrap: anywhere; }
+.camera-part .list .name { white-space: normal; }
+.camera-part .l-warning .value, .camera-part .l-critical .value { color: var(--level); }
+
+.keyboard-part { margin-top: 32px; max-width: 860px; }
+.keyboard-part h2 { margin-bottom: 8px; }
+.keyboard-part .list small { grid-column: 1 / -1; overflow-wrap: anywhere; }
+.keyboard-part .list .name { white-space: normal; }
+.keyboard-part > ul:not(.list) { margin: 10px 0 0 20px; list-style: disc; }
+.keyboard-part > ul:not(.list) li { margin-top: 8px; color: var(--dim); max-width: 70ch; }
+.keyboard-now { padding: 1px 8px; border-radius: 20px; border: 1px solid var(--pink); color: var(--pink);
+  font-size: .85rem; white-space: nowrap; }
+
+.clock-now { margin-top: 8px; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+
+/* What grew */
+.grown { margin-top: 24px; }
+.grown-list { margin-top: 24px; }
+.grown-list summary .name { overflow-wrap: anywhere; }
+.grown-path { overflow-wrap: anywhere; font-size: .92rem; color: var(--dim); }
+.grown-alert { color: var(--critical); margin-top: 10px; }
+.grown-where { margin-top: 20px; }
+
+/* Virtual machines */
+.virtual-path { overflow-wrap: anywhere; }
+.virtual-list details .virtual-path { font-size: .92rem; }
+.virtual-disks { margin: 0 0 8px 24px; }
+.virtual-disks li { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 12px; padding: 2px 0; }
+.virtual-disks .value { color: var(--dim); font-variant-numeric: tabular-nums; }
+.virtual-list details h3 { margin: 8px 0 4px 24px; }
+.virtual-where { margin-top: 20px; }
+
+/* Environment variables */
+.variables-frame { margin-top: 30px; }
+.variables-frame > section > h2 { font-size: 1rem; color: var(--dim); padding: 0 12px; margin-bottom: 4px; }
+.variables-list .name { white-space: normal; overflow-wrap: anywhere; }
+.variables-where { color: var(--dim); font-size: .88rem; grid-column: 1 / -1; overflow-wrap: anywhere; }
+.variables-value { font-family: ui-monospace, "Cascadia Mono", Consolas, "Ubuntu Mono", monospace; font-size: .92rem;
+  overflow-wrap: anywhere; }
+.variables-raw { overflow-wrap: anywhere; font-size: .92rem; }
+.variables-problems p, .variables-problems h2 { overflow-wrap: anywhere; }
+.variables-problems .plain { justify-self: start; margin-top: 8px; }
+.variables-how { margin-top: 36px; max-width: 70ch; }
+.variables-how p + p { margin-top: 8px; }
+
+/* Time spent */
+.timespent-list { margin: 24px 0 8px; }
+.timespent-list li { display: grid; gap: 4px; padding: 10px 0; border-top: 1px solid var(--line); }
+.timespent-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 16px; }
+.timespent-top .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.timespent-top .value { color: var(--dim); font-variant-numeric: tabular-nums; }
+.timespent-list small { color: var(--dim); font-size: .88rem; }
+.timespent-facts { margin-top: 20px; }
+.timespent-compare { margin-top: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.timespent-notes { margin-top: 12px; }
+.timespent-notes .note + .note { margin-top: 10px; }
+
+/* Just installed */
+.installed-list { margin-top: 24px; }
+.installed-list > li { padding: 16px 0; border-top: 1px solid var(--line); }
+.installed-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.installed-top .name { overflow-wrap: anywhere; }
+.installed-main h2 { font-size: 1.05rem; }
+.installed-kind { color: var(--dim); font-size: .85rem; border: 1px solid var(--line); border-radius: 6px; padding: 0 6px; }
+.installed-list .dim { overflow-wrap: anywhere; }
+.installed-list details { margin-top: 4px; }
+.installed-list details p { margin-top: 4px; }
+.installed-batch { margin: 12px 0 0 16px; padding-left: 14px; border-left: 2px solid var(--line); }
+.installed-batch > p { color: var(--dim); font-size: .92rem; }
+.installed-sub { padding: 8px 0; }
+.installed-sub + .installed-sub { border-top: 1px solid var(--line); }
+.installed-extras { margin: 10px 0 0 16px; }
+.installed-notes { margin-top: 20px; }
+.installed-notes .note + .note { margin-top: 10px; }
+.installed-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+
+.drivers-groups { margin-top: 28px; }
+.drivers-groups details { margin-top: 10px; }
+.drivers-groups .list div { grid-template-columns: minmax(0, 1fr); }
+.drivers-groups .list .name { white-space: normal; overflow-wrap: anywhere; }
+.drivers-flagged .name { color: var(--warning); font-weight: 600; }
+.drivers-facts { display: block; color: var(--dim); overflow-wrap: anywhere; margin-top: 4px; }
+.drivers-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 20px; }
+
+.drives-name { overflow-wrap: anywhere; }
+.drives-facts { display: block; color: var(--dim); overflow-wrap: anywhere; margin-top: 4px; }
+.drives-shortcuts { margin-top: 28px; }
+.drives-shortcuts .list div { grid-template-columns: minmax(0, 1fr); }
+.drives-shortcuts .list small { overflow-wrap: anywhere; }
+
+@media (max-width: 860px) {
+  body { padding: 0 16px 24px; }
+  .find { order: 3; flex-basis: 100%; max-width: none; }
+  #nav { margin-bottom: 26px; }
+  .status, .programs, .explorer, .talk { grid-template-columns: minmax(0, 1fr); }
+  .status, .explorer { gap: 32px; }
+  .explorer .side { position: static; order: -1; }
+  .card { position: static; max-height: none; padding: 20px; }
+  .card.empty, .programs.open .left { display: none; }
+  .back { display: inline-block; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before { transition: none !important; animation: none !important; } }

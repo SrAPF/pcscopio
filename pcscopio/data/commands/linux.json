@@ -1,0 +1,4122 @@
+[
+  {
+    "names": [
+      "*"
+    ],
+    "what": {
+      "en": "Options that almost every command understands.",
+      "es": "Opciones que entienden casi todos los comandos."
+    },
+    "options": [
+      {
+        "names": [
+          "--help"
+        ],
+        "runs": "nothing",
+        "what": {
+          "en": "Shows the instructions and does nothing else.",
+          "es": "Muestra las instrucciones y no hace nada más."
+        }
+      },
+      {
+        "names": [
+          "--version"
+        ],
+        "runs": "nothing",
+        "what": {
+          "en": "Shows the version.",
+          "es": "Muestra la versión."
+        }
+      },
+      {
+        "names": [
+          "-v",
+          "--verbose"
+        ],
+        "what": {
+          "en": "Tells you more about what it is doing.",
+          "es": "Cuenta con más detalle lo que va haciendo."
+        }
+      },
+      {
+        "names": [
+          "--quiet"
+        ],
+        "what": {
+          "en": "Says less while it works.",
+          "es": "Cuenta menos mientras trabaja."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "ls",
+      "ll",
+      "la"
+    ],
+    "what": {
+      "en": "Lists what is in a folder.",
+      "es": "Muestra lo que hay en una carpeta."
+    },
+    "options": [
+      {
+        "names": [
+          "-l"
+        ],
+        "what": {
+          "en": "With details: permissions, owner, size and date.",
+          "es": "Con detalles: permisos, dueño, tamaño y fecha."
+        }
+      },
+      {
+        "names": [
+          "-a",
+          "--all",
+          "-A"
+        ],
+        "what": {
+          "en": "Includes hidden files.",
+          "es": "Incluye los archivos ocultos."
+        }
+      },
+      {
+        "names": [
+          "-h",
+          "--human-readable"
+        ],
+        "what": {
+          "en": "Sizes that are easy to read.",
+          "es": "Tamaños fáciles de leer."
+        }
+      },
+      {
+        "names": [
+          "-R",
+          "--recursive"
+        ],
+        "what": {
+          "en": "Includes the folders inside.",
+          "es": "Incluye las carpetas de dentro."
+        }
+      },
+      {
+        "names": [
+          "-t"
+        ],
+        "what": {
+          "en": "Newest first.",
+          "es": "Primero lo más reciente."
+        }
+      },
+      {
+        "names": [
+          "-S"
+        ],
+        "what": {
+          "en": "Biggest first.",
+          "es": "Primero lo más grande."
+        }
+      },
+      {
+        "names": [
+          "-r"
+        ],
+        "what": {
+          "en": "In reverse order.",
+          "es": "En orden inverso."
+        }
+      },
+      {
+        "names": [
+          "-d",
+          "-1",
+          "--color"
+        ],
+        "what": {
+          "en": "Changes how the list looks.",
+          "es": "Cambia cómo se ve la lista."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "cd",
+      "pushd",
+      "popd"
+    ],
+    "what": {
+      "en": "Moves to another folder.",
+      "es": "Se mueve a otra carpeta."
+    }
+  },
+  {
+    "names": [
+      "pwd"
+    ],
+    "what": {
+      "en": "Says which folder you are in.",
+      "es": "Dice en qué carpeta estás."
+    }
+  },
+  {
+    "names": [
+      "cat"
+    ],
+    "what": {
+      "en": "Shows what is inside a file.",
+      "es": "Muestra lo que hay dentro de un archivo."
+    },
+    "options": [
+      {
+        "names": [
+          "-n"
+        ],
+        "what": {
+          "en": "Numbers the lines.",
+          "es": "Numera las líneas."
+        }
+      },
+      {
+        "names": [
+          "-A"
+        ],
+        "what": {
+          "en": "Shows hidden characters too.",
+          "es": "Muestra también los caracteres ocultos."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "head"
+    ],
+    "what": {
+      "en": "Shows the first lines.",
+      "es": "Muestra las primeras líneas."
+    },
+    "options": [
+      {
+        "names": [
+          "-n",
+          "-c"
+        ],
+        "value": true,
+        "what": {
+          "en": "How much to show.",
+          "es": "Cuánto enseña."
+        }
+      },
+      {
+        "names": [
+          "-#"
+        ],
+        "what": {
+          "en": "How many lines.",
+          "es": "Cuántas líneas."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "tail"
+    ],
+    "what": {
+      "en": "Shows the last lines.",
+      "es": "Muestra las últimas líneas."
+    },
+    "options": [
+      {
+        "names": [
+          "-n",
+          "-c"
+        ],
+        "value": true,
+        "what": {
+          "en": "How much to show.",
+          "es": "Cuánto enseña."
+        }
+      },
+      {
+        "names": [
+          "-f",
+          "-F",
+          "--follow"
+        ],
+        "what": {
+          "en": "Keeps watching for new lines.",
+          "es": "Se queda mirando si llegan líneas nuevas."
+        }
+      },
+      {
+        "names": [
+          "-#"
+        ],
+        "what": {
+          "en": "How many lines.",
+          "es": "Cuántas líneas."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "less",
+      "more"
+    ],
+    "what": {
+      "en": "Shows a text page by page.",
+      "es": "Muestra un texto página a página."
+    },
+    "options": [
+      {
+        "names": [
+          "-N",
+          "-S",
+          "-R",
+          "-i",
+          "-F",
+          "-X",
+          "-r",
+          "+F",
+          "+G"
+        ],
+        "what": {
+          "en": "Changes how it is shown.",
+          "es": "Cambia cómo se muestra."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "tree"
+    ],
+    "what": {
+      "en": "Draws a folder with the ones inside.",
+      "es": "Dibuja una carpeta con las de dentro."
+    },
+    "options": [
+      {
+        "names": [
+          "-L",
+          "-I",
+          "-P"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which part to show.",
+          "es": "Qué parte enseña."
+        }
+      },
+      {
+        "names": [
+          "-a",
+          "-d",
+          "-f",
+          "-h",
+          "-s",
+          "-p",
+          "-D",
+          "-C",
+          "-J",
+          "-i",
+          "--du",
+          "--dirsfirst"
+        ],
+        "what": {
+          "en": "Changes what it shows.",
+          "es": "Cambia lo que enseña."
+        }
+      },
+      {
+        "names": [
+          "-o"
+        ],
+        "value": true,
+        "risk": "change",
+        "what": {
+          "en": "Saves it in this file.",
+          "es": "Lo guarda en este archivo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "grep",
+      "egrep",
+      "fgrep",
+      "rg"
+    ],
+    "what": {
+      "en": "Looks for a text and shows the lines that have it.",
+      "es": "Busca un texto y muestra las líneas donde aparece."
+    },
+    "options": [
+      {
+        "names": [
+          "-i"
+        ],
+        "what": {
+          "en": "Ignores capital letters.",
+          "es": "No distingue mayúsculas."
+        }
+      },
+      {
+        "names": [
+          "-r",
+          "-R"
+        ],
+        "what": {
+          "en": "Searches inside folders too.",
+          "es": "Busca también dentro de las carpetas."
+        }
+      },
+      {
+        "names": [
+          "-v"
+        ],
+        "what": {
+          "en": "Shows the lines that do NOT have it.",
+          "es": "Muestra las líneas que NO lo tienen."
+        }
+      },
+      {
+        "names": [
+          "-E",
+          "-F",
+          "-P",
+          "-w",
+          "-x"
+        ],
+        "what": {
+          "en": "Changes how the text is compared.",
+          "es": "Cambia cómo se compara el texto."
+        }
+      },
+      {
+        "names": [
+          "-e"
+        ],
+        "value": true,
+        "what": {
+          "en": "The text to look for.",
+          "es": "El texto que busca."
+        }
+      },
+      {
+        "names": [
+          "-n",
+          "-H",
+          "-h",
+          "-o",
+          "-c",
+          "-l",
+          "-L",
+          "-q",
+          "-s",
+          "-a",
+          "--color"
+        ],
+        "what": {
+          "en": "Changes what it shows for each result.",
+          "es": "Cambia lo que enseña de cada resultado."
+        }
+      },
+      {
+        "names": [
+          "-A",
+          "-B",
+          "-C",
+          "-m"
+        ],
+        "value": true,
+        "what": {
+          "en": "How many lines to show.",
+          "es": "Cuántas líneas enseña."
+        }
+      },
+      {
+        "names": [
+          "--include",
+          "--exclude",
+          "--exclude-dir"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which files to look at.",
+          "es": "En qué archivos mira."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "find"
+    ],
+    "what": {
+      "en": "Looks for files and folders.",
+      "es": "Busca archivos y carpetas."
+    },
+    "options": [
+      {
+        "names": [
+          "-name",
+          "-iname",
+          "-path",
+          "-ipath",
+          "-regex"
+        ],
+        "value": true,
+        "what": {
+          "en": "By name.",
+          "es": "Por su nombre."
+        }
+      },
+      {
+        "names": [
+          "-type"
+        ],
+        "value": true,
+        "what": {
+          "en": "Only files (f) or only folders (d).",
+          "es": "Solo archivos (f) o solo carpetas (d)."
+        }
+      },
+      {
+        "names": [
+          "-size",
+          "-mtime",
+          "-mmin",
+          "-atime",
+          "-ctime",
+          "-newer",
+          "-user",
+          "-group",
+          "-perm"
+        ],
+        "value": true,
+        "what": {
+          "en": "By size, date, owner or permissions.",
+          "es": "Por tamaño, fecha, dueño o permisos."
+        }
+      },
+      {
+        "names": [
+          "-maxdepth",
+          "-mindepth"
+        ],
+        "value": true,
+        "what": {
+          "en": "How many folders deep to go.",
+          "es": "Cuántas carpetas hacia dentro llega."
+        }
+      },
+      {
+        "names": [
+          "-print",
+          "-print0",
+          "-ls",
+          "-empty",
+          "-not",
+          "-o",
+          "-or",
+          "-a",
+          "-and",
+          "-xdev",
+          "-mount",
+          "-L"
+        ],
+        "what": {
+          "en": "Adjusts the search or how results are shown.",
+          "es": "Ajusta la búsqueda o cómo se muestran los resultados."
+        }
+      },
+      {
+        "names": [
+          "-printf"
+        ],
+        "value": true,
+        "what": {
+          "en": "How to show each result.",
+          "es": "Cómo muestra cada resultado."
+        }
+      },
+      {
+        "names": [
+          "-prune"
+        ],
+        "what": {
+          "en": "Skips that folder.",
+          "es": "Se salta esa carpeta."
+        }
+      },
+      {
+        "names": [
+          "-delete"
+        ],
+        "risk": "change",
+        "signs": [
+          "delete_many"
+        ],
+        "what": {
+          "en": "Deletes everything it finds.",
+          "es": "Borra todo lo que encuentra."
+        }
+      },
+      {
+        "names": [
+          "-exec",
+          "-execdir",
+          "-ok"
+        ],
+        "value": "rest",
+        "runs": "same",
+        "what": {
+          "en": "Runs this command on each thing it finds.",
+          "es": "Ejecuta este comando con cada cosa que encuentra."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "wc"
+    ],
+    "what": {
+      "en": "Counts lines, words or letters.",
+      "es": "Cuenta líneas, palabras o letras."
+    },
+    "options": [
+      {
+        "names": [
+          "-l",
+          "-w",
+          "-c",
+          "-m"
+        ],
+        "what": {
+          "en": "What to count.",
+          "es": "Qué cuenta."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "sort"
+    ],
+    "what": {
+      "en": "Puts lines in order.",
+      "es": "Ordena las líneas."
+    },
+    "options": [
+      {
+        "names": [
+          "-n",
+          "-r",
+          "-h",
+          "-u",
+          "-f",
+          "-V"
+        ],
+        "what": {
+          "en": "Changes the order or removes repeated lines.",
+          "es": "Cambia el orden o quita las repetidas."
+        }
+      },
+      {
+        "names": [
+          "-k",
+          "-t"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which column to sort by.",
+          "es": "Por qué columna ordena."
+        }
+      },
+      {
+        "names": [
+          "-o"
+        ],
+        "value": true,
+        "risk": "change",
+        "what": {
+          "en": "Saves the result in this file.",
+          "es": "Guarda el resultado en este archivo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "uniq"
+    ],
+    "words": 1,
+    "what": {
+      "en": "Joins repeated lines.",
+      "es": "Junta las líneas repetidas."
+    },
+    "options": [
+      {
+        "names": [
+          "-c",
+          "-d",
+          "-u",
+          "-i",
+          "--count"
+        ],
+        "what": {
+          "en": "Counts them or chooses which ones to show.",
+          "es": "Las cuenta o elige cuáles enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "cut"
+    ],
+    "what": {
+      "en": "Keeps only some columns.",
+      "es": "Se queda solo con algunas columnas."
+    },
+    "options": [
+      {
+        "names": [
+          "-d",
+          "-f",
+          "-c",
+          "-b",
+          "--delimiter",
+          "--fields"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which part of each line.",
+          "es": "Qué parte de cada línea."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "tr"
+    ],
+    "what": {
+      "en": "Swaps or removes letters in a text.",
+      "es": "Cambia o quita letras de un texto."
+    },
+    "options": [
+      {
+        "names": [
+          "-d",
+          "-s",
+          "-c"
+        ],
+        "what": {
+          "en": "Removes them or joins the repeated ones.",
+          "es": "Las quita o junta las repetidas."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "awk",
+      "gawk",
+      "mawk"
+    ],
+    "runs": "script",
+    "what": {
+      "en": "Picks parts of each line of a text.",
+      "es": "Saca partes de cada línea de un texto."
+    },
+    "options": [
+      {
+        "names": [
+          "-F",
+          "-v"
+        ],
+        "value": true,
+        "what": {
+          "en": "How to read each line.",
+          "es": "Cómo lee cada línea."
+        }
+      },
+      {
+        "names": [
+          "-f"
+        ],
+        "value": true,
+        "runs": "nothing",
+        "signs": [
+          "local"
+        ],
+        "what": {
+          "en": "Follows the instructions in this file.",
+          "es": "Sigue las instrucciones de este archivo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "sed"
+    ],
+    "runs": "script",
+    "what": {
+      "en": "Replaces or picks parts of a text and shows the result.",
+      "es": "Cambia o saca partes de un texto y muestra el resultado."
+    },
+    "options": [
+      {
+        "names": [
+          "-i",
+          "--in-place"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Saves the change in the file itself.",
+          "es": "Guarda el cambio en el propio archivo."
+        }
+      },
+      {
+        "names": [
+          "-e",
+          "--expression"
+        ],
+        "value": true,
+        "runs": "script",
+        "what": {
+          "en": "What to replace.",
+          "es": "Qué cambia."
+        }
+      },
+      {
+        "names": [
+          "-f",
+          "--file"
+        ],
+        "value": true,
+        "runs": "nothing",
+        "signs": [
+          "local"
+        ],
+        "what": {
+          "en": "Follows the instructions in this file.",
+          "es": "Sigue las instrucciones de este archivo."
+        }
+      },
+      {
+        "names": [
+          "-n",
+          "-E",
+          "-r",
+          "-s",
+          "-z"
+        ],
+        "what": {
+          "en": "Changes how it reads and shows the text.",
+          "es": "Cambia cómo lee y muestra el texto."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "diff",
+      "cmp"
+    ],
+    "what": {
+      "en": "Compares two files.",
+      "es": "Compara dos archivos."
+    },
+    "options": [
+      {
+        "names": [
+          "-u",
+          "-r",
+          "-y",
+          "-w",
+          "-i",
+          "-q"
+        ],
+        "what": {
+          "en": "Changes how it compares.",
+          "es": "Cambia cómo compara."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "file",
+      "stat"
+    ],
+    "what": {
+      "en": "Says what kind of file it is and its details.",
+      "es": "Dice qué tipo de archivo es y sus detalles."
+    },
+    "options": [
+      {
+        "names": [
+          "-c",
+          "--format"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to show.",
+          "es": "Qué enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "command"
+    ],
+    "runs": "rest",
+    "what": {
+      "en": "Runs the command that follows, skipping shortcuts with the same name.",
+      "es": "Ejecuta el comando que sigue, saltándose los atajos con el mismo nombre."
+    },
+    "options": [
+      {
+        "names": [
+          "-v",
+          "-V"
+        ],
+        "runs": "nothing",
+        "what": {
+          "en": "Only says where it is.",
+          "es": "Solo dice dónde está."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "which",
+      "whereis",
+      "type"
+    ],
+    "what": {
+      "en": "Says where a program is.",
+      "es": "Dice dónde está un programa."
+    },
+    "options": [
+      {
+        "names": [
+          "-v",
+          "-a",
+          "-p"
+        ],
+        "what": {
+          "en": "Changes what it shows.",
+          "es": "Cambia lo que enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "du"
+    ],
+    "what": {
+      "en": "Adds up how much folders take.",
+      "es": "Suma lo que ocupan las carpetas."
+    },
+    "options": [
+      {
+        "names": [
+          "-h",
+          "-s",
+          "-a",
+          "-c",
+          "-x",
+          "-k",
+          "-m"
+        ],
+        "what": {
+          "en": "Changes how it adds up and shows it.",
+          "es": "Cambia cómo lo suma y lo muestra."
+        }
+      },
+      {
+        "names": [
+          "-d",
+          "--max-depth"
+        ],
+        "value": true,
+        "what": {
+          "en": "How many folders deep to show.",
+          "es": "Cuántas carpetas hacia dentro enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "df"
+    ],
+    "what": {
+      "en": "Says how much room each disk has.",
+      "es": "Dice cuánto sitio queda en cada disco."
+    },
+    "options": [
+      {
+        "names": [
+          "-h",
+          "-T",
+          "-i",
+          "-a"
+        ],
+        "what": {
+          "en": "Changes how it is shown.",
+          "es": "Cambia cómo se muestra."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "hostname",
+      "arch"
+    ],
+    "words": 0,
+    "what": {
+      "en": "Shows the name or the kind of this computer.",
+      "es": "Muestra el nombre o el tipo de este ordenador."
+    },
+    "options": [
+      {
+        "names": [
+          "-s",
+          "-f",
+          "-i",
+          "-I",
+          "-d",
+          "-a",
+          "-A",
+          "-y"
+        ],
+        "what": {
+          "en": "Chooses what to show.",
+          "es": "Elige qué enseña."
+        }
+      },
+      {
+        "names": [
+          "-F",
+          "-b"
+        ],
+        "value": true,
+        "risk": "change",
+        "what": {
+          "en": "Changes the name.",
+          "es": "Cambia el nombre."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "free",
+      "uptime",
+      "uname",
+      "whoami",
+      "id",
+      "groups",
+      "who",
+      "w",
+      "nproc",
+      "lscpu",
+      "lsb_release",
+      "lsusb",
+      "lspci",
+      "printenv",
+      "locale"
+    ],
+    "what": {
+      "en": "Shows information about the computer or your user.",
+      "es": "Muestra información del ordenador o de tu usuario."
+    },
+    "options": [
+      {
+        "names": [
+          "-a",
+          "-h",
+          "-m",
+          "-g",
+          "-r",
+          "-s",
+          "-n",
+          "-u",
+          "-I",
+          "-t",
+          "-k",
+          "-d",
+          "-c"
+        ],
+        "what": {
+          "en": "Chooses what to show.",
+          "es": "Elige qué enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "date"
+    ],
+    "words": 0,
+    "what": {
+      "en": "Shows the date and time.",
+      "es": "Muestra la fecha y la hora."
+    },
+    "options": [
+      {
+        "names": [
+          "+*"
+        ],
+        "what": {
+          "en": "In this format.",
+          "es": "Con este formato."
+        }
+      },
+      {
+        "names": [
+          "-d",
+          "--date"
+        ],
+        "value": true,
+        "what": {
+          "en": "Another date.",
+          "es": "Otra fecha."
+        }
+      },
+      {
+        "names": [
+          "-r",
+          "--reference"
+        ],
+        "value": true,
+        "what": {
+          "en": "The date of this file.",
+          "es": "La fecha de este archivo."
+        }
+      },
+      {
+        "names": [
+          "-u",
+          "-I",
+          "-R",
+          "--iso-8601",
+          "--utc"
+        ],
+        "what": {
+          "en": "Changes how it is shown.",
+          "es": "Cambia cómo se muestra."
+        }
+      },
+      {
+        "names": [
+          "-s",
+          "--set"
+        ],
+        "value": true,
+        "risk": "change",
+        "what": {
+          "en": "Changes the clock.",
+          "es": "Cambia el reloj."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "lsblk",
+      "blkid"
+    ],
+    "what": {
+      "en": "Lists the disks.",
+      "es": "Muestra los discos."
+    },
+    "options": [
+      {
+        "names": [
+          "-f",
+          "-a",
+          "-p"
+        ],
+        "what": {
+          "en": "With more details.",
+          "es": "Con más detalles."
+        }
+      },
+      {
+        "names": [
+          "-o"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to show.",
+          "es": "Qué enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "ps",
+      "top",
+      "htop"
+    ],
+    "letters": true,
+    "what": {
+      "en": "Lists the programs that are running.",
+      "es": "Muestra los programas que se están ejecutando."
+    },
+    "options": [
+      {
+        "names": [
+          "-a",
+          "-e",
+          "-A",
+          "-x"
+        ],
+        "what": {
+          "en": "Those of every user.",
+          "es": "Los de todos los usuarios."
+        }
+      },
+      {
+        "names": [
+          "-u",
+          "-f",
+          "-l",
+          "-w"
+        ],
+        "what": {
+          "en": "With more details.",
+          "es": "Con más detalles."
+        }
+      },
+      {
+        "names": [
+          "-p",
+          "-o",
+          "-n"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which ones or what to show.",
+          "es": "Cuáles o qué enseña."
+        }
+      },
+      {
+        "names": [
+          "-b",
+          "-H",
+          "-d"
+        ],
+        "what": {
+          "en": "Changes how they are shown.",
+          "es": "Cambia cómo se muestran."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "dmesg"
+    ],
+    "what": {
+      "en": "Shows what the heart of Linux has been writing down.",
+      "es": "Muestra lo que el corazón de Linux ha ido anotando."
+    },
+    "options": [
+      {
+        "names": [
+          "-w",
+          "-T",
+          "-H",
+          "-x",
+          "-k",
+          "-u",
+          "-e",
+          "-r"
+        ],
+        "what": {
+          "en": "Changes what it shows.",
+          "es": "Cambia lo que enseña."
+        }
+      },
+      {
+        "names": [
+          "-l",
+          "--level"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which part to show.",
+          "es": "Qué parte enseña."
+        }
+      },
+      {
+        "names": [
+          "-c",
+          "-C"
+        ],
+        "risk": "change",
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Clears the notes.",
+          "es": "Vacía las anotaciones."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "journalctl",
+      "last"
+    ],
+    "what": {
+      "en": "Shows what the system has been writing down.",
+      "es": "Muestra lo que el sistema ha ido anotando."
+    },
+    "options": [
+      {
+        "names": [
+          "-u",
+          "-n",
+          "-p",
+          "--since",
+          "--until"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which part to show.",
+          "es": "Qué parte enseña."
+        }
+      },
+      {
+        "names": [
+          "-f",
+          "-x",
+          "-e",
+          "-b",
+          "-k",
+          "-r",
+          "-w",
+          "-T",
+          "-H",
+          "--no-pager"
+        ],
+        "what": {
+          "en": "Changes what it shows.",
+          "es": "Cambia lo que enseña."
+        }
+      },
+      {
+        "names": [
+          "--vacuum-time",
+          "--vacuum-size"
+        ],
+        "value": true,
+        "risk": "change",
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Deletes the old notes.",
+          "es": "Borra las anotaciones antiguas."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "lsof",
+      "ss",
+      "netstat"
+    ],
+    "what": {
+      "en": "Shows which programs have files or connections open.",
+      "es": "Muestra qué programas tienen archivos o conexiones abiertos."
+    },
+    "options": [
+      {
+        "names": [
+          "-t",
+          "-u",
+          "-l",
+          "-n",
+          "-p",
+          "-a",
+          "-P",
+          "-r",
+          "-o",
+          "-b",
+          "-s"
+        ],
+        "what": {
+          "en": "Changes what it shows.",
+          "es": "Cambia lo que enseña."
+        }
+      },
+      {
+        "names": [
+          "-i"
+        ],
+        "what": {
+          "en": "Only connections.",
+          "es": "Solo conexiones."
+        }
+      },
+      {
+        "names": [
+          "+D"
+        ],
+        "value": true,
+        "what": {
+          "en": "Inside this folder.",
+          "es": "Dentro de esta carpeta."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "ifconfig"
+    ],
+    "words": 1,
+    "what": {
+      "en": "Shows or changes the network cards.",
+      "es": "Muestra o cambia las tarjetas de red."
+    },
+    "options": [
+      {
+        "names": [
+          "-a",
+          "-s"
+        ],
+        "what": {
+          "en": "Changes what it shows.",
+          "es": "Cambia lo que enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "ip"
+    ],
+    "what": {
+      "en": "Shows or changes the network settings.",
+      "es": "Muestra o cambia la configuración de red."
+    },
+    "options": [
+      {
+        "names": [
+          "-4",
+          "-6",
+          "-br",
+          "-c",
+          "-s",
+          "-a"
+        ],
+        "what": {
+          "en": "Changes what it shows.",
+          "es": "Cambia lo que enseña."
+        }
+      }
+    ],
+    "subcommands": [
+      {
+        "names": [
+          "addr",
+          "a",
+          "address",
+          "route",
+          "r",
+          "link",
+          "l",
+          "neigh",
+          "n"
+        ],
+        "what": {
+          "en": "Addresses, routes or network cards.",
+          "es": "Direcciones, rutas o tarjetas de red."
+        },
+        "subcommands": [
+          {
+            "names": [
+              "show",
+              "s",
+              "sh",
+              "list",
+              "lst",
+              "ls",
+              "get"
+            ],
+            "what": {
+              "en": "Shows them.",
+              "es": "Las muestra."
+            }
+          },
+          {
+            "names": [
+              "add",
+              "del",
+              "delete",
+              "set",
+              "flush",
+              "replace",
+              "change"
+            ],
+            "risk": "change",
+            "what": {
+              "en": "Changes them.",
+              "es": "Las cambia."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "names": [
+      "dig",
+      "nslookup",
+      "host",
+      "traceroute",
+      "mtr",
+      "whois"
+    ],
+    "signs": [
+      "asks"
+    ],
+    "what": {
+      "en": "Asks about an address on the internet.",
+      "es": "Pregunta por una dirección de internet."
+    },
+    "options": [
+      {
+        "names": [
+          "+*",
+          "-x",
+          "-n",
+          "-4",
+          "-6",
+          "-r"
+        ],
+        "what": {
+          "en": "Changes what it asks or shows.",
+          "es": "Cambia lo que pregunta o enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "echo",
+      "printf"
+    ],
+    "what": {
+      "en": "Writes a text on the screen.",
+      "es": "Escribe un texto en la pantalla."
+    },
+    "options": [
+      {
+        "names": [
+          "-e",
+          "-n",
+          "-E"
+        ],
+        "what": {
+          "en": "Changes how the text is written.",
+          "es": "Cambia cómo se escribe el texto."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "history"
+    ],
+    "words": 1,
+    "what": {
+      "en": "Shows the commands you have used.",
+      "es": "Muestra los comandos que has usado."
+    },
+    "options": [
+      {
+        "names": [
+          "-c",
+          "-d",
+          "-w",
+          "-a",
+          "-r",
+          "-n",
+          "-s"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Clears or changes the list.",
+          "es": "Vacía o cambia la lista."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "true",
+      "false",
+      "exit",
+      "sleep",
+      "wait",
+      "clear",
+      "break",
+      "continue",
+      "return",
+      "read",
+      "seq",
+      "test",
+      "[",
+      "[[",
+      "basename",
+      "dirname",
+      "realpath",
+      "readlink",
+      "tty",
+      ":"
+    ],
+    "what": {
+      "en": "A small helper that changes nothing on its own.",
+      "es": "Una pequeña ayuda que por sí sola no cambia nada."
+    },
+    "options": [
+      {
+        "names": [
+          "-f",
+          "-d",
+          "-e",
+          "-z",
+          "-n",
+          "-x",
+          "-s",
+          "-L",
+          "-w",
+          "-eq",
+          "-ne",
+          "-gt",
+          "-lt",
+          "-ge",
+          "-le"
+        ],
+        "what": {
+          "en": "What it checks.",
+          "es": "Lo que comprueba."
+        }
+      },
+      {
+        "names": [
+          "-r"
+        ],
+        "what": {
+          "en": "Reads the text as it is.",
+          "es": "Lee el texto tal cual."
+        }
+      },
+      {
+        "names": [
+          "-p"
+        ],
+        "value": true,
+        "what": {
+          "en": "The question to ask you.",
+          "es": "La pregunta que te hace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "for",
+      "case",
+      "select"
+    ],
+    "what": {
+      "en": "Repeats or chooses what comes next, depending on each item.",
+      "es": "Repite o elige lo que viene después, según cada elemento."
+    }
+  },
+  {
+    "names": [
+      "function"
+    ],
+    "what": {
+      "en": "Gives a name to a group of commands, to use them later.",
+      "es": "Da nombre a un grupo de comandos, para usarlo después."
+    }
+  },
+  {
+    "names": [
+      "man",
+      "info",
+      "help",
+      "tldr"
+    ],
+    "what": {
+      "en": "Shows the manual of a command.",
+      "es": "Muestra el manual de un comando."
+    },
+    "options": [
+      {
+        "names": [
+          "-k",
+          "-f",
+          "-a"
+        ],
+        "what": {
+          "en": "Looks for manuals.",
+          "es": "Busca manuales."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "md5sum",
+      "sha1sum",
+      "sha256sum",
+      "sha512sum",
+      "cksum"
+    ],
+    "what": {
+      "en": "Works out the fingerprint of a file, to check that it arrived complete.",
+      "es": "Calcula la huella de un archivo, para comprobar que llegó entero."
+    },
+    "options": [
+      {
+        "names": [
+          "-c",
+          "--check"
+        ],
+        "what": {
+          "en": "Compares it with the one you have.",
+          "es": "La compara con la que tienes."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "xxd"
+    ],
+    "words": 1,
+    "what": {
+      "en": "Shows a file byte by byte. With a second file, it writes the result there.",
+      "es": "Muestra un archivo byte a byte. Con un segundo archivo, escribe ahí el resultado."
+    },
+    "options": [
+      {
+        "names": [
+          "-r",
+          "-p",
+          "-i",
+          "-b",
+          "-u"
+        ],
+        "what": {
+          "en": "Changes how it is shown.",
+          "es": "Cambia cómo se muestra."
+        }
+      },
+      {
+        "names": [
+          "-l",
+          "-s",
+          "-c",
+          "-g"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which part to show.",
+          "es": "Qué parte enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "yq"
+    ],
+    "what": {
+      "en": "Shows part of a data file.",
+      "es": "Muestra parte de un archivo de datos."
+    },
+    "options": [
+      {
+        "names": [
+          "-r",
+          "-P",
+          "-e",
+          "-C",
+          "-M"
+        ],
+        "what": {
+          "en": "Changes how it is shown.",
+          "es": "Cambia cómo se muestra."
+        }
+      },
+      {
+        "names": [
+          "-i",
+          "--inplace"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Saves the change in the file itself.",
+          "es": "Guarda el cambio en el propio archivo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "zcat",
+      "zless",
+      "zgrep",
+      "paste",
+      "join",
+      "expand",
+      "fmt",
+      "cal",
+      "expr",
+      "jobs",
+      "lsmod",
+      "modinfo",
+      "vmstat",
+      "iostat"
+    ],
+    "what": {
+      "en": "Shows information, or a text in another way.",
+      "es": "Muestra información, o un texto de otra forma."
+    }
+  },
+  {
+    "names": [
+      "od",
+      "comm",
+      "jq",
+      "column",
+      "nl",
+      "tac",
+      "rev",
+      "fold",
+      "hexdump",
+      "strings"
+    ],
+    "what": {
+      "en": "Shows a text or file in another way.",
+      "es": "Muestra un texto o archivo de otra forma."
+    },
+    "options": [
+      {
+        "names": [
+          "-r",
+          "-c",
+          "-t",
+          "-s",
+          "-C",
+          "-n",
+          "-p"
+        ],
+        "what": {
+          "en": "Changes how it is shown.",
+          "es": "Cambia cómo se muestra."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "base64"
+    ],
+    "what": {
+      "en": "Turns data into letters, or back again. It is used to send files, and also to hide things.",
+      "es": "Convierte datos en letras, o al revés. Se usa para enviar archivos y también para esconder cosas."
+    },
+    "options": [
+      {
+        "names": [
+          "-d",
+          "-D",
+          "--decode"
+        ],
+        "signs": [
+          "decode"
+        ],
+        "what": {
+          "en": "Back to the original.",
+          "es": "Vuelve al original."
+        }
+      },
+      {
+        "names": [
+          "-w"
+        ],
+        "value": true,
+        "what": {
+          "en": "Line length.",
+          "es": "Largo de las líneas."
+        }
+      },
+      {
+        "names": [
+          "-i"
+        ],
+        "what": {
+          "en": "Ignores strange letters.",
+          "es": "Ignora las letras raras."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "sudo",
+      "doas",
+      "pkexec"
+    ],
+    "runs": "rest",
+    "signs": [
+      "admin"
+    ],
+    "what": {
+      "en": "Runs what follows as administrator, with power over the whole computer.",
+      "es": "Ejecuta lo que sigue como administrador, con poder sobre todo el ordenador."
+    },
+    "options": [
+      {
+        "names": [
+          "-u",
+          "-g"
+        ],
+        "value": true,
+        "what": {
+          "en": "As this user.",
+          "es": "Como este usuario."
+        }
+      },
+      {
+        "names": [
+          "-E",
+          "-H",
+          "-n",
+          "-S",
+          "-k",
+          "-b"
+        ],
+        "what": {
+          "en": "Changes how it asks for permission.",
+          "es": "Cambia cómo pide el permiso."
+        }
+      },
+      {
+        "names": [
+          "-i",
+          "-s"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Opens a console as administrator.",
+          "es": "Abre una consola como administrador."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "su"
+    ],
+    "risk": "change",
+    "signs": [
+      "admin"
+    ],
+    "what": {
+      "en": "Switches to another user, normally the administrator.",
+      "es": "Cambia a otro usuario, normalmente el administrador."
+    },
+    "options": [
+      {
+        "names": [
+          "-l",
+          "-"
+        ],
+        "what": {
+          "en": "With its own settings.",
+          "es": "Con su propia configuración."
+        }
+      },
+      {
+        "names": [
+          "-c"
+        ],
+        "value": true,
+        "runs": "bash",
+        "what": {
+          "en": "Runs this command.",
+          "es": "Ejecuta este comando."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "nohup"
+    ],
+    "risk": "change",
+    "runs": "rest",
+    "what": {
+      "en": "Runs the command that follows and keeps it going when you close the console. It saves what it says in nohup.out.",
+      "es": "Ejecuta el comando que sigue y lo mantiene al cerrar la consola. Guarda lo que diga en nohup.out."
+    }
+  },
+  {
+    "names": [
+      "time"
+    ],
+    "runs": "rest",
+    "what": {
+      "en": "Runs the command that follows and says how long it took.",
+      "es": "Ejecuta el comando que sigue y dice cuánto ha tardado."
+    },
+    "options": [
+      {
+        "names": [
+          "-p"
+        ],
+        "what": {
+          "en": "Changes how it is shown.",
+          "es": "Cambia cómo se muestra."
+        }
+      },
+      {
+        "names": [
+          "-f"
+        ],
+        "value": true,
+        "what": {
+          "en": "How to show it.",
+          "es": "Cómo lo enseña."
+        }
+      },
+      {
+        "names": [
+          "-o"
+        ],
+        "value": true,
+        "risk": "change",
+        "what": {
+          "en": "Saves it in this file.",
+          "es": "Lo guarda en este archivo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "nice",
+      "ionice",
+      "setsid",
+      "stdbuf",
+      "env",
+      "exec",
+      "builtin"
+    ],
+    "runs": "rest",
+    "what": {
+      "en": "Runs the command that follows in a special way.",
+      "es": "Ejecuta de una forma especial el comando que sigue."
+    },
+    "options": [
+      {
+        "names": [
+          "-n",
+          "-c",
+          "-u",
+          "-o"
+        ],
+        "value": true,
+        "what": {
+          "en": "How to run it.",
+          "es": "Cómo lo ejecuta."
+        }
+      },
+      {
+        "names": [
+          "-i"
+        ],
+        "what": {
+          "en": "Without the usual settings.",
+          "es": "Sin la configuración habitual."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "timeout"
+    ],
+    "runs": "rest",
+    "skip": 1,
+    "what": {
+      "en": "Runs the command that follows, but stops it after a while.",
+      "es": "Ejecuta el comando que sigue, pero lo corta pasado un tiempo."
+    },
+    "options": [
+      {
+        "names": [
+          "-k",
+          "-s"
+        ],
+        "value": true,
+        "what": {
+          "en": "How to stop it.",
+          "es": "Cómo lo corta."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "watch"
+    ],
+    "runs": "linux",
+    "what": {
+      "en": "Repeats the command that follows every few seconds.",
+      "es": "Repite cada pocos segundos el comando que sigue."
+    },
+    "options": [
+      {
+        "names": [
+          "-n"
+        ],
+        "value": true,
+        "what": {
+          "en": "How often.",
+          "es": "Cada cuánto."
+        }
+      },
+      {
+        "names": [
+          "-d"
+        ],
+        "what": {
+          "en": "Highlights what changes.",
+          "es": "Resalta lo que cambia."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "xargs"
+    ],
+    "runs": "rest",
+    "what": {
+      "en": "Runs the command that follows with everything it receives.",
+      "es": "Ejecuta el comando que sigue con todo lo que recibe."
+    },
+    "options": [
+      {
+        "names": [
+          "-I",
+          "-n",
+          "-P",
+          "-L",
+          "-d",
+          "-a"
+        ],
+        "value": true,
+        "what": {
+          "en": "How to hand it over.",
+          "es": "Cómo se lo pasa."
+        }
+      },
+      {
+        "names": [
+          "-0",
+          "-r",
+          "-t"
+        ],
+        "what": {
+          "en": "How to read the list.",
+          "es": "Cómo lee la lista."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "bash",
+      "sh",
+      "zsh",
+      "dash",
+      "ksh",
+      "fish",
+      "ash"
+    ],
+    "runs": "file",
+    "what": {
+      "en": "Opens another console, or runs a script.",
+      "es": "Abre otra consola o ejecuta un script."
+    },
+    "options": [
+      {
+        "names": [
+          "-c"
+        ],
+        "value": true,
+        "runs": "bash",
+        "what": {
+          "en": "Runs this command.",
+          "es": "Ejecuta este comando."
+        }
+      },
+      {
+        "names": [
+          "-e",
+          "-x",
+          "-u",
+          "-l",
+          "-i",
+          "--login",
+          "-v"
+        ],
+        "what": {
+          "en": "Changes how it runs.",
+          "es": "Cambia cómo se ejecuta."
+        }
+      },
+      {
+        "names": [
+          "-s",
+          "-"
+        ],
+        "what": {
+          "en": "Runs whatever it receives.",
+          "es": "Ejecuta lo que reciba."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "eval"
+    ],
+    "runs": "text",
+    "what": {
+      "en": "Runs a text as if it were a command.",
+      "es": "Ejecuta un texto como si fuera un comando."
+    }
+  },
+  {
+    "names": [
+      "source",
+      "."
+    ],
+    "runs": "file",
+    "what": {
+      "en": "Runs a file of commands in this console.",
+      "es": "Ejecuta en esta consola un archivo de comandos."
+    }
+  },
+  {
+    "names": [
+      "export",
+      "set",
+      "unset",
+      "alias",
+      "unalias",
+      "declare",
+      "local",
+      "readonly",
+      "shopt",
+      "ulimit",
+      "umask",
+      "trap"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes settings of this console. They are lost when you close it.",
+      "es": "Cambia ajustes de esta consola. Se pierden al cerrarla."
+    },
+    "options": [
+      {
+        "names": [
+          "-e",
+          "-x",
+          "-u",
+          "-o",
+          "-a",
+          "-g",
+          "-n",
+          "-p",
+          "-s",
+          "-r"
+        ],
+        "what": {
+          "en": "Which setting.",
+          "es": "Qué ajuste."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "rm"
+    ],
+    "risk": "change",
+    "signs": [
+      "delete"
+    ],
+    "what": {
+      "en": "Deletes files. They don't go to the trash.",
+      "es": "Borra archivos. No van a la papelera."
+    },
+    "options": [
+      {
+        "names": [
+          "-r",
+          "-R",
+          "--recursive"
+        ],
+        "signs": [
+          "delete_many"
+        ],
+        "what": {
+          "en": "Deletes folders with everything inside.",
+          "es": "Borra carpetas con todo lo que tienen."
+        }
+      },
+      {
+        "names": [
+          "-f",
+          "--force"
+        ],
+        "what": {
+          "en": "Doesn't ask or complain.",
+          "es": "No pregunta ni se queja."
+        }
+      },
+      {
+        "names": [
+          "-i",
+          "-I"
+        ],
+        "what": {
+          "en": "Asks before deleting.",
+          "es": "Pregunta antes de borrar."
+        }
+      },
+      {
+        "names": [
+          "-d"
+        ],
+        "what": {
+          "en": "Empty folders too.",
+          "es": "También carpetas vacías."
+        }
+      },
+      {
+        "names": [
+          "--no-preserve-root"
+        ],
+        "signs": [
+          "delete_all"
+        ],
+        "what": {
+          "en": "Turns off the protection that stops you from deleting the whole system.",
+          "es": "Quita la protección que impide borrar todo el sistema."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "rmdir"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Deletes empty folders.",
+      "es": "Borra carpetas vacías."
+    },
+    "options": [
+      {
+        "names": [
+          "-p"
+        ],
+        "what": {
+          "en": "And the ones that contain them.",
+          "es": "Y las que las contienen."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "shred",
+      "wipe"
+    ],
+    "risk": "change",
+    "signs": [
+      "delete"
+    ],
+    "what": {
+      "en": "Destroys files so they can't be recovered.",
+      "es": "Destruye archivos para que no se puedan recuperar."
+    },
+    "options": [
+      {
+        "names": [
+          "-u",
+          "-z",
+          "-f"
+        ],
+        "what": {
+          "en": "How to destroy them.",
+          "es": "Cómo los destruye."
+        }
+      },
+      {
+        "names": [
+          "-n"
+        ],
+        "value": true,
+        "what": {
+          "en": "How many passes.",
+          "es": "Cuántas pasadas."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "cp",
+      "install"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Copies files. If one exists with that name, it replaces it.",
+      "es": "Copia archivos. Si ya hay uno con ese nombre, lo reemplaza."
+    },
+    "options": [
+      {
+        "names": [
+          "-r",
+          "-R",
+          "-a",
+          "--recursive",
+          "--archive"
+        ],
+        "what": {
+          "en": "With the folders inside.",
+          "es": "Con las carpetas de dentro."
+        }
+      },
+      {
+        "names": [
+          "-f",
+          "-i",
+          "-n",
+          "-u",
+          "-p"
+        ],
+        "what": {
+          "en": "What to do if it already exists.",
+          "es": "Qué hacer si ya existe."
+        }
+      },
+      {
+        "names": [
+          "-m",
+          "-o",
+          "-g"
+        ],
+        "value": true,
+        "what": {
+          "en": "Permissions or owner of the copy.",
+          "es": "Permisos o dueño de la copia."
+        }
+      },
+      {
+        "names": [
+          "-d",
+          "-D"
+        ],
+        "what": {
+          "en": "Creates the folders.",
+          "es": "Crea las carpetas."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "mv"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Moves or renames files. If one exists with that name, it replaces it.",
+      "es": "Mueve archivos o les cambia el nombre. Si ya hay uno con ese nombre, lo reemplaza."
+    },
+    "options": [
+      {
+        "names": [
+          "-f",
+          "-i",
+          "-n",
+          "-u"
+        ],
+        "what": {
+          "en": "What to do if it already exists.",
+          "es": "Qué hacer si ya existe."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "mkdir",
+      "touch",
+      "mktemp"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Creates folders or empty files.",
+      "es": "Crea carpetas o archivos vacíos."
+    },
+    "options": [
+      {
+        "names": [
+          "-p",
+          "-d",
+          "-c",
+          "-a"
+        ],
+        "what": {
+          "en": "Creates what is missing on the way.",
+          "es": "Crea lo que falte por el camino."
+        }
+      },
+      {
+        "names": [
+          "-m"
+        ],
+        "value": true,
+        "what": {
+          "en": "With these permissions.",
+          "es": "Con estos permisos."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "ln"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Creates a shortcut to a file.",
+      "es": "Crea un acceso directo a un archivo."
+    },
+    "options": [
+      {
+        "names": [
+          "-s",
+          "-f",
+          "-n",
+          "-r"
+        ],
+        "what": {
+          "en": "What kind, or whether it replaces another.",
+          "es": "De qué tipo, o si reemplaza a otro."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "tee"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Saves what it receives in a file, and shows it too.",
+      "es": "Guarda en un archivo lo que recibe, y también lo muestra."
+    },
+    "options": [
+      {
+        "names": [
+          "-a",
+          "--append"
+        ],
+        "what": {
+          "en": "Adds it at the end without deleting what was there.",
+          "es": "Lo añade al final sin borrar lo que había."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "truncate"
+    ],
+    "risk": "change",
+    "signs": [
+      "delete"
+    ],
+    "what": {
+      "en": "Cuts or empties a file.",
+      "es": "Recorta o vacía un archivo."
+    },
+    "options": [
+      {
+        "names": [
+          "-s"
+        ],
+        "value": true,
+        "what": {
+          "en": "New size.",
+          "es": "Tamaño nuevo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "nano",
+      "vim",
+      "vi",
+      "emacs",
+      "gedit"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Opens a text editor.",
+      "es": "Abre un editor de texto."
+    }
+  },
+  {
+    "names": [
+      "chmod"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes who can read, change or run a file.",
+      "es": "Cambia quién puede leer, modificar o ejecutar un archivo."
+    },
+    "options": [
+      {
+        "names": [
+          "-R",
+          "--recursive"
+        ],
+        "what": {
+          "en": "In every folder and file inside.",
+          "es": "En todas las carpetas y archivos de dentro."
+        }
+      },
+      {
+        "names": [
+          "-x",
+          "-w",
+          "-r"
+        ],
+        "what": {
+          "en": "Takes that permission away.",
+          "es": "Quita ese permiso."
+        }
+      },
+      {
+        "names": [
+          "+x",
+          "+r",
+          "+w"
+        ],
+        "what": {
+          "en": "Gives that permission. With x, the file can be run.",
+          "es": "Da ese permiso. Con x, el archivo se puede ejecutar."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "chown",
+      "chgrp"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes the owner of a file.",
+      "es": "Cambia el dueño de un archivo."
+    },
+    "options": [
+      {
+        "names": [
+          "-R",
+          "--recursive"
+        ],
+        "what": {
+          "en": "In every folder and file inside.",
+          "es": "En todas las carpetas y archivos de dentro."
+        }
+      },
+      {
+        "names": [
+          "-h"
+        ],
+        "what": {
+          "en": "The shortcut itself.",
+          "es": "Del propio acceso directo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "dd"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Copies a disk or a file piece by piece. One wrong letter can erase a disk.",
+      "es": "Copia un disco o un archivo a trozos. Una letra equivocada puede borrar un disco."
+    }
+  },
+  {
+    "names": [
+      "mkfs",
+      "mkswap",
+      "wipefs",
+      "mke2fs",
+      "blkdiscard"
+    ],
+    "risk": "change",
+    "signs": [
+      "wipe"
+    ],
+    "what": {
+      "en": "Prepares a disk by erasing everything on it.",
+      "es": "Prepara un disco borrando todo lo que tiene."
+    },
+    "options": [
+      {
+        "names": [
+          "-t",
+          "-L"
+        ],
+        "value": true,
+        "what": {
+          "en": "What kind or name.",
+          "es": "De qué tipo o nombre."
+        }
+      },
+      {
+        "names": [
+          "-a",
+          "-f",
+          "-F"
+        ],
+        "what": {
+          "en": "Without asking.",
+          "es": "Sin preguntar."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "fdisk",
+      "parted",
+      "gdisk",
+      "sfdisk",
+      "cfdisk"
+    ],
+    "risk": "change",
+    "signs": [
+      "wipe"
+    ],
+    "what": {
+      "en": "Changes how a disk is divided. A mistake loses everything.",
+      "es": "Cambia cómo está dividido un disco. Un error lo pierde todo."
+    },
+    "options": [
+      {
+        "names": [
+          "-l"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Only lists the disks.",
+          "es": "Solo muestra los discos."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "mount",
+      "umount"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Connects or disconnects a disk.",
+      "es": "Conecta o desconecta un disco."
+    },
+    "options": [
+      {
+        "names": [
+          "-t",
+          "-o"
+        ],
+        "value": true,
+        "what": {
+          "en": "How to connect it.",
+          "es": "Cómo lo conecta."
+        }
+      },
+      {
+        "names": [
+          "-a",
+          "-l",
+          "-f"
+        ],
+        "what": {
+          "en": "Which ones or how.",
+          "es": "Cuáles o cómo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "kill",
+      "killall",
+      "pkill"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Closes programs.",
+      "es": "Cierra programas."
+    },
+    "options": [
+      {
+        "names": [
+          "-9",
+          "-KILL",
+          "-SIGKILL"
+        ],
+        "what": {
+          "en": "By force, without letting them save.",
+          "es": "A la fuerza, sin dejarles guardar."
+        }
+      },
+      {
+        "names": [
+          "-15",
+          "-TERM",
+          "-HUP",
+          "-1"
+        ],
+        "what": {
+          "en": "Asking nicely.",
+          "es": "Pidiéndolo por las buenas."
+        }
+      },
+      {
+        "names": [
+          "-f",
+          "-x",
+          "-l"
+        ],
+        "what": {
+          "en": "How to find them.",
+          "es": "Cómo los busca."
+        }
+      },
+      {
+        "names": [
+          "-u",
+          "-s"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which ones or how.",
+          "es": "Cuáles o cómo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "reboot",
+      "shutdown",
+      "poweroff",
+      "halt"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Restarts or turns off the computer.",
+      "es": "Reinicia o apaga el ordenador."
+    },
+    "options": [
+      {
+        "names": [
+          "-h",
+          "-r",
+          "-c",
+          "-P",
+          "-f"
+        ],
+        "what": {
+          "en": "Turn off, restart or cancel.",
+          "es": "Apagar, reiniciar o cancelar."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "systemctl",
+      "service"
+    ],
+    "what": {
+      "en": "Manages the services, which are programs that work in the background.",
+      "es": "Maneja los servicios, que son programas que trabajan de fondo."
+    },
+    "options": [
+      {
+        "names": [
+          "--user"
+        ],
+        "what": {
+          "en": "Only those of your user.",
+          "es": "Solo los de tu usuario."
+        }
+      },
+      {
+        "names": [
+          "--no-pager",
+          "--all",
+          "-a",
+          "-l"
+        ],
+        "what": {
+          "en": "Changes what it shows.",
+          "es": "Cambia lo que enseña."
+        }
+      },
+      {
+        "names": [
+          "--type",
+          "-t",
+          "--state"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which ones to show.",
+          "es": "Cuáles enseña."
+        }
+      },
+      {
+        "names": [
+          "--now"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "And does it right now.",
+          "es": "Y lo hace ya mismo."
+        }
+      }
+    ],
+    "subcommands": [
+      {
+        "names": [
+          "status",
+          "list-units",
+          "list-unit-files",
+          "list-timers",
+          "is-active",
+          "is-enabled",
+          "is-failed",
+          "show",
+          "cat"
+        ],
+        "what": {
+          "en": "Shows how they are.",
+          "es": "Muestra cómo están."
+        }
+      },
+      {
+        "names": [
+          "start",
+          "restart",
+          "reload",
+          "daemon-reload",
+          "try-restart",
+          "reset-failed"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Starts or restarts them.",
+          "es": "Los arranca o reinicia."
+        }
+      },
+      {
+        "names": [
+          "stop",
+          "mask",
+          "disable",
+          "kill"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Stops them or keeps them from starting.",
+          "es": "Los para o impide que arranquen."
+        }
+      },
+      {
+        "names": [
+          "enable",
+          "unmask"
+        ],
+        "risk": "change",
+        "signs": [
+          "persistence"
+        ],
+        "what": {
+          "en": "Makes them start with the computer.",
+          "es": "Hace que arranquen con el ordenador."
+        }
+      },
+      {
+        "names": [
+          "edit",
+          "set-default"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Changes their settings.",
+          "es": "Cambia su configuración."
+        }
+      },
+      {
+        "names": [
+          "reboot",
+          "poweroff",
+          "suspend",
+          "hibernate"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Restarts, turns off or sleeps the computer.",
+          "es": "Reinicia, apaga o duerme el ordenador."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "crontab"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Schedules commands to run on their own.",
+      "es": "Programa comandos para que se ejecuten solos."
+    },
+    "options": [
+      {
+        "names": [
+          "-l"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Only shows the ones there are.",
+          "es": "Solo muestra los que hay."
+        }
+      },
+      {
+        "names": [
+          "-e"
+        ],
+        "signs": [
+          "persistence"
+        ],
+        "what": {
+          "en": "Edits them.",
+          "es": "Los edita."
+        }
+      },
+      {
+        "names": [
+          "-r"
+        ],
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Deletes them all.",
+          "es": "Los borra todos."
+        }
+      },
+      {
+        "names": [
+          "-u"
+        ],
+        "value": true,
+        "what": {
+          "en": "Of this user.",
+          "es": "De este usuario."
+        }
+      },
+      {
+        "names": [
+          "-"
+        ],
+        "signs": [
+          "persistence"
+        ],
+        "what": {
+          "en": "Replaces them with what it receives.",
+          "es": "Los sustituye por lo que reciba."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "at",
+      "batch"
+    ],
+    "risk": "change",
+    "signs": [
+      "persistence"
+    ],
+    "what": {
+      "en": "Schedules a command for later.",
+      "es": "Programa un comando para más tarde."
+    },
+    "options": [
+      {
+        "names": [
+          "-f"
+        ],
+        "value": true,
+        "what": {
+          "en": "Reads it from this file.",
+          "es": "Lo lee de este archivo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "useradd",
+      "adduser",
+      "usermod",
+      "groupadd",
+      "addgroup",
+      "gpasswd",
+      "passwd",
+      "chpasswd",
+      "visudo"
+    ],
+    "risk": "change",
+    "signs": [
+      "users"
+    ],
+    "what": {
+      "en": "Creates or changes user accounts or their passwords.",
+      "es": "Crea o cambia cuentas de usuario o sus contraseñas."
+    },
+    "options": [
+      {
+        "names": [
+          "-a",
+          "-m",
+          "-r",
+          "-l",
+          "-u",
+          "-d"
+        ],
+        "what": {
+          "en": "What to change.",
+          "es": "Qué cambia."
+        }
+      },
+      {
+        "names": [
+          "-G",
+          "-g",
+          "-s",
+          "-c",
+          "-p"
+        ],
+        "value": true,
+        "what": {
+          "en": "Groups, console or other details.",
+          "es": "Grupos, consola u otros datos."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "userdel",
+      "deluser",
+      "groupdel",
+      "delgroup"
+    ],
+    "risk": "change",
+    "signs": [
+      "users",
+      "delete"
+    ],
+    "what": {
+      "en": "Deletes user accounts.",
+      "es": "Borra cuentas de usuario."
+    },
+    "options": [
+      {
+        "names": [
+          "-r",
+          "--remove-home"
+        ],
+        "signs": [
+          "delete_many"
+        ],
+        "what": {
+          "en": "With all their files.",
+          "es": "Con todos sus archivos."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "apt",
+      "apt-get",
+      "aptitude",
+      "dnf",
+      "yum",
+      "zypper",
+      "apk"
+    ],
+    "what": {
+      "en": "Installs, updates and removes programs.",
+      "es": "Instala, actualiza y quita programas."
+    },
+    "options": [
+      {
+        "names": [
+          "-y",
+          "--yes",
+          "--assume-yes"
+        ],
+        "what": {
+          "en": "Says yes to everything without asking you.",
+          "es": "Dice que sí a todo sin preguntarte."
+        }
+      },
+      {
+        "names": [
+          "-f",
+          "--fix-broken",
+          "--no-install-recommends",
+          "--reinstall",
+          "--no-cache",
+          "-qq"
+        ],
+        "what": {
+          "en": "Changes how it installs.",
+          "es": "Cambia cómo instala."
+        }
+      },
+      {
+        "names": [
+          "--allow-unauthenticated",
+          "--nogpgcheck",
+          "--allow-untrusted"
+        ],
+        "risk": "change",
+        "signs": [
+          "unverified"
+        ],
+        "what": {
+          "en": "Doesn't check who made the programs.",
+          "es": "No comprueba quién hizo los programas."
+        }
+      }
+    ],
+    "subcommands": [
+      {
+        "names": [
+          "update",
+          "makecache",
+          "refresh",
+          "check-update"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Refreshes the list of available programs. It doesn't install anything.",
+          "es": "Actualiza la lista de programas disponibles. No instala nada."
+        }
+      },
+      {
+        "names": [
+          "upgrade",
+          "full-upgrade",
+          "dist-upgrade",
+          "up"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Updates the installed programs.",
+          "es": "Actualiza los programas instalados."
+        }
+      },
+      {
+        "names": [
+          "install",
+          "in",
+          "add",
+          "reinstall"
+        ],
+        "risk": "change",
+        "signs": [
+          "install"
+        ],
+        "what": {
+          "en": "Installs these programs.",
+          "es": "Instala estos programas."
+        }
+      },
+      {
+        "names": [
+          "remove",
+          "purge",
+          "autoremove",
+          "erase",
+          "del"
+        ],
+        "risk": "change",
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Removes programs.",
+          "es": "Quita programas."
+        }
+      },
+      {
+        "names": [
+          "clean",
+          "autoclean"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Deletes installers already used.",
+          "es": "Borra instaladores ya usados."
+        }
+      },
+      {
+        "names": [
+          "list",
+          "search",
+          "show",
+          "info",
+          "policy"
+        ],
+        "what": {
+          "en": "Shows information.",
+          "es": "Muestra información."
+        }
+      },
+      {
+        "names": [
+          "history"
+        ],
+        "words": 0,
+        "what": {
+          "en": "Shows what has been installed, or undoes it.",
+          "es": "Muestra lo que se ha instalado, o lo deshace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "pacman",
+      "yay",
+      "paru"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Installs, updates and removes programs on Arch Linux.",
+      "es": "Instala, actualiza y quita programas en Arch Linux."
+    },
+    "options": [
+      {
+        "names": [
+          "-S",
+          "-U"
+        ],
+        "signs": [
+          "install"
+        ],
+        "what": {
+          "en": "Installs.",
+          "es": "Instala."
+        }
+      },
+      {
+        "names": [
+          "-y"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Refreshes the list and updates everything.",
+          "es": "Refresca la lista y actualiza todo."
+        }
+      },
+      {
+        "names": [
+          "-u"
+        ],
+        "what": {
+          "en": "The ones with a newer version.",
+          "es": "Las que tienen una versión más nueva."
+        }
+      },
+      {
+        "names": [
+          "-R"
+        ],
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Removes.",
+          "es": "Quita."
+        }
+      },
+      {
+        "names": [
+          "-s",
+          "-c",
+          "-n"
+        ],
+        "what": {
+          "en": "And what came with it.",
+          "es": "Y lo que venía con él."
+        }
+      },
+      {
+        "names": [
+          "-Q",
+          "-Ss",
+          "-Qi",
+          "-Si",
+          "-Ql",
+          "-Qs",
+          "-Qe"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Shows information.",
+          "es": "Muestra información."
+        }
+      },
+      {
+        "names": [
+          "--noconfirm"
+        ],
+        "what": {
+          "en": "Without asking you.",
+          "es": "Sin preguntarte."
+        }
+      },
+      {
+        "names": [
+          "--needed"
+        ],
+        "what": {
+          "en": "Only what is missing.",
+          "es": "Solo lo que falte."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "dpkg",
+      "rpm"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Installs a program from a downloaded file.",
+      "es": "Instala un programa desde un archivo descargado."
+    },
+    "options": [
+      {
+        "names": [
+          "-i",
+          "-U",
+          "--install"
+        ],
+        "signs": [
+          "install"
+        ],
+        "what": {
+          "en": "Installs it.",
+          "es": "Lo instala."
+        }
+      },
+      {
+        "names": [
+          "-l",
+          "-L",
+          "-S",
+          "-s",
+          "-qa",
+          "-ql",
+          "-qi"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Only shows information.",
+          "es": "Solo muestra información."
+        }
+      },
+      {
+        "names": [
+          "-r",
+          "-P",
+          "-e",
+          "--purge"
+        ],
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Removes it.",
+          "es": "Lo quita."
+        }
+      },
+      {
+        "names": [
+          "-h"
+        ],
+        "what": {
+          "en": "Shows the progress.",
+          "es": "Muestra cómo va."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "snap",
+      "flatpak"
+    ],
+    "what": {
+      "en": "Installs and removes programs from a store.",
+      "es": "Instala y quita programas de una tienda."
+    },
+    "options": [
+      {
+        "names": [
+          "--classic"
+        ],
+        "what": {
+          "en": "With access to the whole system.",
+          "es": "Con acceso a todo el sistema."
+        }
+      },
+      {
+        "names": [
+          "-y"
+        ],
+        "what": {
+          "en": "Without asking you.",
+          "es": "Sin preguntarte."
+        }
+      }
+    ],
+    "subcommands": [
+      {
+        "names": [
+          "install"
+        ],
+        "risk": "change",
+        "signs": [
+          "install"
+        ],
+        "what": {
+          "en": "Installs.",
+          "es": "Instala."
+        }
+      },
+      {
+        "names": [
+          "remove",
+          "uninstall"
+        ],
+        "risk": "change",
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Removes.",
+          "es": "Quita."
+        }
+      },
+      {
+        "names": [
+          "refresh",
+          "update"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Updates.",
+          "es": "Actualiza."
+        }
+      },
+      {
+        "names": [
+          "list",
+          "search",
+          "find",
+          "info"
+        ],
+        "what": {
+          "en": "Shows information.",
+          "es": "Muestra información."
+        }
+      },
+      {
+        "names": [
+          "run"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Opens the program.",
+          "es": "Abre el programa."
+        }
+      },
+      {
+        "names": [
+          "remote-add"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Adds a store.",
+          "es": "Añade una tienda."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "add-apt-repository",
+      "apt-key"
+    ],
+    "risk": "change",
+    "signs": [
+      "unverified"
+    ],
+    "what": {
+      "en": "Makes the computer trust another source of programs.",
+      "es": "Hace que el ordenador se fíe de otra fuente de programas."
+    },
+    "options": [
+      {
+        "names": [
+          "-y"
+        ],
+        "what": {
+          "en": "Without asking you.",
+          "es": "Sin preguntarte."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "wget"
+    ],
+    "risk": "change",
+    "signs": [
+      "download"
+    ],
+    "what": {
+      "en": "Downloads a file from the internet.",
+      "es": "Descarga un archivo de internet."
+    },
+    "options": [
+      {
+        "names": [
+          "-O"
+        ],
+        "value": true,
+        "signs": [
+          "saves"
+        ],
+        "what": {
+          "en": "Saves it with this name. With “-” it passes it on without saving.",
+          "es": "Lo guarda con este nombre. Con «-» lo pasa sin guardarlo."
+        }
+      },
+      {
+        "names": [
+          "-P"
+        ],
+        "value": true,
+        "what": {
+          "en": "In this folder.",
+          "es": "En esta carpeta."
+        }
+      },
+      {
+        "names": [
+          "-q",
+          "-c",
+          "-nv",
+          "-N",
+          "-4",
+          "--show-progress"
+        ],
+        "what": {
+          "en": "Changes how it downloads.",
+          "es": "Cambia cómo descarga."
+        }
+      },
+      {
+        "names": [
+          "-i"
+        ],
+        "value": true,
+        "what": {
+          "en": "Everything on this list.",
+          "es": "Todo lo de esta lista."
+        }
+      },
+      {
+        "names": [
+          "-r",
+          "-m",
+          "--mirror"
+        ],
+        "what": {
+          "en": "With every page linked from it.",
+          "es": "Con todas las páginas que enlaza."
+        }
+      },
+      {
+        "names": [
+          "--no-check-certificate"
+        ],
+        "signs": [
+          "unverified"
+        ],
+        "what": {
+          "en": "Doesn't check that the site is the real one.",
+          "es": "No comprueba que la página sea la auténtica."
+        }
+      },
+      {
+        "names": [
+          "--post-data",
+          "--post-file"
+        ],
+        "value": true,
+        "signs": [
+          "send"
+        ],
+        "what": {
+          "en": "Sends this data.",
+          "es": "Envía estos datos."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "nc",
+      "ncat",
+      "netcat",
+      "socat",
+      "telnet"
+    ],
+    "risk": "change",
+    "signs": [
+      "send"
+    ],
+    "what": {
+      "en": "Opens a direct line to another computer.",
+      "es": "Abre una línea directa con otro ordenador."
+    },
+    "options": [
+      {
+        "names": [
+          "-l",
+          "-v",
+          "-n",
+          "-z",
+          "-u",
+          "-k"
+        ],
+        "what": {
+          "en": "How to open it.",
+          "es": "Cómo la abre."
+        }
+      },
+      {
+        "names": [
+          "-p",
+          "-w"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which port or how long.",
+          "es": "Qué puerto o cuánto tiempo."
+        }
+      },
+      {
+        "names": [
+          "-e",
+          "-c"
+        ],
+        "value": true,
+        "signs": [
+          "remote_control"
+        ],
+        "what": {
+          "en": "Gives the other side a console on your computer.",
+          "es": "Le da al otro lado una consola en tu ordenador."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "ufw"
+    ],
+    "what": {
+      "en": "The Ubuntu firewall, which decides which connections get in.",
+      "es": "El cortafuegos de Ubuntu, que decide qué conexiones entran."
+    },
+    "subcommands": [
+      {
+        "names": [
+          "status"
+        ],
+        "what": {
+          "en": "Shows how it is.",
+          "es": "Muestra cómo está."
+        }
+      },
+      {
+        "names": [
+          "enable",
+          "allow",
+          "deny",
+          "delete",
+          "limit",
+          "reload"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Changes what it lets in.",
+          "es": "Cambia lo que deja entrar."
+        }
+      },
+      {
+        "names": [
+          "disable",
+          "reset"
+        ],
+        "risk": "change",
+        "signs": [
+          "security_off"
+        ],
+        "what": {
+          "en": "Switches it off.",
+          "es": "Lo apaga."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "iptables",
+      "ip6tables",
+      "nft",
+      "firewall-cmd"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes the rules of the firewall.",
+      "es": "Cambia las reglas del cortafuegos."
+    },
+    "options": [
+      {
+        "names": [
+          "-L",
+          "--list-all",
+          "--state"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Only shows them.",
+          "es": "Solo las muestra."
+        }
+      },
+      {
+        "names": [
+          "-F",
+          "--flush"
+        ],
+        "signs": [
+          "security_off"
+        ],
+        "what": {
+          "en": "Deletes them all.",
+          "es": "Las borra todas."
+        }
+      },
+      {
+        "names": [
+          "-A",
+          "-I",
+          "-D",
+          "-P",
+          "--add-port",
+          "--add-service",
+          "--reload"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Changes the rules.",
+          "es": "Cambia las reglas."
+        }
+      },
+      {
+        "names": [
+          "-p",
+          "-s",
+          "-d",
+          "-j",
+          "-t",
+          "-i",
+          "-o",
+          "-m",
+          "--dport",
+          "--sport",
+          "--zone"
+        ],
+        "value": true,
+        "what": {
+          "en": "The rule.",
+          "es": "La regla."
+        }
+      },
+      {
+        "names": [
+          "-n",
+          "-v",
+          "--permanent"
+        ],
+        "what": {
+          "en": "Changes how it works or shows it.",
+          "es": "Cambia cómo trabaja o lo enseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "setenforce"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes a protection of the system (SELinux).",
+      "es": "Cambia una protección del sistema (SELinux)."
+    }
+  },
+  {
+    "names": [
+      "sysctl",
+      "modprobe",
+      "insmod",
+      "update-grub",
+      "grub-install",
+      "ldconfig",
+      "timedatectl",
+      "hostnamectl",
+      "update-alternatives"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes deep settings of the system.",
+      "es": "Cambia ajustes profundos del sistema."
+    },
+    "options": [
+      {
+        "names": [
+          "-p",
+          "-a",
+          "-w",
+          "-r"
+        ],
+        "what": {
+          "en": "What to do with them.",
+          "es": "Qué hace con ellos."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "gpg"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Handles digital signatures and encrypted files.",
+      "es": "Maneja firmas digitales y archivos cifrados."
+    },
+    "options": [
+      {
+        "names": [
+          "--dearmor",
+          "--import",
+          "-d",
+          "--verify",
+          "--yes",
+          "--batch"
+        ],
+        "what": {
+          "en": "What to do.",
+          "es": "Qué hace."
+        }
+      },
+      {
+        "names": [
+          "-o",
+          "--keyserver",
+          "--recv-keys",
+          "--output"
+        ],
+        "value": true,
+        "what": {
+          "en": "Where from or where to.",
+          "es": "De dónde o adónde."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "make"
+    ],
+    "risk": "change",
+    "signs": [
+      "local"
+    ],
+    "what": {
+      "en": "Builds a program following the instructions in this folder.",
+      "es": "Construye un programa con las instrucciones de esta carpeta."
+    },
+    "options": [
+      {
+        "names": [
+          "-j"
+        ],
+        "what": {
+          "en": "Several pieces at once.",
+          "es": "Varias piezas a la vez."
+        }
+      },
+      {
+        "names": [
+          "-C",
+          "-f"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which folder or file.",
+          "es": "Qué carpeta o archivo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "xdg-open",
+      "open"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Opens a file or a web page.",
+      "es": "Abre un archivo o una página web."
+    }
+  },
+  {
+    "names": [
+      "screen",
+      "tmux"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Opens a console that keeps going when you leave.",
+      "es": "Abre una consola que sigue funcionando cuando te vas."
+    },
+    "options": [
+      {
+        "names": [
+          "-d",
+          "-m",
+          "-r"
+        ],
+        "what": {
+          "en": "How to open it.",
+          "es": "Cómo la abre."
+        }
+      },
+      {
+        "names": [
+          "-S",
+          "-s",
+          "-t"
+        ],
+        "value": true,
+        "what": {
+          "en": "Its name.",
+          "es": "Su nombre."
+        }
+      }
+    ]
+  }
+]

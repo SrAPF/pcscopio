@@ -1,0 +1,163 @@
+[
+  {
+    "id": "whatsapp",
+    "name": {
+      "en": "WhatsApp",
+      "es": "WhatsApp"
+    },
+    "category": "messages",
+    "executables": [
+      "WhatsApp.exe",
+      "WhatsApp.Root.exe"
+    ],
+    "what": {
+      "en": "The messaging app.",
+      "es": "La aplicación de mensajes."
+    },
+    "if_closed": "safe",
+    "network": {
+      "en": "Connecting to Meta (Facebook), its owner, is normal.",
+      "es": "Es normal que se conecte a Meta (Facebook), su dueña."
+    }
+  },
+  {
+    "id": "telegram",
+    "name": {
+      "en": "Telegram",
+      "es": "Telegram"
+    },
+    "category": "messages",
+    "executables": [
+      "Telegram.exe",
+      "telegram-desktop",
+      "Telegram"
+    ],
+    "what": {
+      "en": "The messaging app.",
+      "es": "La aplicación de mensajes."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "signal",
+    "name": {
+      "en": "Signal",
+      "es": "Signal"
+    },
+    "category": "messages",
+    "executables": [
+      "Signal.exe",
+      "signal-desktop"
+    ],
+    "what": {
+      "en": "Messaging app focused on privacy.",
+      "es": "Aplicación de mensajes centrada en la privacidad."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "discord",
+    "name": {
+      "en": "Discord",
+      "es": "Discord"
+    },
+    "category": "messages",
+    "executables": [
+      "Discord.exe",
+      "Discord"
+    ],
+    "what": {
+      "en": "Voice and text chat, popular with gamers.",
+      "es": "Chat de voz y texto, muy usado para jugar."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "teams",
+    "name": {
+      "en": "Microsoft Teams",
+      "es": "Microsoft Teams"
+    },
+    "category": "messages",
+    "executables": [
+      "ms-teams.exe",
+      "Teams.exe",
+      "teams"
+    ],
+    "what": {
+      "en": "Work meetings and messages.",
+      "es": "Reuniones y mensajes de trabajo."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "slack",
+    "name": {
+      "en": "Slack",
+      "es": "Slack"
+    },
+    "category": "messages",
+    "executables": [
+      "slack.exe",
+      "slack"
+    ],
+    "what": {
+      "en": "Work messages.",
+      "es": "Mensajes de trabajo."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "zoom",
+    "name": {
+      "en": "Zoom",
+      "es": "Zoom"
+    },
+    "category": "messages",
+    "executables": [
+      "Zoom.exe",
+      "zoom"
+    ],
+    "what": {
+      "en": "Video calls.",
+      "es": "Videollamadas."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "outlook",
+    "name": {
+      "en": "Outlook",
+      "es": "Outlook"
+    },
+    "category": "messages",
+    "executables": [
+      "OUTLOOK.EXE",
+      "olk.exe",
+      "HxOutlook.exe",
+      "HxTsr.exe"
+    ],
+    "what": {
+      "en": "Microsoft's email and calendar.",
+      "es": "El correo y el calendario de Microsoft."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "thunderbird",
+    "name": {
+      "en": "Thunderbird",
+      "es": "Thunderbird"
+    },
+    "category": "messages",
+    "executables": [
+      "thunderbird.exe",
+      "thunderbird"
+    ],
+    "what": {
+      "en": "An email program.",
+      "es": "Un programa de correo."
+    },
+    "if_closed": "save"
+  }
+]

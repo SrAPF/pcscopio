@@ -1,0 +1,12 @@
+{
+  "about": "Signs of unofficial activators, written by hand from what is publicly known about them. Only names: nothing here is run or opened. generic_keys are the last five characters of the public default keys Windows installs when it is activated by a digital license.",
+  "kms_domains": ["msguides.com", "digiboy.ir", "03k.org", "chinancce.com", "lotro.cc"],
+  "tasks": ["AutoPico Daily Restart", "AutoKMS", "KMSAutoNet", "KMSAuto", "Activation-Renewal", "Activation-Run_Once",
+            "Online_KMS_Activation_Script-Renewal", "Online_KMS_Activation_Script-Run_Once"],
+  "folders": ["%ProgramFiles%\\KMSpico", "%ProgramFiles(x86)%\\KMSpico", "%ProgramData%\\KMSAutoS",
+              "%ProgramData%\\KMSAuto", "%ProgramFiles%\\KMSAuto Net", "%SystemRoot%\\AutoKMS",
+              "%ProgramFiles%\\Activation-Renewal", "%SystemRoot%\\KMS_VL_ALL"],
+  "files": ["%SystemRoot%\\SECOH-QAD.exe", "%SystemRoot%\\SECOH-QAD.dll", "%SystemRoot%\\System32\\SppExtComObjHook.dll"],
+  "hooked": ["SppExtComObj.exe", "sppsvc.exe"],
+  "generic_keys": ["H8Q99", "844BM", "YTDFH", "3V66T", "PKCKT", "7CFBY", "2YV77"]
+}

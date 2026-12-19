@@ -1,0 +1,57 @@
+{
+  "about": "End of security fixes from each maker. Dates are YYYY-MM-DD when the day is sure, YYYY-MM or YYYY when only the month or the year is. Facts from the makers' own pages: Microsoft Lifecycle (Windows, Office, Silverlight, Skype), Adobe end-of-support notices (Flash, Shockwave, Reader, Acrobat), Apple (QuickTime for Windows), Google (Picasa), virtualbox.org (old builds page), Ubuntu release cycle, Debian LTS wiki, Linux Mint, Fedora, CentOS, Red Hat and openSUSE lifecycle pages. Python, Node.js, Java and PowerShell dates come from versions.json. Only add a date you are sure of.",
+  "programs": [
+    {"id": "office2007", "match": "^microsoft (office|visio|project|word|excel|powerpoint|outlook|access|publisher|onenote)\\b.*\\b2007\\b", "not": "office", "end": "2017-10-10", "kind": "office", "to": "Microsoft 365, Office 2024"},
+    {"id": "office2010", "match": "^microsoft (office|visio|project|word|excel|powerpoint|outlook|access|publisher|onenote)\\b.*\\b2010\\b", "not": "office", "end": "2020-10-13", "kind": "office", "to": "Microsoft 365, Office 2024"},
+    {"id": "office2013", "match": "^microsoft (office|visio|project|word|excel|powerpoint|outlook|access|publisher|onenote)\\b.*\\b2013\\b", "not": "office", "end": "2023-04-11", "kind": "office", "to": "Microsoft 365, Office 2024"},
+    {"id": "office2016", "match": "^microsoft (office|visio|project|word|excel|powerpoint|outlook|access|publisher|onenote)\\b.*\\b2016\\b", "not": "office", "end": "2025-10-14", "kind": "office", "to": "Microsoft 365, Office 2024"},
+    {"id": "office2019", "match": "^microsoft (office|visio|project|word|excel|powerpoint|outlook|access|publisher|onenote)\\b.*\\b2019\\b", "not": "office", "end": "2025-10-14", "kind": "office", "to": "Microsoft 365, Office 2024"},
+    {"id": "office2021", "match": "^microsoft (office|visio|project|word|excel|powerpoint|outlook|access|publisher|onenote)\\b.*\\b2021\\b", "not": "office", "end": "2026-10-13", "kind": "office", "to": "Microsoft 365, Office 2024"},
+    {"id": "flash", "match": "^adobe flash player\\b", "version": "^([1-9]|[12]\\d|3[0-2])\\.", "end": "2020-12-31", "kind": "plugin"},
+    {"id": "shockwave", "match": "^adobe shockwave player\\b", "end": "2019-04-09", "kind": "plugin"},
+    {"id": "silverlight", "match": "^microsoft silverlight\\b", "end": "2021-10-12", "kind": "plugin"},
+    {"id": "quicktime", "match": "^quicktime\\b", "end": "2016", "kind": "plugin"},
+    {"id": "reader10", "match": "^adobe (acrobat|reader)\\b", "version": "^([1-9]|10)\\.", "end": "2015-11-15", "latest": true, "kind": "reader", "to": "Adobe Acrobat Reader"},
+    {"id": "reader11", "match": "^adobe (acrobat|reader)\\b", "version": "^11\\.", "end": "2017-10-15", "kind": "reader", "to": "Adobe Acrobat Reader"},
+    {"id": "acrobat2015", "match": "^adobe (acrobat|reader)\\b", "version": "^15\\.\\d+\\.3", "end": "2020-04-07", "kind": "reader", "to": "Adobe Acrobat Reader"},
+    {"id": "acrobat2017", "match": "^adobe (acrobat|reader)\\b", "version": "^17\\.\\d+\\.3", "end": "2022-06-06", "kind": "reader", "to": "Adobe Acrobat Reader"},
+    {"id": "acrobat2020", "match": "^adobe (acrobat|reader)\\b", "version": "^20\\.\\d+\\.3", "end": "2025-06", "kind": "reader", "to": "Adobe Acrobat Reader"},
+    {"id": "essentials", "match": "^windows (live )?essentials\\b|^windows live (mail|messenger|movie maker|photo gallery|writer)\\b", "end": "2017-01-10", "latest": true, "kind": "app"},
+    {"id": "skype", "match": "^skype(\\s*(\u2122|\\(tm\\)))?(\\s+(version|versi\u00f3n)\\b.*|\\s+\\d[\\d.]*)?$", "end": "2025-05-05", "kind": "app", "to": "Microsoft Teams"},
+    {"id": "picasa", "match": "^picasa\\b", "end": "2016-03", "kind": "app"},
+    {"id": "virtualbox6", "match": "^oracle (vm )?virtualbox\\b", "version": "^6\\.1\\.", "end": "2023-12", "kind": "app", "to": "VirtualBox 7"},
+    {"id": "virtualbox5", "match": "^oracle (vm )?virtualbox\\b", "version": "^([1-5]|6\\.0)\\.", "end": "2020-07", "latest": true, "kind": "app", "to": "VirtualBox 7"},
+    {"id": "java", "match": "^java(\\(tm\\))?\\s*(se\\s+(development kit|runtime environment)\\s*)?(?P<v>\\d+)(\\s+update\\b|\\.|\\s|$)", "runtime": "java"},
+    {"id": "python", "match": "^python (?P<v>\\d+\\.\\d+)(\\.\\d+)?\\b", "not": "launcher|documentation|test|tcl|pip|executables|core|development|utility|path|library|libraries|headers|symbols|debug", "runtime": "python"},
+    {"id": "node", "match": "^node\\.?js\\b", "runtime": "node", "from": "version"},
+    {"id": "powershell", "match": "^powershell 7\\b", "runtime": "powershell", "from": "version"}
+  ],
+  "not": {
+    "office": "365|runtime|engine|interop|proofing|redistributable|language|idioma|viewer|visor|compatib|click-to-run|extensib|connector|conector|add-in|complemento|validation|web components|primary"
+  },
+  "windows": [
+    {"name": "Windows 7", "builds": [7600, 7601], "home": "2020-01-14", "business": "2020-01-14"},
+    {"name": "Windows 8", "builds": [9200, 9200], "home": "2016-01-12", "business": "2016-01-12"},
+    {"name": "Windows 8.1", "builds": [9600, 9600], "home": "2023-01-10", "business": "2023-01-10"},
+    {"name": "Windows 10", "builds": [10240, 19045], "home": "2025-10-14", "business": "2025-10-14", "latest": true, "paid": "business", "esu": "2026-10-13"},
+    {"name": "Windows 11", "version": "21H2", "builds": [22000, 22000], "home": "2023-10-10", "business": "2024-10-08"},
+    {"name": "Windows 11", "version": "22H2", "builds": [22621, 22621], "home": "2024-10-08", "business": "2025-10-14"},
+    {"name": "Windows 11", "version": "23H2", "builds": [22631, 22631], "home": "2025-11-11", "business": "2026-11-10"},
+    {"name": "Windows 11", "version": "24H2", "builds": [26100, 26100], "home": "2026-10-13", "business": "2027-10-12"}
+  ],
+  "linux": {
+    "ubuntu": {"series": "full", "older": true, "pro": ["14.04", "16.04", "18.04", "20.04"],
+               "ends": {"12.04": "2017-04", "14.04": "2019-04", "16.04": "2021-04", "18.04": "2023-05", "19.04": "2020-01",
+                        "19.10": "2020-07", "20.04": "2025-05", "20.10": "2021-07", "21.04": "2022-01", "21.10": "2022-07",
+                        "22.10": "2023-07", "23.04": "2024-01", "23.10": "2024-07", "24.10": "2025-07", "25.04": "2026-01"}},
+    "debian": {"series": "major", "older": true,
+               "ends": {"7": "2018-05", "8": "2020-06", "9": "2022-06", "10": "2024-06", "11": "2026-08"}},
+    "linuxmint": {"series": "major", "older": false, "ends": {"17": "2019-04", "18": "2021-04", "19": "2023-04", "20": "2025-04"}},
+    "fedora": {"series": "major", "older": true,
+               "ends": {"36": "2023-05", "37": "2023-12", "38": "2024-05", "39": "2024-11", "40": "2025-05"}},
+    "centos": {"series": "major", "older": true, "ends": {"6": "2020-11", "7": "2024-06", "8": "2021-12"}},
+    "centos-stream": {"series": "major", "older": false, "ends": {"8": "2024-05"}},
+    "rhel": {"series": "major", "older": true, "paid": true, "ends": {"6": "2020-11", "7": "2024-06"}},
+    "opensuse-leap": {"series": "full", "older": false, "ends": {"15.2": "2022-01", "15.3": "2022-12", "15.4": "2023-12", "15.5": "2024-12"}}
+  }
+}

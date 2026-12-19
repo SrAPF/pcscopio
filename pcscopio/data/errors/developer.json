@@ -1,0 +1,971 @@
+[
+ {
+  "id": "py_externally_managed",
+  "phrases": [
+   "externally-managed-environment",
+   "this environment is externally managed"
+  ],
+  "title": {
+   "en": "The system doesn't let pip install here",
+   "es": "El sistema no deja que pip instale aquí"
+  },
+  "what": {
+   "en": "Recent Linux systems (and Homebrew) protect their own Python, so pip doesn't break programs of the system. It is not a fault.",
+   "es": "Los Linux recientes (y Homebrew) protegen su propio Python, para que pip no rompa programas del sistema. No es un fallo."
+  },
+  "steps": {
+   "en": [
+    "For a project, make a virtual environment: python3 -m venv .venv, then .venv/bin/pip install ...",
+    "For a program you want to use as a command, use pipx install name.",
+    "If the system offers it, install the package of the system: sudo apt install python3-name.",
+    "Avoid --break-system-packages unless you know what it may break."
+   ],
+   "es": [
+    "Para un proyecto, crea un entorno virtual: python3 -m venv .venv, y luego .venv/bin/pip install ...",
+    "Para un programa que quieras usar como orden, usa pipx install nombre.",
+    "Si el sistema lo ofrece, instala el paquete del sistema: sudo apt install python3-nombre.",
+    "Evita --break-system-packages salvo que sepas qué puede romper."
+   ]
+  }
+ },
+ {
+  "id": "py_module_not_found",
+  "names": [
+   "ModuleNotFoundError",
+   "ImportError"
+  ],
+  "phrases": [
+   "no module named",
+   "cannot import name"
+  ],
+  "title": {
+   "en": "Python can't find a module",
+   "es": "Python no encuentra un módulo"
+  },
+  "what": {
+   "en": "The module is not installed in the Python you are running. Very often there are several Pythons, or the virtual environment is not activated.",
+   "es": "El módulo no está instalado en el Python que estás usando. Muy a menudo hay varios Python, o el entorno virtual no está activado."
+  },
+  "steps": {
+   "en": [
+    "Install it with the same Python: python -m pip install name (the name to install may be different from the one you import).",
+    "Activate the project's virtual environment first.",
+    "See which Pythons you have on the “Which versions do I have?” screen of PCscopio."
+   ],
+   "es": [
+    "Instálalo con el mismo Python: python -m pip install nombre (el nombre para instalar puede ser distinto del que importas).",
+    "Activa antes el entorno virtual del proyecto.",
+    "Mira qué Python tienes en la pantalla «¿Qué versiones tengo?» de PCscopio."
+   ]
+  }
+ },
+ {
+  "id": "py_syntax",
+  "names": [
+   "SyntaxError",
+   "IndentationError",
+   "TabError"
+  ],
+  "phrases": [
+   "invalid syntax",
+   "unexpected indent",
+   "expected an indented block",
+   "unindent does not match any outer indentation level",
+   "inconsistent use of tabs and spaces"
+  ],
+  "title": {
+   "en": "Python can't read the code",
+   "es": "Python no puede leer el código"
+  },
+  "what": {
+   "en": "Something is badly written: a missing bracket, colon or quote, or spaces and tabs mixed at the start of the lines. The line it gives may be just after the real mistake.",
+   "es": "Algo está mal escrito: falta un paréntesis, dos puntos o comillas, o hay espacios y tabuladores mezclados al principio de las líneas. La línea que da puede ser justo la siguiente al error real."
+  },
+  "steps": {
+   "en": [
+    "Look at the line it names and the one before it.",
+    "Use spaces only for indenting (4 per level).",
+    "If it is code for another Python version, check which one it needs."
+   ],
+   "es": [
+    "Mira la línea que nombra y la anterior.",
+    "Usa solo espacios para sangrar (4 por nivel).",
+    "Si es código para otra versión de Python, mira cuál necesita."
+   ]
+  }
+ },
+ {
+  "id": "py_unicode",
+  "names": [
+   "UnicodeDecodeError",
+   "UnicodeEncodeError"
+  ],
+  "phrases": [
+   "codec can't decode byte",
+   "codec can't encode character"
+  ],
+  "title": {
+   "en": "Text in a different encoding",
+   "es": "Texto en otra codificación"
+  },
+  "what": {
+   "en": "Python read or wrote text assuming one way of storing letters (such as UTF-8) and found another. Common on Windows with accents.",
+   "es": "Python leyó o escribió texto suponiendo una forma de guardar las letras (como UTF-8) y encontró otra. Frecuente en Windows con tildes."
+  },
+  "steps": {
+   "en": [
+    "Open the file saying its encoding: open(name, encoding=\"utf-8\") (or \"cp1252\" for old Windows files).",
+    "On Windows, setting PYTHONUTF8=1 makes Python use UTF-8 everywhere."
+   ],
+   "es": [
+    "Abre el archivo diciendo su codificación: open(nombre, encoding=\"utf-8\") (o \"cp1252\" para archivos antiguos de Windows).",
+    "En Windows, poner PYTHONUTF8=1 hace que Python use UTF-8 en todo."
+   ]
+  }
+ },
+ {
+  "id": "py_recursion",
+  "names": [
+   "RecursionError"
+  ],
+  "phrases": [
+   "maximum recursion depth exceeded"
+  ],
+  "title": {
+   "en": "The code called itself too many times",
+   "es": "El código se llamó a sí mismo demasiadas veces"
+  },
+  "what": {
+   "en": "A function calls itself without ever stopping, or the data is deeper than Python allows by default.",
+   "es": "Una función se llama a sí misma sin parar nunca, o los datos son más profundos de lo que Python permite por defecto."
+  },
+  "steps": {
+   "en": [
+    "Look at the repeated lines in the traceback: they show the loop.",
+    "Check the condition that should stop it."
+   ],
+   "es": [
+    "Mira las líneas repetidas del traceback: muestran el bucle.",
+    "Revisa la condición que debería pararlo."
+   ]
+  }
+ },
+ {
+  "id": "py_not_found_windows",
+  "phrases": [
+   "python was not found; run without arguments to install from the microsoft store",
+   "no se encontró python; ejecutar sin argumentos para instalar desde microsoft store"
+  ],
+  "title": {
+   "en": "Python is not installed, only its Store shortcut",
+   "es": "Python no está instalado, solo su acceso a la Store"
+  },
+  "what": {
+   "en": "Windows has a fake “python” that only opens the Microsoft Store. Either Python is not installed, or it is installed but not in the PATH.",
+   "es": "Windows trae un «python» falso que solo abre Microsoft Store. O Python no está instalado, o está instalado pero no en el PATH."
+  },
+  "steps": {
+   "en": [
+    "Install Python from python.org and tick “Add python.exe to PATH”, or use the py command it installs.",
+    "Or turn off the shortcuts: Settings, Apps, Advanced app settings, App execution aliases, python.exe and python3.exe."
+   ],
+   "es": [
+    "Instala Python desde python.org y marca «Add python.exe to PATH», o usa la orden py que instala.",
+    "O desactiva los accesos: Configuración, Aplicaciones, Configuración avanzada de aplicaciones, Alias de ejecución de aplicaciones, python.exe y python3.exe."
+   ]
+  }
+ },
+ {
+  "id": "pip_no_version",
+  "phrases": [
+   "could not find a version that satisfies the requirement",
+   "no matching distribution found for"
+  ],
+  "title": {
+   "en": "pip didn't find a version it can install",
+   "es": "pip no encontró una versión que pueda instalar"
+  },
+  "what": {
+   "en": "The name is wrong, or there is no version for your Python version or your system (for example a very new Python).",
+   "es": "El nombre está mal, o no hay versión para tu versión de Python o tu sistema (por ejemplo un Python muy nuevo)."
+  },
+  "steps": {
+   "en": [
+    "Check the exact name on pypi.org.",
+    "Check your Python version with python --version and which versions the package supports.",
+    "Update pip: python -m pip install --upgrade pip"
+   ],
+   "es": [
+    "Comprueba el nombre exacto en pypi.org.",
+    "Mira tu versión de Python con python --version y qué versiones admite el paquete.",
+    "Actualiza pip: python -m pip install --upgrade pip"
+   ]
+  }
+ },
+ {
+  "id": "pip_build_tools",
+  "phrases": [
+   "microsoft visual c++ 14.0 or greater is required",
+   "error: microsoft visual c++",
+   "failed building wheel for",
+   "could not build wheels for",
+   "legacy-install-failure",
+   "subprocess-exited-with-error"
+  ],
+  "title": {
+   "en": "The package had to be built and the tools are missing",
+   "es": "Había que compilar el paquete y faltan las herramientas"
+  },
+  "what": {
+   "en": "There was no ready-made version of the package for your system, so pip tried to build it from source code and couldn't. Common with a Python too new for the package.",
+   "es": "No había una versión ya preparada del paquete para tu sistema, así que pip intentó construirlo desde el código fuente y no pudo. Frecuente con un Python demasiado nuevo para el paquete."
+  },
+  "steps": {
+   "en": [
+    "Try a Python version the package supports (often one version older).",
+    "On Windows, install “Build Tools for Visual Studio” with “Desktop development with C++”.",
+    "On Linux, install the build tools: sudo apt install build-essential python3-dev"
+   ],
+   "es": [
+    "Prueba una versión de Python que admita el paquete (a menudo una versión anterior).",
+    "En Windows, instala «Build Tools for Visual Studio» con «Desarrollo para el escritorio con C++».",
+    "En Linux, instala las herramientas de compilación: sudo apt install build-essential python3-dev"
+   ]
+  }
+ },
+ {
+  "id": "ssl_verify_failed",
+  "names": [
+   "CERTIFICATE_VERIFY_FAILED",
+   "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+   "SELF_SIGNED_CERT_IN_CHAIN",
+   "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "CERT_HAS_EXPIRED"
+  ],
+  "phrases": [
+   "unable to get local issuer certificate",
+   "self signed certificate in certificate chain",
+   "self-signed certificate in certificate chain",
+   "ssl certificate problem",
+   "certificate verify failed"
+  ],
+  "title": {
+   "en": "The program doesn't trust the website's certificate",
+   "es": "El programa no se fía del certificado de la web"
+  },
+  "what": {
+   "en": "The connection is encrypted with a certificate the program can't check. At work or with some antivirus programs, the network replaces certificates with its own, and tools such as Python, npm or git don't know it. It can also be an expired certificate or a wrong clock.",
+   "es": "La conexión está cifrada con un certificado que el programa no puede comprobar. En el trabajo o con algunos antivirus, la red cambia los certificados por uno propio, y herramientas como Python, npm o git no lo conocen. También puede ser un certificado caducado o el reloj mal."
+  },
+  "steps": {
+   "en": [
+    "Check the date and time of the computer.",
+    "At work, ask for the company's root certificate and point the tool to it (for example REQUESTS_CA_BUNDLE, NODE_EXTRA_CA_CERTS or git's http.sslCAInfo).",
+    "On macOS, run “Install Certificates.command” in the Python folder.",
+    "Don't turn the check off for good: it is what protects you from fake websites."
+   ],
+   "es": [
+    "Revisa la fecha y la hora del ordenador.",
+    "En el trabajo, pide el certificado raíz de la empresa y apunta la herramienta a él (por ejemplo REQUESTS_CA_BUNDLE, NODE_EXTRA_CA_CERTS o http.sslCAInfo de git).",
+    "En macOS, ejecuta «Install Certificates.command» de la carpeta de Python.",
+    "No apagues la comprobación para siempre: es lo que te protege de webs falsas."
+   ]
+  }
+ },
+ {
+  "id": "npm_eacces",
+  "phrases": [
+   "npm err! code eacces",
+   "npm error code eacces",
+   "npm err! error: eacces",
+   "npm error error: eacces"
+  ],
+  "title": {
+   "en": "npm has no permission to write in its folder",
+   "es": "npm no tiene permiso para escribir en su carpeta"
+  },
+  "what": {
+   "en": "Usually when installing with -g (for the whole computer): the global folder belongs to the administrator, or an earlier sudo npm left files owned by root.",
+   "es": "Normalmente al instalar con -g (para todo el ordenador): la carpeta global es del administrador, o un sudo npm anterior dejó archivos de root."
+  },
+  "steps": {
+   "en": [
+    "Don't fix it with sudo npm: it makes it worse.",
+    "Use a Node version manager (nvm, fnm, Volta), which keeps everything in your user folder.",
+    "Or change npm's global folder: npm config set prefix ~/.npm-global, and add ~/.npm-global/bin to the PATH."
+   ],
+   "es": [
+    "No lo arregles con sudo npm: lo empeora.",
+    "Usa un gestor de versiones de Node (nvm, fnm, Volta), que guarda todo en tu carpeta de usuario.",
+    "O cambia la carpeta global de npm: npm config set prefix ~/.npm-global, y añade ~/.npm-global/bin al PATH."
+   ]
+  }
+ },
+ {
+  "id": "npm_eresolve",
+  "names": [
+   "ERESOLVE"
+  ],
+  "phrases": [
+   "unable to resolve dependency tree",
+   "could not resolve dependency",
+   "conflicting peer dependency"
+  ],
+  "title": {
+   "en": "npm found packages that ask for incompatible versions",
+   "es": "npm encontró paquetes que piden versiones incompatibles"
+  },
+  "what": {
+   "en": "Two packages need different versions of the same thing (often React or a plugin), and npm won't choose for you.",
+   "es": "Dos paquetes necesitan versiones distintas de lo mismo (a menudo React o un complemento), y npm no elige por ti."
+  },
+  "steps": {
+   "en": [
+    "Read which package asks for which version, and update the one that is behind.",
+    "As a temporary way round: npm install --legacy-peer-deps (it may install versions that don't work well together)."
+   ],
+   "es": [
+    "Lee qué paquete pide qué versión, y actualiza el que va atrasado.",
+    "Como apaño temporal: npm install --legacy-peer-deps (puede instalar versiones que no se lleven bien)."
+   ]
+  }
+ },
+ {
+  "id": "npm_lifecycle",
+  "names": [
+   "ELIFECYCLE"
+  ],
+  "phrases": [
+   "npm err! lifecycle",
+   "command failed with exit code"
+  ],
+  "title": {
+   "en": "A script of the project failed",
+   "es": "Falló un script del proyecto"
+  },
+  "what": {
+   "en": "npm ran one of the project's scripts (build, start, test...) and it ended with an error. The real cause is in the lines above.",
+   "es": "npm ejecutó un script del proyecto (build, start, test...) y terminó con un error. La causa real está en las líneas de arriba."
+  },
+  "steps": {
+   "en": [
+    "Scroll up and paste here the first error that appears.",
+    "Sometimes reinstalling helps: delete node_modules and run npm install (or npm ci)."
+   ],
+   "es": [
+    "Sube y pega aquí el primer error que aparezca.",
+    "A veces ayuda reinstalar: borra node_modules y ejecuta npm install (o npm ci)."
+   ]
+  }
+ },
+ {
+  "id": "node_cannot_find_module",
+  "names": [
+   "MODULE_NOT_FOUND",
+   "ERR_MODULE_NOT_FOUND"
+  ],
+  "phrases": [
+   "cannot find module",
+   "cannot find package"
+  ],
+  "title": {
+   "en": "Node can't find a module",
+   "es": "Node no encuentra un módulo"
+  },
+  "what": {
+   "en": "The package is not installed in this project, the path is wrong, or you are in another folder.",
+   "es": "El paquete no está instalado en este proyecto, la ruta está mal, o estás en otra carpeta."
+  },
+  "steps": {
+   "en": [
+    "Run npm install in the project's folder.",
+    "Check the name and path (capital letters included)."
+   ],
+   "es": [
+    "Ejecuta npm install en la carpeta del proyecto.",
+    "Revisa el nombre y la ruta (mayúsculas incluidas)."
+   ]
+  }
+ },
+ {
+  "id": "node_heap",
+  "names": [
+   "ERR_WORKER_OUT_OF_MEMORY"
+  ],
+  "phrases": [
+   "javascript heap out of memory",
+   "reached heap limit allocation failed"
+  ],
+  "title": {
+   "en": "Node ran out of its memory",
+   "es": "Node se quedó sin su memoria"
+  },
+  "what": {
+   "en": "Node has a memory limit of its own, and a big build or a program with a leak reached it.",
+   "es": "Node tiene un límite de memoria propio, y una compilación grande o un programa que no suelta memoria llegó a él."
+  },
+  "steps": {
+   "en": [
+    "Raise the limit for that run: NODE_OPTIONS=--max-old-space-size=4096",
+    "Close other programs while building."
+   ],
+   "es": [
+    "Sube el límite para esa ejecución: NODE_OPTIONS=--max-old-space-size=4096",
+    "Cierra otros programas mientras compilas."
+   ]
+  }
+ },
+ {
+  "id": "node_gyp",
+  "phrases": [
+   "gyp err!",
+   "node-gyp rebuild",
+   "gyp info it worked if it ends with ok"
+  ],
+  "title": {
+   "en": "A package had to be compiled and couldn't",
+   "es": "Había que compilar un paquete y no se pudo"
+  },
+  "what": {
+   "en": "Some npm packages contain C or C++ code that is built when installing. The build tools, or Python, are missing, or the Node version is too new for the package.",
+   "es": "Algunos paquetes de npm tienen código C o C++ que se compila al instalar. Faltan las herramientas de compilación, o Python, o la versión de Node es demasiado nueva para el paquete."
+  },
+  "steps": {
+   "en": [
+    "Update the package to a recent version: it may have ready-made versions.",
+    "On Windows, install “Build Tools for Visual Studio” with C++; on Linux, build-essential and python3.",
+    "Try the LTS version of Node."
+   ],
+   "es": [
+    "Actualiza el paquete a una versión reciente: puede tener versiones ya preparadas.",
+    "En Windows, instala «Build Tools for Visual Studio» con C++; en Linux, build-essential y python3.",
+    "Prueba la versión LTS de Node."
+   ]
+  }
+ },
+ {
+  "id": "git_not_repo",
+  "phrases": [
+   "fatal: not a git repository"
+  ],
+  "title": {
+   "en": "This folder is not a git project",
+   "es": "Esta carpeta no es un proyecto de git"
+  },
+  "what": {
+   "en": "git only works inside a folder that is a repository (it has a hidden .git folder). You are in another folder.",
+   "es": "git solo funciona dentro de una carpeta que es un repositorio (tiene una carpeta oculta .git). Estás en otra carpeta."
+  },
+  "steps": {
+   "en": [
+    "Go to the project's folder with cd.",
+    "To make a new repository here: git init",
+    "To download one: git clone address"
+   ],
+   "es": [
+    "Ve a la carpeta del proyecto con cd.",
+    "Para crear un repositorio nuevo aquí: git init",
+    "Para descargar uno: git clone dirección"
+   ]
+  }
+ },
+ {
+  "id": "git_publickey",
+  "phrases": [
+   "permission denied (publickey)",
+   "permission denied (publickey,password)",
+   "permiso denegado (publickey)",
+   "could not read from remote repository"
+  ],
+  "title": {
+   "en": "The server didn't accept your SSH key",
+   "es": "El servidor no aceptó tu clave SSH"
+  },
+  "what": {
+   "en": "You connect with SSH keys and the server doesn't have yours, or your computer is offering another key, or you have no access to that repository.",
+   "es": "Te conectas con claves SSH y el servidor no tiene la tuya, o tu ordenador ofrece otra clave, o no tienes acceso a ese repositorio."
+  },
+  "steps": {
+   "en": [
+    "Check that you have a key: ls ~/.ssh (look for id_ed25519.pub).",
+    "Add the .pub file to your account on GitHub, GitLab or the server.",
+    "Test it: ssh -T git@github.com",
+    "Check that the repository's address and your access are right."
+   ],
+   "es": [
+    "Comprueba que tienes una clave: ls ~/.ssh (busca id_ed25519.pub).",
+    "Añade el archivo .pub a tu cuenta de GitHub, GitLab o del servidor.",
+    "Pruébala: ssh -T git@github.com",
+    "Comprueba que la dirección del repositorio y tu acceso estén bien."
+   ]
+  }
+ },
+ {
+  "id": "git_auth_failed",
+  "phrases": [
+   "fatal: authentication failed for",
+   "support for password authentication was removed",
+   "invalid username or password",
+   "invalid username or token"
+  ],
+  "title": {
+   "en": "git couldn't sign in",
+   "es": "git no pudo iniciar sesión"
+  },
+  "what": {
+   "en": "GitHub and others no longer accept your account password for git: they need a token or an SSH key. Or the saved credentials are old.",
+   "es": "GitHub y otros ya no aceptan la contraseña de tu cuenta para git: necesitan un token o una clave SSH. O las credenciales guardadas son antiguas."
+  },
+  "steps": {
+   "en": [
+    "Use a personal access token instead of the password, or sign in with the GitHub CLI: gh auth login.",
+    "On Windows, remove the old entry in Credential Manager (Windows credentials, git:https://github.com)."
+   ],
+   "es": [
+    "Usa un token de acceso personal en vez de la contraseña, o inicia sesión con la herramienta de GitHub: gh auth login.",
+    "En Windows, borra la entrada antigua del Administrador de credenciales (Credenciales de Windows, git:https://github.com)."
+   ]
+  }
+ },
+ {
+  "id": "git_rejected",
+  "phrases": [
+   "updates were rejected because the remote contains work that you do not have locally",
+   "updates were rejected because the tip of your current branch is behind",
+   "! [rejected]",
+   "non-fast-forward",
+   "failed to push some refs to"
+  ],
+  "title": {
+   "en": "There are changes on the server you don't have yet",
+   "es": "En el servidor hay cambios que aún no tienes"
+  },
+  "what": {
+   "en": "Someone (or you, from another computer) uploaded changes. git doesn't let you overwrite them.",
+   "es": "Alguien (o tú, desde otro ordenador) subió cambios. git no te deja sobrescribirlos."
+  },
+  "steps": {
+   "en": [
+    "Bring them first: git pull (or git pull --rebase), solve any conflict, and push again.",
+    "Avoid git push --force unless you are sure: it deletes the other changes from the server."
+   ],
+   "es": [
+    "Tráelos primero: git pull (o git pull --rebase), resuelve los conflictos si los hay, y vuelve a subir.",
+    "Evita git push --force salvo que estés seguro: borra del servidor los otros cambios."
+   ]
+  }
+ },
+ {
+  "id": "git_conflict",
+  "phrases": [
+   "merge conflict in",
+   "automatic merge failed; fix conflicts and then commit the result",
+   "conflicto de fusión en"
+  ],
+  "title": {
+   "en": "Two changes touch the same lines",
+   "es": "Dos cambios tocan las mismas líneas"
+  },
+  "what": {
+   "en": "git can't decide which version to keep and marks the places with <<<<<<<, ======= and >>>>>>>.",
+   "es": "git no sabe qué versión quedarse y marca los sitios con <<<<<<<, ======= y >>>>>>>."
+  },
+  "steps": {
+   "en": [
+    "Open the named files, choose what to keep and remove the marks.",
+    "Then git add file and git commit.",
+    "To go back to before the merge: git merge --abort"
+   ],
+   "es": [
+    "Abre los archivos nombrados, elige qué conservar y quita las marcas.",
+    "Luego git add archivo y git commit.",
+    "Para volver a antes de la fusión: git merge --abort"
+   ]
+  }
+ },
+ {
+  "id": "git_overwritten",
+  "phrases": [
+   "your local changes to the following files would be overwritten",
+   "please commit your changes or stash them before you"
+  ],
+  "title": {
+   "en": "You have unsaved changes in the way",
+   "es": "Tienes cambios sin guardar por medio"
+  },
+  "what": {
+   "en": "git would have to overwrite files you changed and haven't saved in a commit, so it stops.",
+   "es": "git tendría que sobrescribir archivos que cambiaste y no has guardado en un commit, así que se para."
+  },
+  "steps": {
+   "en": [
+    "Save them: git commit, or put them aside with git stash (and get them back later with git stash pop).",
+    "Only if you don't want them: git restore file."
+   ],
+   "es": [
+    "Guárdalos: git commit, o apártalos con git stash (y recupéralos luego con git stash pop).",
+    "Solo si no los quieres: git restore archivo."
+   ]
+  }
+ },
+ {
+  "id": "git_unrelated",
+  "phrases": [
+   "refusing to merge unrelated histories"
+  ],
+  "title": {
+   "en": "The two projects have no history in common",
+   "es": "Los dos proyectos no tienen historia en común"
+  },
+  "what": {
+   "en": "It usually happens when the repository was created on the server with a README and locally with git init.",
+   "es": "Suele pasar cuando el repositorio se creó en el servidor con un README y en local con git init."
+  },
+  "steps": {
+   "en": [
+    "If you are sure they are the same project: git pull origin main --allow-unrelated-histories"
+   ],
+   "es": [
+    "Si estás seguro de que son el mismo proyecto: git pull origin main --allow-unrelated-histories"
+   ]
+  }
+ },
+ {
+  "id": "git_dubious",
+  "phrases": [
+   "detected dubious ownership in repository"
+  ],
+  "title": {
+   "en": "The folder belongs to another user",
+   "es": "La carpeta es de otro usuario"
+  },
+  "what": {
+   "en": "For safety, git refuses to work in a repository owned by another user (common on USB drives, shared folders and WSL).",
+   "es": "Por seguridad, git se niega a trabajar en un repositorio de otro usuario (frecuente en USB, carpetas compartidas y WSL)."
+  },
+  "steps": {
+   "en": [
+    "If you trust the folder: git config --global --add safe.directory path/of/the/folder",
+    "Or make yourself the owner of the folder."
+   ],
+   "es": [
+    "Si te fías de la carpeta: git config --global --add safe.directory ruta/de/la/carpeta",
+    "O hazte dueño de la carpeta."
+   ]
+  }
+ },
+ {
+  "id": "git_refspec",
+  "phrases": [
+   "src refspec main does not match any",
+   "src refspec master does not match any",
+   "error: src refspec"
+  ],
+  "title": {
+   "en": "That branch doesn't exist here, or has no commits yet",
+   "es": "Esa rama no existe aquí, o aún no tiene commits"
+  },
+  "what": {
+   "en": "You tried to push a branch (often main or master) that doesn't exist locally, usually because there is no commit yet or the branch has the other name.",
+   "es": "Intentaste subir una rama (a menudo main o master) que no existe en local, normalmente porque aún no hay commits o la rama se llama de la otra forma."
+  },
+  "steps": {
+   "en": [
+    "See your branches: git branch",
+    "Make a first commit: git add . and git commit -m \"first\".",
+    "Push the branch that exists: git push -u origin name"
+   ],
+   "es": [
+    "Mira tus ramas: git branch",
+    "Haz un primer commit: git add . y git commit -m \"primero\".",
+    "Sube la rama que existe: git push -u origin nombre"
+   ]
+  }
+ },
+ {
+  "id": "git_crlf",
+  "phrases": [
+   "lf will be replaced by crlf",
+   "crlf will be replaced by lf"
+  ],
+  "title": {
+   "en": "Only a notice about line ends",
+   "es": "Solo un aviso sobre los finales de línea"
+  },
+  "what": {
+   "en": "Windows and Linux end lines differently. git warns that it will convert them. It is not an error.",
+   "es": "Windows y Linux terminan las líneas de forma distinta. git avisa de que las convertirá. No es un error."
+  },
+  "steps": {
+   "en": [
+    "You can ignore it. To decide once for all the project, add a .gitattributes file with: * text=auto"
+   ],
+   "es": [
+    "Puedes ignorarlo. Para decidirlo una vez para todo el proyecto, añade un archivo .gitattributes con: * text=auto"
+   ]
+  }
+ },
+ {
+  "id": "git_remote_exists",
+  "phrases": [
+   "remote origin already exists"
+  ],
+  "title": {
+   "en": "The project already has a remote called origin",
+   "es": "El proyecto ya tiene un remoto llamado origin"
+  },
+  "what": {
+   "en": "The address of the server was already set.",
+   "es": "La dirección del servidor ya estaba puesta."
+  },
+  "steps": {
+   "en": [
+    "See it with git remote -v.",
+    "To change it: git remote set-url origin new-address"
+   ],
+   "es": [
+    "Mírala con git remote -v.",
+    "Para cambiarla: git remote set-url origin nueva-dirección"
+   ]
+  }
+ },
+ {
+  "id": "ssh_host_changed",
+  "phrases": [
+   "remote host identification has changed",
+   "warning: remote host identification has changed",
+   "host key verification failed",
+   "possible dns spoofing detected"
+  ],
+  "title": {
+   "en": "The server's identity is not the one remembered",
+   "es": "La identidad del servidor no es la que se recordaba"
+  },
+  "what": {
+   "en": "SSH remembers each server's key. This one changed: the server was reinstalled, the address now belongs to another machine, or, rarely, someone is in the middle.",
+   "es": "SSH recuerda la clave de cada servidor. Esta cambió: el servidor se reinstaló, la dirección es ahora de otra máquina o, rara vez, alguien está en medio."
+  },
+  "steps": {
+   "en": [
+    "If you know the server was reinstalled or changed, remove the old key: ssh-keygen -R address",
+    "If you don't know why it changed, ask whoever manages the server before connecting."
+   ],
+   "es": [
+    "Si sabes que el servidor se reinstaló o cambió, quita la clave antigua: ssh-keygen -R dirección",
+    "Si no sabes por qué cambió, pregunta a quien gestiona el servidor antes de conectarte."
+   ]
+  }
+ },
+ {
+  "id": "ssh_unprotected_key",
+  "phrases": [
+   "unprotected private key file",
+   "permissions 0644 for",
+   "are too open"
+  ],
+  "title": {
+   "en": "Your private key can be read by others",
+   "es": "Tu clave privada la pueden leer otros"
+  },
+  "what": {
+   "en": "SSH refuses to use a private key that other users of the computer can read.",
+   "es": "SSH se niega a usar una clave privada que pueden leer otros usuarios del ordenador."
+  },
+  "steps": {
+   "en": [
+    "On Linux or macOS: chmod 600 ~/.ssh/id_ed25519 (with the name of your key).",
+    "On Windows, in the file's Properties, Security, leave only your user."
+   ],
+   "es": [
+    "En Linux o macOS: chmod 600 ~/.ssh/id_ed25519 (con el nombre de tu clave).",
+    "En Windows, en Propiedades del archivo, Seguridad, deja solo a tu usuario."
+   ]
+  }
+ },
+ {
+  "id": "ssh_too_many",
+  "phrases": [
+   "too many authentication failures"
+  ],
+  "title": {
+   "en": "SSH tried too many keys",
+   "es": "SSH probó demasiadas claves"
+  },
+  "what": {
+   "en": "Your computer offered many keys one after the other and the server closed the door before reaching the right one.",
+   "es": "Tu ordenador ofreció muchas claves una tras otra y el servidor cerró la puerta antes de llegar a la buena."
+  },
+  "steps": {
+   "en": [
+    "Say which key to use: ssh -i ~/.ssh/key -o IdentitiesOnly=yes user@server"
+   ],
+   "es": [
+    "Di qué clave usar: ssh -i ~/.ssh/clave -o IdentitiesOnly=yes usuario@servidor"
+   ]
+  }
+ },
+ {
+  "id": "docker_daemon",
+  "phrases": [
+   "cannot connect to the docker daemon",
+   "is the docker daemon running",
+   "docker desktop is unable to start",
+   "the docker client must be run with elevated privileges"
+  ],
+  "title": {
+   "en": "Docker is not running",
+   "es": "Docker no está en marcha"
+  },
+  "what": {
+   "en": "The docker command needs the Docker engine running in the background, and it is not.",
+   "es": "La orden docker necesita el motor de Docker funcionando en segundo plano, y no lo está."
+  },
+  "steps": {
+   "en": [
+    "On Windows or macOS, open Docker Desktop and wait until it says it is running.",
+    "On Linux: sudo systemctl start docker"
+   ],
+   "es": [
+    "En Windows o macOS, abre Docker Desktop y espera a que diga que está en marcha.",
+    "En Linux: sudo systemctl start docker"
+   ]
+  }
+ },
+ {
+  "id": "docker_socket",
+  "phrases": [
+   "permission denied while trying to connect to the docker daemon socket",
+   "got permission denied while trying to connect to the docker"
+  ],
+  "title": {
+   "en": "Your user can't use Docker",
+   "es": "Tu usuario no puede usar Docker"
+  },
+  "what": {
+   "en": "On Linux, only root and the members of the “docker” group can talk to Docker.",
+   "es": "En Linux, solo root y los miembros del grupo «docker» pueden hablar con Docker."
+  },
+  "steps": {
+   "en": [
+    "Add your user to the group: sudo usermod -aG docker $USER, then sign out and in again.",
+    "Know that being in that group is almost the same as being an administrator."
+   ],
+   "es": [
+    "Añade tu usuario al grupo: sudo usermod -aG docker $USER, y cierra y abre la sesión.",
+    "Ten en cuenta que estar en ese grupo es casi lo mismo que ser administrador."
+   ]
+  }
+ },
+ {
+  "id": "docker_port",
+  "phrases": [
+   "port is already allocated",
+   "bind: address already in use",
+   "ports are not available"
+  ],
+  "title": {
+   "en": "The port is already taken by another program or container",
+   "es": "El puerto ya lo tiene otro programa o contenedor"
+  },
+  "what": {
+   "en": "Docker can't publish the container on that port because something else is using it.",
+   "es": "Docker no puede publicar el contenedor en ese puerto porque otra cosa lo usa."
+  },
+  "steps": {
+   "en": [
+    "See which containers are running: docker ps",
+    "Find the program with the “Who is using this port?” screen of PCscopio.",
+    "Or publish on another port: -p 8081:80"
+   ],
+   "es": [
+    "Mira qué contenedores están en marcha: docker ps",
+    "Busca el programa con la pantalla «¿Quién usa este puerto?» de PCscopio.",
+    "O publica en otro puerto: -p 8081:80"
+   ]
+  }
+ },
+ {
+  "id": "java_version",
+  "names": [
+   "UnsupportedClassVersionError"
+  ],
+  "phrases": [
+   "has been compiled by a more recent version of the java runtime",
+   "class file version"
+  ],
+  "title": {
+   "en": "The program needs a newer Java",
+   "es": "El programa necesita un Java más nuevo"
+  },
+  "what": {
+   "en": "It was built for a Java version newer than the one you are running. Class file version 61 is Java 17, 65 is Java 21.",
+   "es": "Se construyó para una versión de Java más nueva que la que usas. Class file version 61 es Java 17, 65 es Java 21."
+  },
+  "steps": {
+   "en": [
+    "Install the Java version it asks for (for example from adoptium.net).",
+    "See which Java is used on the “Which versions do I have?” screen of PCscopio."
+   ],
+   "es": [
+    "Instala la versión de Java que pide (por ejemplo desde adoptium.net).",
+    "Mira qué Java se usa en la pantalla «¿Qué versiones tengo?» de PCscopio."
+   ]
+  }
+ },
+ {
+  "id": "java_memory",
+  "names": [
+   "OutOfMemoryError"
+  ],
+  "phrases": [
+   "java.lang.outofmemoryerror",
+   "java heap space",
+   "gc overhead limit exceeded"
+  ],
+  "title": {
+   "en": "Java ran out of its memory",
+   "es": "Java se quedó sin su memoria"
+  },
+  "what": {
+   "en": "Java programs have a memory limit set when they start. This one reached it.",
+   "es": "Los programas de Java tienen un límite de memoria fijado al arrancar. Este llegó a él."
+  },
+  "steps": {
+   "en": [
+    "Give it more memory with the -Xmx option (for example -Xmx4g), in the program's launcher or settings.",
+    "Close other programs."
+   ],
+   "es": [
+    "Dale más memoria con la opción -Xmx (por ejemplo -Xmx4g), en el lanzador o los ajustes del programa.",
+    "Cierra otros programas."
+   ]
+  }
+ },
+ {
+  "id": "java_home",
+  "phrases": [
+   "java_home is not set",
+   "java_home is set to an invalid directory",
+   "no java runtime present",
+   "java is not recognized"
+  ],
+  "title": {
+   "en": "Java is not installed or not found",
+   "es": "Java no está instalado o no se encuentra"
+  },
+  "what": {
+   "en": "The program needs Java and can't find it, or the JAVA_HOME setting points to an old folder.",
+   "es": "El programa necesita Java y no lo encuentra, o el ajuste JAVA_HOME apunta a una carpeta antigua."
+  },
+  "steps": {
+   "en": [
+    "Install Java (for example from adoptium.net).",
+    "Set JAVA_HOME to the folder where it is installed, not to its bin folder."
+   ],
+   "es": [
+    "Instala Java (por ejemplo desde adoptium.net).",
+    "Pon JAVA_HOME en la carpeta donde está instalado, no en su carpeta bin."
+   ]
+  }
+ }
+]

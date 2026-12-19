@@ -1,0 +1,129 @@
+[
+  {
+    "id": "anydesk", "name": "AnyDesk", "scam": true,
+    "executables": ["AnyDesk.exe", "anydesk"], "services": ["AnyDesk", "anydesk"],
+    "what": {"en": "Lets someone see and control this computer from anywhere, through AnyDesk's servers. It doesn't need an open port to do it.",
+             "es": "Permite que alguien vea y maneje este ordenador desde cualquier sitio, a través de los servidores de AnyDesk. No necesita ningún puerto abierto para hacerlo."},
+    "how": {"en": "Close it from its icon next to the clock. If you don't use it, uninstall it from Settings > Apps.",
+            "es": "Ciérralo desde su icono junto al reloj. Si no lo usas, desinstálalo en Configuración > Aplicaciones."}
+  },
+  {
+    "id": "teamviewer", "name": "TeamViewer", "scam": true,
+    "executables": ["TeamViewer.exe", "TeamViewer_Service.exe", "teamviewerd", "teamviewer"],
+    "services": ["TeamViewer", "teamviewerd"],
+    "what": {"en": "Lets someone see and control this computer from anywhere, through TeamViewer's servers. It doesn't need an open port to do it.",
+             "es": "Permite que alguien vea y maneje este ordenador desde cualquier sitio, a través de los servidores de TeamViewer. No necesita ningún puerto abierto para hacerlo."},
+    "how": {"en": "Close it from its icon next to the clock. If you don't use it, uninstall it from Settings > Apps.",
+            "es": "Ciérralo desde su icono junto al reloj. Si no lo usas, desinstálalo en Configuración > Aplicaciones."}
+  },
+  {
+    "id": "rustdesk", "name": "RustDesk", "scam": true,
+    "executables": ["rustdesk.exe", "rustdesk"], "services": ["RustDesk", "rustdesk"],
+    "what": {"en": "Lets someone see and control this computer from anywhere, through a RustDesk server.",
+             "es": "Permite que alguien vea y maneje este ordenador desde cualquier sitio, a través de un servidor de RustDesk."},
+    "how": {"en": "Close it from its icon next to the clock. If you don't use it, uninstall it.",
+            "es": "Ciérralo desde su icono junto al reloj. Si no lo usas, desinstálalo."}
+  },
+  {
+    "id": "ultraviewer", "name": "UltraViewer", "scam": true,
+    "executables": ["UltraViewer_Desktop.exe", "UltraViewer_Service.exe"], "services": ["UltraViewService"],
+    "what": {"en": "Lets someone see and control this computer from anywhere.",
+             "es": "Permite que alguien vea y maneje este ordenador desde cualquier sitio."},
+    "how": {"en": "Close it from its icon next to the clock. If you don't use it, uninstall it from Settings > Apps.",
+            "es": "Ciérralo desde su icono junto al reloj. Si no lo usas, desinstálalo en Configuración > Aplicaciones."}
+  },
+  {
+    "id": "screenconnect", "name": "ScreenConnect", "scam": true,
+    "executables": ["ScreenConnect.ClientService.exe", "ScreenConnect.WindowsClient.exe", "ConnectWiseControl.Client.exe"],
+    "services": ["ScreenConnect Client*"],
+    "what": {"en": "ScreenConnect (ConnectWise Control) lets a company's support staff control this computer whenever they want.",
+             "es": "ScreenConnect (ConnectWise Control) permite al soporte de una empresa manejar este ordenador cuando quiera."},
+    "how": {"en": "If your work didn't install it, uninstall it from Settings > Apps.",
+            "es": "Si no lo instaló tu trabajo, desinstálalo en Configuración > Aplicaciones."}
+  },
+  {
+    "id": "supremo", "name": "Supremo", "scam": true,
+    "executables": ["Supremo.exe", "SupremoService.exe"], "services": ["SupremoService"],
+    "what": {"en": "Lets someone see and control this computer from anywhere.",
+             "es": "Permite que alguien vea y maneje este ordenador desde cualquier sitio."},
+    "how": {"en": "Close it, and if you don't use it, uninstall it from Settings > Apps.",
+            "es": "Ciérralo y, si no lo usas, desinstálalo en Configuración > Aplicaciones."}
+  },
+  {
+    "id": "aeroadmin", "name": "AeroAdmin", "scam": true,
+    "executables": ["AeroAdmin.exe"], "services": ["AeroAdmin*"],
+    "what": {"en": "Lets someone see and control this computer from anywhere. It works without installing anything.",
+             "es": "Permite que alguien vea y maneje este ordenador desde cualquier sitio. Funciona sin instalar nada."},
+    "how": {"en": "Close it. If the file is in Downloads and you don't use it, delete it.",
+            "es": "Ciérralo. Si el archivo está en Descargas y no lo usas, bórralo."}
+  },
+  {
+    "id": "ammyy", "name": "Ammyy Admin", "scam": true,
+    "executables": ["AA_v3.exe", "AMMYY_Admin.exe"], "services": [],
+    "what": {"en": "Lets someone see and control this computer from anywhere. It works without installing anything.",
+             "es": "Permite que alguien vea y maneje este ordenador desde cualquier sitio. Funciona sin instalar nada."},
+    "how": {"en": "Close it. If the file is in Downloads and you don't use it, delete it.",
+            "es": "Ciérralo. Si el archivo está en Descargas y no lo usas, bórralo."}
+  },
+  {
+    "id": "quickassist", "name": "Quick Assist", "scam": true,
+    "executables": ["QuickAssist.exe"], "services": [],
+    "what": {"en": "Windows' own help tool. Someone can only get in if you give them a code, but while it is open, they may be seeing your screen right now.",
+             "es": "La herramienta de ayuda de Windows. Solo se puede entrar si das un código, pero mientras está abierta puede que alguien esté viendo tu pantalla ahora mismo."},
+    "how": {"en": "Close its window. Never give the code to someone who called you.",
+            "es": "Cierra su ventana. Nunca des el código a alguien que te ha llamado."}
+  },
+  {
+    "id": "chromeremote", "name": "Chrome Remote Desktop", "scam": true,
+    "executables": ["remoting_host.exe", "remoting_desktop.exe", "chrome-remote-desktop-host", "remoting_me2me_host"],
+    "services": ["chromoting", "chrome-remote-desktop@*"],
+    "what": {"en": "Lets the Google account that set it up see and control this computer from anywhere, through Google's servers.",
+             "es": "Permite que la cuenta de Google que lo configuró vea y maneje este ordenador desde cualquier sitio, a través de los servidores de Google."},
+    "how": {"en": "Open remotedesktop.google.com/access and remove this computer, or uninstall \"Chrome Remote Desktop Host\".",
+            "es": "Abre remotedesktop.google.com/access y quita este ordenador, o desinstala «Chrome Remote Desktop Host»."}
+  },
+  {
+    "id": "splashtop", "name": "Splashtop", "scam": false,
+    "executables": ["SRService.exe", "SRServer.exe", "SRManager.exe", "SRAgent.exe"], "services": ["SplashtopRemoteService"],
+    "what": {"en": "Lets someone see and control this computer from anywhere, through Splashtop's servers.",
+             "es": "Permite que alguien vea y maneje este ordenador desde cualquier sitio, a través de los servidores de Splashtop."},
+    "how": {"en": "If you don't use it, uninstall \"Splashtop Streamer\" from Settings > Apps.",
+            "es": "Si no lo usas, desinstala «Splashtop Streamer» en Configuración > Aplicaciones."}
+  },
+  {
+    "id": "parsec", "name": "Parsec", "scam": false,
+    "executables": ["parsecd.exe", "pservice.exe", "parsecd"], "services": ["Parsec"],
+    "what": {"en": "Lets you play or work on this computer from another one. Only accounts you accept can get in.",
+             "es": "Permite jugar o trabajar en este ordenador desde otro. Solo pueden entrar las cuentas que aceptes."},
+    "how": {"en": "Close it from its icon next to the clock, or uninstall it if you don't use it.",
+            "es": "Ciérralo desde su icono junto al reloj, o desinstálalo si no lo usas."}
+  },
+  {
+    "id": "vnc", "name": "VNC", "scam": false,
+    "executables": ["winvnc.exe", "winvnc4.exe", "tvnserver.exe", "vncserver.exe", "vncserver-x11", "vncserver-x11-serviced",
+                    "Xvnc", "x11vnc", "Xtigervnc", "wayvnc", "krfb", "vino-server", "gnome-remote-desktop-daemon"],
+    "services": ["uvnc_service", "tvnserver", "vncserver", "x11vnc", "vncserver-x11-serviced", "gnome-remote-desktop"],
+    "what": {"en": "A VNC server: lets someone see and control this screen from another computer, usually with just a password.",
+             "es": "Un servidor VNC: permite que alguien vea y maneje esta pantalla desde otro equipo, normalmente solo con una contraseña."},
+    "how": {"en": "If you don't use it, close it and switch off its start, or uninstall it.",
+            "es": "Si no lo usas, ciérralo y quita su arranque, o desinstálalo."}
+  },
+  {
+    "id": "xrdp", "name": "xrdp (Remote Desktop for Linux)", "scam": false,
+    "executables": ["xrdp", "xrdp-sesman"], "services": ["xrdp"],
+    "what": {"en": "Lets someone use this computer's desktop from another one with Remote Desktop, with a user name and password.",
+             "es": "Permite usar el escritorio de este equipo desde otro con Escritorio remoto, con usuario y contraseña."},
+    "how": {"en": "If you don't use it: sudo systemctl disable --now xrdp",
+            "es": "Si no lo usas: sudo systemctl disable --now xrdp"}
+  },
+  {
+    "id": "ssh", "name": "OpenSSH Server", "scam": false,
+    "executables": ["sshd.exe", "sshd"], "services": ["sshd", "ssh"],
+    "what": {"en": "Lets someone with a user name and password, or a key, use a console on this computer from another one.",
+             "es": "Permite que alguien con usuario y contraseña, o con una clave, use una consola de este equipo desde otro."},
+    "how": {"en": "If you don't use it, stop the \"OpenSSH SSH Server\" service and set it to Manual in Services (services.msc).",
+            "es": "Si no lo usas, detén el servicio «OpenSSH SSH Server» y ponlo en Manual en Servicios (services.msc)."},
+    "how_linux": {"en": "If you never connect from another computer: sudo systemctl disable --now ssh (on some systems it is called sshd). Careful if you are connected through it right now.",
+                  "es": "Si nunca te conectas desde otro equipo: sudo systemctl disable --now ssh (en algunos sistemas se llama sshd). Cuidado si ahora mismo estás conectado por ahí."}
+  }
+]

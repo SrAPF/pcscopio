@@ -1,0 +1,399 @@
+[
+ {
+  "id": "crash_access_violation",
+  "codes": [
+   "0xc0000005"
+  ],
+  "names": [
+   "STATUS_ACCESS_VIOLATION",
+   "EXCEPTION_ACCESS_VIOLATION"
+  ],
+  "phrases": [
+   "access violation reading location",
+   "access violation writing location",
+   "infracción de acceso al leer la ubicación"
+  ],
+  "title": {
+   "en": "The program touched memory that wasn't its own and was closed",
+   "es": "El programa tocó memoria que no era suya y se cerró"
+  },
+  "what": {
+   "en": "It is the most common crash on Windows. It is a bug in the program or in something loaded inside it (a plugin, an overlay, an antivirus), and less often faulty memory.",
+   "es": "Es el cierre inesperado más común en Windows. Es un fallo del programa o de algo cargado dentro de él (un complemento, una superposición, un antivirus), y con menos frecuencia memoria defectuosa."
+  },
+  "steps": {
+   "en": [
+    "Update the program, or reinstall it.",
+    "Turn off plugins, mods and overlays (game recording, chat overlays) and try again.",
+    "If many different programs crash, test the memory with “Windows Memory Diagnostic”."
+   ],
+   "es": [
+    "Actualiza el programa, o reinstálalo.",
+    "Desactiva complementos, mods y superposiciones (grabación de juegos, chats encima) y vuelve a probar.",
+    "Si se cierran muchos programas distintos, prueba la memoria con «Diagnóstico de memoria de Windows»."
+   ]
+  }
+ },
+ {
+  "id": "crash_dll_not_found",
+  "codes": [
+   "0xc0000135"
+  ],
+  "names": [
+   "STATUS_DLL_NOT_FOUND"
+  ],
+  "title": {
+   "en": "The program couldn't start: a file it needs is missing",
+   "es": "El programa no pudo arrancar: falta un archivo que necesita"
+  },
+  "what": {
+   "en": "Before opening, the program looks for its pieces (DLLs). One is not there. Often .NET or the Visual C++ Redistributable is missing.",
+   "es": "Antes de abrirse, el programa busca sus piezas (DLL). Falta una. A menudo falta .NET o el Visual C++ Redistributable."
+  },
+  "steps": {
+   "en": [
+    "Reinstall the program.",
+    "Install the latest Microsoft Visual C++ Redistributable (x64 and x86) and the .NET version the program asks for."
+   ],
+   "es": [
+    "Reinstala el programa.",
+    "Instala el último Microsoft Visual C++ Redistributable (x64 y x86) y la versión de .NET que pida el programa."
+   ]
+  }
+ },
+ {
+  "id": "crash_bad_image",
+  "codes": [
+   "0xc000007b",
+   "0xc0000006"
+  ],
+  "names": [
+   "STATUS_INVALID_IMAGE_FORMAT",
+   "STATUS_IN_PAGE_ERROR"
+  ],
+  "phrases": [
+   "the application was unable to start correctly",
+   "la aplicación no se pudo iniciar correctamente"
+  ],
+  "title": {
+   "en": "The application was unable to start correctly",
+   "es": "La aplicación no se pudo iniciar correctamente"
+  },
+  "what": {
+   "en": "With 0xC000007B, the program mixes 32-bit and 64-bit pieces, usually a wrong or damaged Visual C++ or DirectX file. With 0xC0000006, the program couldn't be read from the disk or network.",
+   "es": "Con 0xC000007B, el programa mezcla piezas de 32 y 64 bits, normalmente un archivo de Visual C++ o DirectX equivocado o dañado. Con 0xC0000006, no se pudo leer el programa desde el disco o la red."
+  },
+  "steps": {
+   "en": [
+    "Reinstall the program.",
+    "Install both the x86 and x64 versions of the Visual C++ Redistributable, and the DirectX End-User Runtime from Microsoft.",
+    "Never copy DLL files into System32 by hand."
+   ],
+   "es": [
+    "Reinstala el programa.",
+    "Instala las versiones x86 y x64 del Visual C++ Redistributable, y el DirectX End-User Runtime de Microsoft.",
+    "Nunca copies DLL a mano en System32."
+   ]
+  }
+ },
+ {
+  "id": "crash_dll_init",
+  "codes": [
+   "0xc0000142"
+  ],
+  "names": [
+   "STATUS_DLL_INIT_FAILED"
+  ],
+  "title": {
+   "en": "A piece of the program failed while starting",
+   "es": "Una pieza del programa falló al arrancar"
+  },
+  "what": {
+   "en": "A library the program loads couldn't get ready. It can be a damaged program, an antivirus blocking it, or the computer being short of resources.",
+   "es": "Una biblioteca que carga el programa no pudo prepararse. Puede ser un programa dañado, un antivirus que lo bloquea o falta de recursos."
+  },
+  "steps": {
+   "en": [
+    "Restart the computer.",
+    "Reinstall the program.",
+    "Repair Windows files: Terminal as administrator, sfc /scannow."
+   ],
+   "es": [
+    "Reinicia el ordenador.",
+    "Reinstala el programa.",
+    "Repara los archivos de Windows: Terminal como administrador, sfc /scannow."
+   ]
+  }
+ },
+ {
+  "id": "crash_stack_buffer",
+  "codes": [
+   "0xc0000409"
+  ],
+  "names": [
+   "STATUS_STACK_BUFFER_OVERRUN",
+   "STATUS_FAIL_FAST_EXCEPTION"
+  ],
+  "title": {
+   "en": "The program stopped itself because something went badly wrong",
+   "es": "El programa se detuvo a sí mismo porque algo salió muy mal"
+  },
+  "what": {
+   "en": "Modern programs check themselves and close at once when their memory is damaged, so nothing worse happens. It is a bug in the program or a plugin.",
+   "es": "Los programas modernos se vigilan y se cierran en el acto si su memoria se daña, para que no pase nada peor. Es un fallo del programa o de un complemento."
+  },
+  "steps": {
+   "en": [
+    "Update the program and its plugins.",
+    "Update the graphics driver if it is a game or a video program.",
+    "If it started after an update, look for a newer one or report it to the makers."
+   ],
+   "es": [
+    "Actualiza el programa y sus complementos.",
+    "Actualiza el controlador de la gráfica si es un juego o un programa de vídeo.",
+    "Si empezó tras una actualización, busca una más nueva o avisa a sus creadores."
+   ]
+  }
+ },
+ {
+  "id": "crash_heap",
+  "codes": [
+   "0xc0000374"
+  ],
+  "names": [
+   "STATUS_HEAP_CORRUPTION"
+  ],
+  "title": {
+   "en": "The program damaged its own memory",
+   "es": "El programa dañó su propia memoria"
+  },
+  "what": {
+   "en": "A bug in the program or in something loaded inside it wrote where it shouldn't.",
+   "es": "Un fallo del programa o de algo cargado dentro de él escribió donde no debía."
+  },
+  "steps": {
+   "en": [
+    "Update or reinstall the program.",
+    "Turn off plugins and mods.",
+    "If many programs crash like this, test the memory."
+   ],
+   "es": [
+    "Actualiza o reinstala el programa.",
+    "Desactiva complementos y mods.",
+    "Si muchos programas se cierran así, prueba la memoria."
+   ]
+  }
+ },
+ {
+  "id": "crash_stack_overflow",
+  "codes": [
+   "0xc00000fd"
+  ],
+  "names": [
+   "STATUS_STACK_OVERFLOW"
+  ],
+  "title": {
+   "en": "The program got stuck in a loop and ran out of room",
+   "es": "El programa se metió en un bucle y se quedó sin sitio"
+  },
+  "what": {
+   "en": "A part of the program called itself again and again until its reserved memory ran out. It is a bug, often triggered by a particular file or setting.",
+   "es": "Una parte del programa se llamó a sí misma una y otra vez hasta agotar su memoria reservada. Es un fallo, a menudo provocado por un archivo o ajuste concreto."
+  },
+  "steps": {
+   "en": [
+    "Note what you opened when it happened: the cause may be that file.",
+    "Update the program."
+   ],
+   "es": [
+    "Apunta qué abriste cuando pasó: la causa puede ser ese archivo.",
+    "Actualiza el programa."
+   ]
+  }
+ },
+ {
+  "id": "crash_out_of_memory",
+  "codes": [
+   "0xc0000017",
+   "0xc000009a",
+   "0xc000012d"
+  ],
+  "names": [
+   "STATUS_NO_MEMORY",
+   "STATUS_INSUFFICIENT_RESOURCES",
+   "STATUS_COMMITMENT_LIMIT"
+  ],
+  "title": {
+   "en": "The computer ran out of memory",
+   "es": "El ordenador se quedó sin memoria"
+  },
+  "what": {
+   "en": "There was not enough memory, including the page file, for what the program asked.",
+   "es": "No había memoria suficiente, incluido el archivo de paginación, para lo que pidió el programa."
+  },
+  "steps": {
+   "en": [
+    "Close other programs and try again.",
+    "Look at the Memory screen of PCscopio.",
+    "Make sure the system disk has free space for the page file."
+   ],
+   "es": [
+    "Cierra otros programas y vuelve a intentarlo.",
+    "Mira la pantalla Memoria de PCscopio.",
+    "Asegúrate de que el disco del sistema tenga espacio libre para el archivo de paginación."
+   ]
+  }
+ },
+ {
+  "id": "crash_illegal_instruction",
+  "codes": [
+   "0xc000001d",
+   "0xc0000096"
+  ],
+  "names": [
+   "STATUS_ILLEGAL_INSTRUCTION",
+   "STATUS_PRIVILEGED_INSTRUCTION"
+  ],
+  "title": {
+   "en": "The processor didn't understand an instruction",
+   "es": "El procesador no entendió una instrucción"
+  },
+  "what": {
+   "en": "The program uses an instruction this processor doesn't have (common with recent games on old processors), or it is damaged.",
+   "es": "El programa usa una instrucción que este procesador no tiene (frecuente con juegos recientes en procesadores antiguos), o está dañado."
+  },
+  "steps": {
+   "en": [
+    "Check the program's minimum requirements, such as “AVX2”.",
+    "Reinstall the program."
+   ],
+   "es": [
+    "Mira los requisitos mínimos del programa, como «AVX2».",
+    "Reinstala el programa."
+   ]
+  }
+ },
+ {
+  "id": "crash_divide_zero",
+  "codes": [
+   "0xc0000094",
+   "0xc0000095",
+   "0xc000008e"
+  ],
+  "names": [
+   "STATUS_INTEGER_DIVIDE_BY_ZERO",
+   "STATUS_INTEGER_OVERFLOW",
+   "STATUS_FLOAT_DIVIDE_BY_ZERO"
+  ],
+  "title": {
+   "en": "The program tried an impossible calculation",
+   "es": "El programa intentó un cálculo imposible"
+  },
+  "what": {
+   "en": "It divided by zero or got a number too big to hold. It is a bug in the program.",
+   "es": "Dividió entre cero o obtuvo un número demasiado grande. Es un fallo del programa."
+  },
+  "steps": {
+   "en": [
+    "Update the program.",
+    "Note what you did just before: it helps its makers fix it."
+   ],
+   "es": [
+    "Actualiza el programa.",
+    "Apunta qué hiciste justo antes: ayuda a sus creadores a arreglarlo."
+   ]
+  }
+ },
+ {
+  "id": "crash_access_denied_nt",
+  "codes": [
+   "0xc0000022"
+  ],
+  "names": [
+   "STATUS_ACCESS_DENIED"
+  ],
+  "title": {
+   "en": "The program was not allowed to start or to open something",
+   "es": "Al programa no se le permitió arrancar o abrir algo"
+  },
+  "what": {
+   "en": "Permissions, an antivirus or a damaged installation stopped the program from reading a file it needs.",
+   "es": "Los permisos, un antivirus o una instalación dañada impidieron que el programa leyera un archivo que necesita."
+  },
+  "steps": {
+   "en": [
+    "Check your antivirus history for that program.",
+    "Reinstall the program.",
+    "Try “Run as administrator” once to see if it is a permissions problem."
+   ],
+   "es": [
+    "Mira el historial de tu antivirus para ese programa.",
+    "Reinstala el programa.",
+    "Prueba «Ejecutar como administrador» una vez para ver si es un problema de permisos."
+   ]
+  }
+ },
+ {
+  "id": "crash_breakpoint",
+  "codes": [
+   "0x80000003"
+  ],
+  "names": [
+   "STATUS_BREAKPOINT"
+  ],
+  "title": {
+   "en": "The program hit a stop point meant for its developers",
+   "es": "El programa llegó a un punto de parada pensado para sus creadores"
+  },
+  "what": {
+   "en": "Programs have checks that only should trigger while being developed. One triggered here: it is a bug.",
+   "es": "Los programas tienen comprobaciones que solo deberían saltar mientras se desarrollan. Una saltó aquí: es un fallo."
+  },
+  "steps": {
+   "en": [
+    "Update or reinstall the program.",
+    "Report it to its makers with what you were doing."
+   ],
+   "es": [
+    "Actualiza o reinstala el programa.",
+    "Avísalo a sus creadores con lo que estabas haciendo."
+   ]
+  }
+ },
+ {
+  "id": "crash_hung",
+  "phrases": [
+   "is not responding",
+   "aw, snap!",
+   "¡oh, no!",
+   "something went wrong while displaying this webpage",
+   "se ha producido un error al mostrar esta página web",
+   "(not responding)",
+   "(no responde)"
+  ],
+  "names": [
+   "RESULT_CODE_HUNG",
+   "STATUS_BREAKPOINT_CHROME"
+  ],
+  "title": {
+   "en": "The program or the page stopped responding",
+   "es": "El programa o la página dejó de responder"
+  },
+  "what": {
+   "en": "It is busy, waiting for something or stuck. Sometimes it recovers if you wait; other times it has to be closed.",
+   "es": "Está ocupado, esperando algo o atascado. A veces se recupera si esperas; otras hay que cerrarlo."
+  },
+  "steps": {
+   "en": [
+    "Wait a minute before closing it, especially if you have unsaved work.",
+    "If it doesn't recover, close it with Task Manager (Ctrl+Shift+Esc).",
+    "If it happens often, look at the “Why is it slow?” and Memory screens of PCscopio."
+   ],
+   "es": [
+    "Espera un minuto antes de cerrarlo, sobre todo si tienes trabajo sin guardar.",
+    "Si no se recupera, ciérralo con el Administrador de tareas (Ctrl+Mayús+Esc).",
+    "Si pasa a menudo, mira las pantallas «¿Por qué va lento?» y Memoria de PCscopio."
+   ]
+  }
+ }
+]

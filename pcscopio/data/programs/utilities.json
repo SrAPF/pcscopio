@@ -1,0 +1,185 @@
+[
+  {
+    "id": "onedrive",
+    "name": {
+      "en": "OneDrive",
+      "es": "OneDrive"
+    },
+    "category": "utilities",
+    "executables": [
+      "OneDrive.exe",
+      "FileCoAuth.exe",
+      "OneDrive.Sync.Service.exe"
+    ],
+    "what": {
+      "en": "Copies your files to Microsoft's cloud.",
+      "es": "Copia tus archivos en la nube de Microsoft."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "gdrive",
+    "name": {
+      "en": "Google Drive",
+      "es": "Google Drive"
+    },
+    "category": "utilities",
+    "executables": [
+      "GoogleDriveFS.exe"
+    ],
+    "what": {
+      "en": "Copies your files to Google's cloud.",
+      "es": "Copia tus archivos en la nube de Google."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "dropbox",
+    "name": {
+      "en": "Dropbox",
+      "es": "Dropbox"
+    },
+    "category": "utilities",
+    "executables": [
+      "Dropbox.exe",
+      "dropbox"
+    ],
+    "what": {
+      "en": "Copies your files to Dropbox's cloud.",
+      "es": "Copia tus archivos en la nube de Dropbox."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "tailscale",
+    "name": {
+      "en": "Tailscale",
+      "es": "Tailscale"
+    },
+    "category": "utilities",
+    "executables": [
+      "tailscaled.exe",
+      "tailscale-ipn.exe",
+      "tailscaled"
+    ],
+    "what": {
+      "en": "A private network joining your devices even when they are in different places.",
+      "es": "Una red privada que une tus aparatos aunque estén en sitios distintos."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "remote-control",
+    "name": {
+      "en": "Remote control",
+      "es": "Control remoto"
+    },
+    "category": "utilities",
+    "executables": [
+      "AnyDesk.exe",
+      "anydesk",
+      "TeamViewer.exe",
+      "TeamViewer_Service.exe",
+      "teamviewerd",
+      "rustdesk.exe",
+      "rustdesk"
+    ],
+    "what": {
+      "en": "AnyDesk, TeamViewer or RustDesk: they let someone control this computer from another one.",
+      "es": "AnyDesk, TeamViewer o RustDesk: permiten manejar este ordenador desde otro."
+    },
+    "if_closed": "feature",
+    "note": {
+      "en": "If you did not install it, or someone asked you to by phone, uninstall it: it is a common scam trick.",
+      "es": "Si no lo instalaste tú, o te lo pidió alguien por teléfono, desinstálalo: es un truco habitual de las estafas."
+    }
+  },
+  {
+    "id": "torrent",
+    "name": {
+      "en": "Torrent downloads",
+      "es": "Descargas torrent"
+    },
+    "category": "utilities",
+    "executables": [
+      "qbittorrent.exe",
+      "qbittorrent",
+      "utorrent.exe",
+      "transmission*"
+    ],
+    "what": {
+      "en": "Downloads and shares files with other people.",
+      "es": "Descarga y comparte archivos con otras personas."
+    },
+    "if_closed": "safe",
+    "network": {
+      "en": "Connecting to many countries is normal: it downloads pieces from other people.",
+      "es": "Es normal que se conecte a muchos países: descarga trozos de otras personas."
+    }
+  },
+  {
+    "id": "everything",
+    "name": {
+      "en": "Everything",
+      "es": "Everything"
+    },
+    "category": "utilities",
+    "executables": [
+      "Everything.exe"
+    ],
+    "what": {
+      "en": "A very fast file finder.",
+      "es": "Un buscador de archivos muy rápido."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "quicklook",
+    "name": {
+      "en": "QuickLook",
+      "es": "QuickLook"
+    },
+    "category": "utilities",
+    "executables": [
+      "QuickLook.exe"
+    ],
+    "what": {
+      "en": "Previews a file without opening it when you press space.",
+      "es": "Muestra un archivo sin abrirlo al pulsar espacio."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "eartrumpet",
+    "name": {
+      "en": "EarTrumpet",
+      "es": "EarTrumpet"
+    },
+    "category": "utilities",
+    "executables": [
+      "EarTrumpet.exe"
+    ],
+    "what": {
+      "en": "Controls the volume of each program separately.",
+      "es": "Controla el volumen de cada programa por separado."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "spacedesk",
+    "name": {
+      "en": "spacedesk",
+      "es": "spacedesk"
+    },
+    "category": "utilities",
+    "executables": [
+      "spacedeskService.exe",
+      "spacedeskServiceTray.exe"
+    ],
+    "what": {
+      "en": "Uses a tablet or another computer as a second screen.",
+      "es": "Usa una tableta u otro equipo como segunda pantalla."
+    },
+    "if_closed": "feature"
+  }
+]

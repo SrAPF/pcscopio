@@ -1,0 +1,1983 @@
+[
+  {
+    "names": [
+      "curl"
+    ],
+    "signs": [
+      "download",
+      "asks"
+    ],
+    "what": {
+      "en": "Asks for a web page or file and shows it on the screen.",
+      "es": "Pide una página web o un archivo y lo muestra en la pantalla."
+    },
+    "options": [
+      {
+        "names": [
+          "-f",
+          "--fail"
+        ],
+        "what": {
+          "en": "Stops if the site gives an error.",
+          "es": "Se para si la página da error."
+        }
+      },
+      {
+        "names": [
+          "-s",
+          "--silent"
+        ],
+        "what": {
+          "en": "Without showing the progress.",
+          "es": "Sin enseñar el progreso."
+        }
+      },
+      {
+        "names": [
+          "-S",
+          "--show-error"
+        ],
+        "what": {
+          "en": "But it does show errors.",
+          "es": "Pero sí enseña los errores."
+        }
+      },
+      {
+        "names": [
+          "-L",
+          "--location"
+        ],
+        "what": {
+          "en": "Follows the site if it sends you elsewhere.",
+          "es": "Sigue a la página si te manda a otro sitio."
+        }
+      },
+      {
+        "names": [
+          "-o",
+          "--output"
+        ],
+        "value": true,
+        "risk": "change",
+        "signs": [
+          "saves"
+        ],
+        "what": {
+          "en": "Saves it in this file.",
+          "es": "Lo guarda en este archivo."
+        }
+      },
+      {
+        "names": [
+          "-O",
+          "--remote-name",
+          "-J"
+        ],
+        "risk": "change",
+        "signs": [
+          "saves"
+        ],
+        "what": {
+          "en": "Saves it with its original name.",
+          "es": "Lo guarda con su nombre original."
+        }
+      },
+      {
+        "names": [
+          "-k",
+          "--insecure"
+        ],
+        "signs": [
+          "unverified"
+        ],
+        "what": {
+          "en": "Doesn't check that the site is the real one.",
+          "es": "No comprueba que la página sea la auténtica."
+        }
+      },
+      {
+        "names": [
+          "-d",
+          "--data",
+          "--data-raw",
+          "--data-binary",
+          "--data-urlencode",
+          "-F",
+          "--form",
+          "-T",
+          "--upload-file",
+          "--json"
+        ],
+        "value": true,
+        "signs": [
+          "send"
+        ],
+        "what": {
+          "en": "Sends this data.",
+          "es": "Envía estos datos."
+        }
+      },
+      {
+        "names": [
+          "-X",
+          "--request"
+        ],
+        "value": true,
+        "risk": "change",
+        "what": {
+          "en": "What it asks the site to do.",
+          "es": "Qué le pide a la página."
+        }
+      },
+      {
+        "names": [
+          "-H",
+          "--header",
+          "-A",
+          "--user-agent",
+          "-e",
+          "-b",
+          "--cookie"
+        ],
+        "value": true,
+        "what": {
+          "en": "Extra details for the site.",
+          "es": "Datos adicionales para la página."
+        }
+      },
+      {
+        "names": [
+          "-u",
+          "--user"
+        ],
+        "value": true,
+        "what": {
+          "en": "User and password for the site.",
+          "es": "Usuario y contraseña de la página."
+        }
+      },
+      {
+        "names": [
+          "-I",
+          "--head",
+          "-i",
+          "-v",
+          "-w",
+          "-4",
+          "-6",
+          "-g",
+          "-#",
+          "--progress-bar",
+          "--compressed",
+          "--http1.1"
+        ],
+        "what": {
+          "en": "Changes what it shows or how it connects.",
+          "es": "Cambia lo que enseña o cómo se conecta."
+        }
+      },
+      {
+        "names": [
+          "-m",
+          "--max-time",
+          "--connect-timeout",
+          "--retry",
+          "-x",
+          "--proxy",
+          "--proto",
+          "--tlsv1.2"
+        ],
+        "what": {
+          "en": "Conditions of the connection.",
+          "es": "Condiciones de la conexión."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "tar"
+    ],
+    "letters": true,
+    "what": {
+      "en": "Opens, creates or lists a compressed package.",
+      "es": "Abre, crea o muestra un paquete comprimido."
+    },
+    "options": [
+      {
+        "names": [
+          "-x",
+          "--extract"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Takes out what is inside. If a file already exists, it replaces it.",
+          "es": "Saca lo que hay dentro. Si un archivo ya existe, lo reemplaza."
+        }
+      },
+      {
+        "names": [
+          "-c",
+          "--create"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Creates the package.",
+          "es": "Crea el paquete."
+        }
+      },
+      {
+        "names": [
+          "-t",
+          "--list"
+        ],
+        "what": {
+          "en": "Only lists what is inside.",
+          "es": "Solo muestra lo que hay dentro."
+        }
+      },
+      {
+        "names": [
+          "-f",
+          "--file"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which package.",
+          "es": "Qué paquete."
+        }
+      },
+      {
+        "names": [
+          "-z",
+          "-j",
+          "-J",
+          "-a",
+          "--gzip",
+          "--zstd"
+        ],
+        "what": {
+          "en": "How it is compressed.",
+          "es": "Cómo está comprimido."
+        }
+      },
+      {
+        "names": [
+          "-v",
+          "--verbose"
+        ],
+        "what": {
+          "en": "Shows each file.",
+          "es": "Muestra cada archivo."
+        }
+      },
+      {
+        "names": [
+          "-p"
+        ],
+        "what": {
+          "en": "Keeps the permissions.",
+          "es": "Conserva los permisos."
+        }
+      },
+      {
+        "names": [
+          "-C",
+          "--directory"
+        ],
+        "value": true,
+        "what": {
+          "en": "In this folder.",
+          "es": "En esta carpeta."
+        }
+      },
+      {
+        "names": [
+          "--strip-components",
+          "--strip",
+          "--exclude"
+        ],
+        "value": true,
+        "what": {
+          "en": "Leaves out this part.",
+          "es": "Deja fuera esta parte."
+        }
+      },
+      {
+        "names": [
+          "--to-command",
+          "--checkpoint-action",
+          "-I",
+          "--use-compress-program"
+        ],
+        "value": true,
+        "risk": "change",
+        "signs": [
+          "runs_text"
+        ],
+        "what": {
+          "en": "Runs another program along the way.",
+          "es": "Ejecuta otro programa por el camino."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "zip",
+      "7z",
+      "unrar"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Compresses or decompresses files.",
+      "es": "Comprime o descomprime archivos."
+    },
+    "options": [
+      {
+        "names": [
+          "-r",
+          "-q",
+          "-9",
+          "-y"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "unzip",
+      "gzip",
+      "gunzip",
+      "bzip2",
+      "xz",
+      "unxz",
+      "zstd"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Compresses or decompresses files.",
+      "es": "Comprime o descomprime archivos."
+    },
+    "options": [
+      {
+        "names": [
+          "-r",
+          "-o",
+          "-q",
+          "-k",
+          "-f",
+          "-9",
+          "-n"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      },
+      {
+        "names": [
+          "-d"
+        ],
+        "what": {
+          "en": "Decompresses, or chooses the folder.",
+          "es": "Descomprime, o elige la carpeta."
+        }
+      },
+      {
+        "names": [
+          "-l",
+          "-t"
+        ],
+        "risk": "look",
+        "what": {
+          "en": "Only lists or checks them.",
+          "es": "Solo los muestra o los comprueba."
+        }
+      },
+      {
+        "names": [
+          "-c"
+        ],
+        "what": {
+          "en": "Passes the result on without saving it.",
+          "es": "Pasa el resultado sin guardarlo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "git"
+    ],
+    "what": {
+      "en": "Saves the history of a project and shares it.",
+      "es": "Guarda la historia de un proyecto y la comparte."
+    },
+    "options": [
+      {
+        "names": [
+          "-C"
+        ],
+        "value": true,
+        "what": {
+          "en": "In this folder.",
+          "es": "En esta carpeta."
+        }
+      },
+      {
+        "names": [
+          "-c"
+        ],
+        "value": true,
+        "signs": [
+          "setting"
+        ],
+        "what": {
+          "en": "With this setting.",
+          "es": "Con este ajuste."
+        }
+      }
+    ],
+    "subcommands": [
+      {
+        "names": [
+          "status",
+          "log",
+          "diff",
+          "show",
+          "blame",
+          "ls-files",
+          "rev-parse",
+          "describe",
+          "grep",
+          "shortlog"
+        ],
+        "what": {
+          "en": "Shows the state or the history.",
+          "es": "Muestra el estado o la historia."
+        },
+        "options": [
+          {
+            "names": [
+              "--porcelain",
+              "--oneline",
+              "--stat",
+              "--graph",
+              "--all",
+              "-s",
+              "-p",
+              "--cached",
+              "--staged",
+              "--short",
+              "--decorate",
+              "-b",
+              "-sb"
+            ],
+            "what": {
+              "en": "Changes how it is shown.",
+              "es": "Cambia cómo se muestra."
+            }
+          },
+          {
+            "names": [
+              "-n"
+            ],
+            "value": true,
+            "what": {
+              "en": "How many.",
+              "es": "Cuántos."
+            }
+          },
+          {
+            "names": [
+              "-#"
+            ],
+            "what": {
+              "en": "How many.",
+              "es": "Cuántos."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "reflog"
+        ],
+        "words": 0,
+        "what": {
+          "en": "Shows the steps you have taken.",
+          "es": "Muestra los pasos que has dado."
+        },
+        "subcommands": [
+          {
+            "names": [
+              "show",
+              "list"
+            ],
+            "what": {
+              "en": "Shows them.",
+              "es": "Los muestra."
+            }
+          },
+          {
+            "names": [
+              "expire",
+              "delete"
+            ],
+            "risk": "change",
+            "signs": [
+              "delete"
+            ],
+            "what": {
+              "en": "Deletes them, and with them the way back.",
+              "es": "Los borra, y con ellos la forma de volver atrás."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "clone"
+        ],
+        "risk": "change",
+        "signs": [
+          "install_code"
+        ],
+        "what": {
+          "en": "Downloads a project.",
+          "es": "Descarga un proyecto."
+        },
+        "options": [
+          {
+            "names": [
+              "--depth",
+              "-b",
+              "--branch"
+            ],
+            "value": true,
+            "what": {
+              "en": "Only a part of it.",
+              "es": "Solo una parte."
+            }
+          },
+          {
+            "names": [
+              "--recursive",
+              "--recurse-submodules"
+            ],
+            "what": {
+              "en": "With the projects inside it.",
+              "es": "Con los proyectos que lleva dentro."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "pull",
+          "fetch",
+          "merge",
+          "rebase",
+          "cherry-pick",
+          "submodule"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Brings in changes from others.",
+          "es": "Trae cambios de otros."
+        },
+        "options": [
+          {
+            "names": [
+              "--rebase",
+              "--all",
+              "--prune",
+              "-p",
+              "--tags",
+              "--abort",
+              "--continue",
+              "--no-ff"
+            ],
+            "what": {
+              "en": "How to bring them.",
+              "es": "Cómo los trae."
+            }
+          },
+          {
+            "names": [
+              "--init",
+              "--update",
+              "--recursive"
+            ],
+            "what": {
+              "en": "With the projects inside it.",
+              "es": "Con los proyectos que lleva dentro."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "add",
+          "commit",
+          "init",
+          "tag",
+          "stash",
+          "mv",
+          "switch",
+          "worktree",
+          "revert"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Saves changes in your copy of the project.",
+          "es": "Guarda cambios en tu copia del proyecto."
+        },
+        "options": [
+          {
+            "names": [
+              "-m",
+              "--message"
+            ],
+            "value": true,
+            "what": {
+              "en": "With this note.",
+              "es": "Con esta nota."
+            }
+          },
+          {
+            "names": [
+              "-a",
+              "-A",
+              "--all",
+              "--amend",
+              "--no-edit",
+              "-u",
+              "-p",
+              "-c",
+              "-b"
+            ],
+            "what": {
+              "en": "What to save.",
+              "es": "Qué guarda."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "branch",
+          "remote"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Shows or changes the branches or the addresses of the project.",
+          "es": "Muestra o cambia las ramas o las direcciones del proyecto."
+        },
+        "options": [
+          {
+            "names": [
+              "-a",
+              "-v",
+              "-r",
+              "-vv",
+              "-m",
+              "-M",
+              "-u"
+            ],
+            "what": {
+              "en": "What to show or change.",
+              "es": "Qué enseña o cambia."
+            }
+          },
+          {
+            "names": [
+              "-d",
+              "-D",
+              "--delete"
+            ],
+            "signs": [
+              "delete"
+            ],
+            "what": {
+              "en": "Deletes one.",
+              "es": "Borra una."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "checkout",
+          "restore"
+        ],
+        "risk": "change",
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Goes to another version. With files, it discards what you hadn't saved in git.",
+          "es": "Va a otra versión. Con archivos, descarta lo que no hubieras guardado en git."
+        },
+        "options": [
+          {
+            "names": [
+              "-b",
+              "-B"
+            ],
+            "what": {
+              "en": "Creating a new branch.",
+              "es": "Creando una rama nueva."
+            }
+          },
+          {
+            "names": [
+              "--staged"
+            ],
+            "what": {
+              "en": "Only takes them out of the next save.",
+              "es": "Solo los saca del próximo guardado."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "push"
+        ],
+        "risk": "change",
+        "signs": [
+          "send"
+        ],
+        "what": {
+          "en": "Uploads your changes to the internet.",
+          "es": "Sube tus cambios a internet."
+        },
+        "options": [
+          {
+            "names": [
+              "-u",
+              "--set-upstream",
+              "--tags",
+              "--all"
+            ],
+            "what": {
+              "en": "What to upload.",
+              "es": "Qué sube."
+            }
+          },
+          {
+            "names": [
+              "-f",
+              "--force",
+              "--force-with-lease"
+            ],
+            "signs": [
+              "delete"
+            ],
+            "what": {
+              "en": "Replaces what was there, which can erase the work of others.",
+              "es": "Reemplaza lo que había, y puede borrar el trabajo de otros."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "reset"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Goes back in the history.",
+          "es": "Vuelve atrás en la historia."
+        },
+        "options": [
+          {
+            "names": [
+              "--hard"
+            ],
+            "signs": [
+              "delete_many"
+            ],
+            "what": {
+              "en": "Discards every change you hadn't saved in git.",
+              "es": "Descarta todos los cambios que no hubieras guardado en git."
+            }
+          },
+          {
+            "names": [
+              "--soft",
+              "--mixed"
+            ],
+            "what": {
+              "en": "Without touching your files.",
+              "es": "Sin tocar tus archivos."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "clean"
+        ],
+        "risk": "change",
+        "signs": [
+          "delete_many"
+        ],
+        "what": {
+          "en": "Deletes the files that git isn't saving.",
+          "es": "Borra los archivos que git no guarda."
+        },
+        "options": [
+          {
+            "names": [
+              "-f",
+              "-d",
+              "-x",
+              "-X"
+            ],
+            "what": {
+              "en": "Which ones.",
+              "es": "Cuáles."
+            }
+          },
+          {
+            "names": [
+              "-n"
+            ],
+            "what": {
+              "en": "Only says what it would delete.",
+              "es": "Solo dice lo que borraría."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "config"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Shows or changes the git settings.",
+          "es": "Muestra o cambia los ajustes de git."
+        },
+        "options": [
+          {
+            "names": [
+              "--global",
+              "--system",
+              "--local"
+            ],
+            "what": {
+              "en": "For all your projects or only this one.",
+              "es": "Para todos tus proyectos o solo para este."
+            }
+          },
+          {
+            "names": [
+              "--list",
+              "-l",
+              "--get"
+            ],
+            "what": {
+              "en": "Only shows them.",
+              "es": "Solo los muestra."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "names": [
+      "gh"
+    ],
+    "what": {
+      "en": "Handles GitHub from the console.",
+      "es": "Maneja GitHub desde la consola."
+    },
+    "subcommands": [
+      {
+        "names": [
+          "repo",
+          "pr",
+          "issue",
+          "release",
+          "auth",
+          "run",
+          "workflow"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Shows or changes something on GitHub.",
+          "es": "Muestra o cambia algo en GitHub."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "docker",
+      "podman",
+      "docker-compose"
+    ],
+    "what": {
+      "en": "Runs programs in boxes apart from the rest of the computer.",
+      "es": "Ejecuta programas en cajas apartadas del resto del ordenador."
+    },
+    "options": [
+      {
+        "names": [
+          "-f",
+          "--file",
+          "-p"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which file or project.",
+          "es": "Qué archivo o proyecto."
+        }
+      }
+    ],
+    "subcommands": [
+      {
+        "names": [
+          "ps",
+          "images",
+          "logs",
+          "inspect",
+          "stats",
+          "info",
+          "version",
+          "top",
+          "port",
+          "search",
+          "ls"
+        ],
+        "what": {
+          "en": "Shows information.",
+          "es": "Muestra información."
+        },
+        "options": [
+          {
+            "names": [
+              "-a",
+              "-q",
+              "-f",
+              "--no-stream",
+              "--all"
+            ],
+            "what": {
+              "en": "Chooses what to show.",
+              "es": "Elige qué enseña."
+            }
+          },
+          {
+            "names": [
+              "--tail",
+              "-n"
+            ],
+            "value": true,
+            "what": {
+              "en": "How much.",
+              "es": "Cuánto."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "run",
+          "create"
+        ],
+        "risk": "change",
+        "signs": [
+          "install"
+        ],
+        "what": {
+          "en": "Downloads a program if needed and starts it in a box.",
+          "es": "Descarga un programa si hace falta y lo arranca en una caja."
+        },
+        "options": [
+          {
+            "names": [
+              "-d",
+              "-i",
+              "-t",
+              "--rm",
+              "--init"
+            ],
+            "what": {
+              "en": "How to run it.",
+              "es": "Cómo lo ejecuta."
+            }
+          },
+          {
+            "names": [
+              "-p",
+              "--publish",
+              "--name",
+              "-e",
+              "--env",
+              "--env-file",
+              "--network",
+              "--net",
+              "-w",
+              "--restart",
+              "--user",
+              "-u",
+              "--entrypoint",
+              "--platform",
+              "--gpus",
+              "-m",
+              "-h",
+              "--hostname"
+            ],
+            "value": true,
+            "what": {
+              "en": "Its settings.",
+              "es": "Sus ajustes."
+            }
+          },
+          {
+            "names": [
+              "-v",
+              "--volume",
+              "--mount"
+            ],
+            "value": true,
+            "what": {
+              "en": "Lets it use this folder of your computer.",
+              "es": "Le deja usar esta carpeta de tu ordenador."
+            }
+          },
+          {
+            "names": [
+              "--privileged"
+            ],
+            "signs": [
+              "admin"
+            ],
+            "what": {
+              "en": "With almost total power over your computer.",
+              "es": "Con un poder casi total sobre tu ordenador."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "up",
+          "start",
+          "restart",
+          "build",
+          "unpause"
+        ],
+        "risk": "change",
+        "signs": [
+          "install"
+        ],
+        "what": {
+          "en": "Starts or builds the boxes.",
+          "es": "Arranca o construye las cajas."
+        },
+        "options": [
+          {
+            "names": [
+              "-d",
+              "--build",
+              "--no-cache",
+              "--force-recreate",
+              "--remove-orphans"
+            ],
+            "what": {
+              "en": "How to do it.",
+              "es": "Cómo lo hace."
+            }
+          },
+          {
+            "names": [
+              "-t",
+              "-f",
+              "--build-arg"
+            ],
+            "value": true,
+            "what": {
+              "en": "Name or instructions.",
+              "es": "Nombre o instrucciones."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "stop",
+          "down",
+          "kill",
+          "pause"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Stops them.",
+          "es": "Las para."
+        },
+        "options": [
+          {
+            "names": [
+              "-t"
+            ],
+            "value": true,
+            "what": {
+              "en": "How long to wait.",
+              "es": "Cuánto espera."
+            }
+          },
+          {
+            "names": [
+              "-v",
+              "--volumes"
+            ],
+            "signs": [
+              "delete_many"
+            ],
+            "what": {
+              "en": "And deletes their data.",
+              "es": "Y borra sus datos."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "rm",
+          "rmi"
+        ],
+        "risk": "change",
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Deletes boxes or their programs.",
+          "es": "Borra cajas o sus programas."
+        },
+        "options": [
+          {
+            "names": [
+              "-f",
+              "-v"
+            ],
+            "what": {
+              "en": "Even if in use, or with their data.",
+              "es": "Aunque se estén usando, o con sus datos."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "pull",
+          "load",
+          "import"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Downloads or loads a program.",
+          "es": "Descarga o carga un programa."
+        }
+      },
+      {
+        "names": [
+          "push",
+          "login",
+          "logout",
+          "save",
+          "cp",
+          "tag",
+          "commit",
+          "export"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Copies or shares them.",
+          "es": "Las copia o las comparte."
+        }
+      },
+      {
+        "names": [
+          "exec"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Runs a command inside a box.",
+          "es": "Ejecuta un comando dentro de una caja."
+        },
+        "options": [
+          {
+            "names": [
+              "-i",
+              "-t",
+              "-d"
+            ],
+            "what": {
+              "en": "How to run it.",
+              "es": "Cómo lo ejecuta."
+            }
+          },
+          {
+            "names": [
+              "-u",
+              "-w",
+              "-e"
+            ],
+            "value": true,
+            "what": {
+              "en": "With which user, folder or settings.",
+              "es": "Con qué usuario, carpeta o ajustes."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "system",
+          "volume",
+          "network",
+          "container",
+          "image",
+          "builder"
+        ],
+        "what": {
+          "en": "Handles the space, the data or the networks of the boxes.",
+          "es": "Maneja el espacio, los datos o las redes de las cajas."
+        },
+        "subcommands": [
+          {
+            "names": [
+              "ls",
+              "list",
+              "df",
+              "inspect",
+              "info"
+            ],
+            "what": {
+              "en": "Shows information.",
+              "es": "Muestra información."
+            }
+          },
+          {
+            "names": [
+              "prune"
+            ],
+            "risk": "change",
+            "signs": [
+              "delete_many"
+            ],
+            "what": {
+              "en": "Deletes everything not in use.",
+              "es": "Borra todo lo que no se esté usando."
+            },
+            "options": [
+              {
+                "names": [
+                  "-a",
+                  "-f",
+                  "--all",
+                  "--force",
+                  "--volumes"
+                ],
+                "what": {
+                  "en": "More things and without asking.",
+                  "es": "Más cosas y sin preguntar."
+                }
+              }
+            ]
+          },
+          {
+            "names": [
+              "rm",
+              "create",
+              "connect",
+              "disconnect"
+            ],
+            "risk": "change",
+            "what": {
+              "en": "Creates or deletes them.",
+              "es": "Los crea o los borra."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "compose"
+        ],
+        "what": {
+          "en": "Handles several boxes at once.",
+          "es": "Maneja varias cajas a la vez."
+        },
+        "options": [
+          {
+            "names": [
+              "-f",
+              "-p",
+              "--profile",
+              "--env-file"
+            ],
+            "value": true,
+            "what": {
+              "en": "Which file or project.",
+              "es": "Qué archivo o proyecto."
+            }
+          }
+        ],
+        "subcommands": [
+          {
+            "names": [
+              "ps",
+              "logs",
+              "config",
+              "images",
+              "ls",
+              "top"
+            ],
+            "what": {
+              "en": "Shows information.",
+              "es": "Muestra información."
+            },
+            "options": [
+              {
+                "names": [
+                  "-f",
+                  "-a"
+                ],
+                "what": {
+                  "en": "Chooses what to show.",
+                  "es": "Elige qué enseña."
+                }
+              }
+            ]
+          },
+          {
+            "names": [
+              "up",
+              "start",
+              "restart",
+              "build",
+              "pull",
+              "run",
+              "exec"
+            ],
+            "risk": "change",
+            "signs": [
+              "install"
+            ],
+            "what": {
+              "en": "Downloads what is missing and starts them.",
+              "es": "Descarga lo que falte y las arranca."
+            },
+            "options": [
+              {
+                "names": [
+                  "-d",
+                  "--build",
+                  "--remove-orphans",
+                  "--force-recreate",
+                  "--no-cache",
+                  "--rm"
+                ],
+                "what": {
+                  "en": "How to do it.",
+                  "es": "Cómo lo hace."
+                }
+              }
+            ]
+          },
+          {
+            "names": [
+              "down",
+              "stop",
+              "rm"
+            ],
+            "risk": "change",
+            "what": {
+              "en": "Stops them.",
+              "es": "Las para."
+            },
+            "options": [
+              {
+                "names": [
+                  "-v",
+                  "--volumes"
+                ],
+                "signs": [
+                  "delete_many"
+                ],
+                "what": {
+                  "en": "And deletes their data.",
+                  "es": "Y borra sus datos."
+                }
+              },
+              {
+                "names": [
+                  "-f",
+                  "--remove-orphans"
+                ],
+                "what": {
+                  "en": "Without asking, or also the spare ones.",
+                  "es": "Sin preguntar, o también las que sobran."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "names": [
+      "python",
+      "python3",
+      "py",
+      "node",
+      "perl",
+      "ruby",
+      "php",
+      "deno",
+      "bun",
+      "lua"
+    ],
+    "runs": "file",
+    "what": {
+      "en": "Runs a program written in a programming language.",
+      "es": "Ejecuta un programa escrito en un lenguaje de programación."
+    },
+    "options": [
+      {
+        "names": [
+          "-c",
+          "-e",
+          "-r",
+          "-p",
+          "--eval"
+        ],
+        "value": true,
+        "risk": "change",
+        "signs": [
+          "code"
+        ],
+        "what": {
+          "en": "Runs the code that follows. I can't read programming languages.",
+          "es": "Ejecuta el código que sigue. No sé leer lenguajes de programación."
+        }
+      },
+      {
+        "names": [
+          "-m"
+        ],
+        "value": true,
+        "risk": "change",
+        "signs": [
+          "local"
+        ],
+        "what": {
+          "en": "Runs this piece already installed.",
+          "es": "Ejecuta esta pieza ya instalada."
+        }
+      },
+      {
+        "names": [
+          "-V",
+          "-v",
+          "--version"
+        ],
+        "runs": "nothing",
+        "what": {
+          "en": "Shows the version.",
+          "es": "Muestra la versión."
+        }
+      },
+      {
+        "names": [
+          "-u",
+          "-B",
+          "-I",
+          "-3",
+          "-i",
+          "-n"
+        ],
+        "what": {
+          "en": "Changes how it runs.",
+          "es": "Cambia cómo se ejecuta."
+        }
+      },
+      {
+        "names": [
+          "-"
+        ],
+        "what": {
+          "en": "Runs whatever it receives.",
+          "es": "Ejecuta lo que reciba."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "pip",
+      "pip3",
+      "pipx",
+      "uv",
+      "conda",
+      "poetry"
+    ],
+    "what": {
+      "en": "Installs and removes pieces for Python.",
+      "es": "Instala y quita piezas de Python."
+    },
+    "subcommands": [
+      {
+        "names": [
+          "install",
+          "add",
+          "sync",
+          "tool",
+          "run",
+          "create",
+          "env"
+        ],
+        "risk": "change",
+        "signs": [
+          "install"
+        ],
+        "what": {
+          "en": "Downloads and installs. What it installs can run code.",
+          "es": "Descarga e instala. Lo que instala puede ejecutar código."
+        },
+        "options": [
+          {
+            "names": [
+              "-U",
+              "--upgrade",
+              "--user",
+              "-e",
+              "--no-cache-dir",
+              "--force-reinstall",
+              "-y"
+            ],
+            "what": {
+              "en": "How to install it.",
+              "es": "Cómo lo instala."
+            }
+          },
+          {
+            "names": [
+              "-r",
+              "--requirement",
+              "-n"
+            ],
+            "value": true,
+            "what": {
+              "en": "Everything on this list, or its name.",
+              "es": "Todo lo de esta lista, o su nombre."
+            }
+          },
+          {
+            "names": [
+              "--break-system-packages"
+            ],
+            "what": {
+              "en": "Skips the protection of the Python that the system uses.",
+              "es": "Se salta la protección del Python que usa el sistema."
+            }
+          },
+          {
+            "names": [
+              "-i",
+              "--index-url",
+              "--extra-index-url",
+              "--trusted-host"
+            ],
+            "value": true,
+            "signs": [
+              "unverified"
+            ],
+            "what": {
+              "en": "From a different shop than the usual one.",
+              "es": "De una tienda distinta a la habitual."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "uninstall",
+          "remove"
+        ],
+        "risk": "change",
+        "signs": [
+          "delete"
+        ],
+        "what": {
+          "en": "Removes.",
+          "es": "Quita."
+        },
+        "options": [
+          {
+            "names": [
+              "-y",
+              "-r"
+            ],
+            "what": {
+              "en": "Without asking, or a whole list.",
+              "es": "Sin preguntar, o una lista entera."
+            }
+          }
+        ]
+      },
+      {
+        "names": [
+          "cache"
+        ],
+        "risk": "change",
+        "what": {
+          "en": "Handles the saved downloads.",
+          "es": "Maneja las descargas guardadas."
+        }
+      },
+      {
+        "names": [
+          "list",
+          "show",
+          "freeze",
+          "check",
+          "search"
+        ],
+        "what": {
+          "en": "Shows information.",
+          "es": "Muestra información."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "npm",
+      "npx",
+      "yarn",
+      "pnpm",
+      "corepack"
+    ],
+    "risk": "change",
+    "signs": [
+      "install"
+    ],
+    "what": {
+      "en": "Downloads and runs pieces for JavaScript. What it installs can run code.",
+      "es": "Descarga y ejecuta piezas de JavaScript. Lo que instala puede ejecutar código."
+    },
+    "options": [
+      {
+        "names": [
+          "-g",
+          "--global",
+          "-D",
+          "--save-dev",
+          "-y",
+          "--yes",
+          "--save",
+          "-S",
+          "--force",
+          "--legacy-peer-deps"
+        ],
+        "what": {
+          "en": "How to install it.",
+          "es": "Cómo lo instala."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "cargo",
+      "go",
+      "gem",
+      "composer",
+      "brew",
+      "mvn",
+      "gradle",
+      "dotnet"
+    ],
+    "risk": "change",
+    "signs": [
+      "install"
+    ],
+    "what": {
+      "en": "Downloads, builds or runs programs and pieces of programs.",
+      "es": "Descarga, construye o ejecuta programas y piezas de programas."
+    }
+  },
+  {
+    "names": [
+      "ssh"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Opens a console on another computer. What you write runs there.",
+      "es": "Abre una consola en otro ordenador. Lo que escribas se ejecuta allí."
+    },
+    "options": [
+      {
+        "names": [
+          "-p",
+          "-i",
+          "-l",
+          "-o",
+          "-J",
+          "-F"
+        ],
+        "value": true,
+        "what": {
+          "en": "How to connect.",
+          "es": "Cómo se conecta."
+        }
+      },
+      {
+        "names": [
+          "-L",
+          "-D",
+          "-R"
+        ],
+        "value": true,
+        "what": {
+          "en": "Opens a tunnel between the two computers.",
+          "es": "Abre un túnel entre los dos ordenadores."
+        }
+      },
+      {
+        "names": [
+          "-N",
+          "-f",
+          "-T",
+          "-t",
+          "-v",
+          "-A",
+          "-X",
+          "-C",
+          "-q"
+        ],
+        "what": {
+          "en": "What kind of connection.",
+          "es": "Qué tipo de conexión."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "scp",
+      "sftp",
+      "rsync"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Copies files between two computers.",
+      "es": "Copia archivos entre dos ordenadores."
+    },
+    "options": [
+      {
+        "names": [
+          "-r",
+          "-a",
+          "-v",
+          "-z",
+          "-P",
+          "-p",
+          "-h",
+          "-n",
+          "-u",
+          "-q",
+          "-C",
+          "--progress"
+        ],
+        "what": {
+          "en": "How to copy them.",
+          "es": "Cómo los copia."
+        }
+      },
+      {
+        "names": [
+          "-i",
+          "-e",
+          "-o",
+          "--exclude"
+        ],
+        "value": true,
+        "what": {
+          "en": "How to connect or what to leave out.",
+          "es": "Cómo se conecta o qué deja fuera."
+        }
+      },
+      {
+        "names": [
+          "--delete"
+        ],
+        "signs": [
+          "delete_many"
+        ],
+        "what": {
+          "en": "Deletes in the destination what is not in the source.",
+          "es": "Borra en el destino lo que no esté en el origen."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "ssh-keygen",
+      "ssh-copy-id",
+      "ssh-add",
+      "ssh-agent"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Creates or handles the keys used to connect to other computers.",
+      "es": "Crea o maneja las llaves para conectarse a otros ordenadores."
+    },
+    "options": [
+      {
+        "names": [
+          "-t",
+          "-b",
+          "-C",
+          "-f",
+          "-N",
+          "-i",
+          "-p",
+          "-R"
+        ],
+        "value": true,
+        "what": {
+          "en": "Details of the key.",
+          "es": "Datos de la llave."
+        }
+      },
+      {
+        "names": [
+          "-s"
+        ],
+        "what": {
+          "en": "For this console.",
+          "es": "Para esta consola."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "ping"
+    ],
+    "signs": [
+      "asks"
+    ],
+    "what": {
+      "en": "Checks whether another computer answers.",
+      "es": "Comprueba si otro ordenador responde."
+    },
+    "options": [
+      {
+        "names": [
+          "-c",
+          "-n",
+          "-w",
+          "-W",
+          "-i",
+          "-l",
+          "-s",
+          "/n",
+          "/w",
+          "/l"
+        ],
+        "value": true,
+        "what": {
+          "en": "How many times or how.",
+          "es": "Cuántas veces o cómo."
+        }
+      },
+      {
+        "names": [
+          "-t",
+          "/t",
+          "-4",
+          "-6",
+          "-a"
+        ],
+        "what": {
+          "en": "Without stopping, or how.",
+          "es": "Sin parar, o cómo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "openssl"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Handles encryption and certificates.",
+      "es": "Maneja cifrado y certificados."
+    }
+  },
+  {
+    "names": [
+      "ffmpeg",
+      "ffprobe",
+      "yt-dlp",
+      "convert",
+      "magick"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Converts or downloads video, sound or images.",
+      "es": "Convierte o descarga vídeo, sonido o imágenes."
+    }
+  },
+  {
+    "names": [
+      "code",
+      "notepad++",
+      "explorer.exe"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Opens an editor with this file or folder.",
+      "es": "Abre un editor con este archivo o carpeta."
+    }
+  },
+  {
+    "names": [
+      "tailscale",
+      "cloudflared",
+      "ngrok"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Connects this computer with others or opens it to the internet.",
+      "es": "Conecta este ordenador con otros o lo abre a internet."
+    }
+  },
+  {
+    "names": [
+      "echo."
+    ],
+    "what": {
+      "en": "Writes an empty line.",
+      "es": "Escribe una línea vacía."
+    }
+  }
+]

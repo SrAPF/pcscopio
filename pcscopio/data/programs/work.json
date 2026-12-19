@@ -1,0 +1,385 @@
+[
+  {
+    "id": "word",
+    "name": {
+      "en": "Microsoft Word",
+      "es": "Microsoft Word"
+    },
+    "category": "work",
+    "executables": [
+      "WINWORD.EXE"
+    ],
+    "what": {
+      "en": "The Office word processor.",
+      "es": "El editor de textos de Office."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "excel",
+    "name": {
+      "en": "Microsoft Excel",
+      "es": "Microsoft Excel"
+    },
+    "category": "work",
+    "executables": [
+      "EXCEL.EXE"
+    ],
+    "what": {
+      "en": "The Office spreadsheets.",
+      "es": "Las hojas de cálculo de Office."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "powerpoint",
+    "name": {
+      "en": "Microsoft PowerPoint",
+      "es": "Microsoft PowerPoint"
+    },
+    "category": "work",
+    "executables": [
+      "POWERPNT.EXE"
+    ],
+    "what": {
+      "en": "The Office presentations.",
+      "es": "Las presentaciones de Office."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "office-service",
+    "name": {
+      "en": "Office updater",
+      "es": "Actualizador de Office"
+    },
+    "category": "work",
+    "executables": [
+      "OfficeClickToRun.exe",
+      "AppVShNotify.exe"
+    ],
+    "what": {
+      "en": "Keeps Office up to date and helps it open.",
+      "es": "Mantiene Office al día y ayuda a abrirlo."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "libreoffice",
+    "name": {
+      "en": "LibreOffice",
+      "es": "LibreOffice"
+    },
+    "category": "work",
+    "executables": [
+      "soffice.bin",
+      "soffice.exe",
+      "soffice"
+    ],
+    "what": {
+      "en": "Documents, spreadsheets and presentations, free and open.",
+      "es": "Textos, hojas de cálculo y presentaciones, gratis y abierto."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "acrobat",
+    "name": {
+      "en": "Adobe Acrobat",
+      "es": "Adobe Acrobat"
+    },
+    "category": "work",
+    "executables": [
+      "Acrobat.exe",
+      "AcroRd32.exe",
+      "AcroCEF.exe",
+      "armsvc.exe",
+      "AdobeARM.exe"
+    ],
+    "what": {
+      "en": "Adobe's PDF reader and its updater.",
+      "es": "El lector de PDF de Adobe y su actualizador."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "pdf24",
+    "name": {
+      "en": "PDF24",
+      "es": "PDF24"
+    },
+    "category": "work",
+    "executables": [
+      "pdf24.exe"
+    ],
+    "what": {
+      "en": "Tools to create and edit PDF files.",
+      "es": "Herramientas para crear y modificar PDF."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "notepad",
+    "name": {
+      "en": "Text editor",
+      "es": "Bloc de notas"
+    },
+    "category": "work",
+    "executables": [
+      "notepad.exe",
+      "notepad++.exe",
+      "gedit",
+      "gnome-text-edit*",
+      "kate"
+    ],
+    "what": {
+      "en": "A simple text editor.",
+      "es": "Un editor de texto sencillo."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "vscode",
+    "name": {
+      "en": "Visual Studio Code",
+      "es": "Visual Studio Code"
+    },
+    "category": "work",
+    "executables": [
+      "Code.exe",
+      "code",
+      "codium",
+      "VSCodium.exe"
+    ],
+    "what": {
+      "en": "A code editor.",
+      "es": "Un editor para programar."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "terminal",
+    "name": {
+      "en": "Console",
+      "es": "Consola"
+    },
+    "category": "work",
+    "executables": [
+      "cmd.exe",
+      "powershell.exe",
+      "pwsh.exe",
+      "WindowsTerminal.exe",
+      "bash",
+      "bash.exe",
+      "sh",
+      "zsh",
+      "fish",
+      "gnome-terminal*",
+      "konsole"
+    ],
+    "what": {
+      "en": "A window for typed commands. Other programs also use it behind the scenes.",
+      "es": "Una ventana para dar órdenes escritas. También la usan otros programas por detrás."
+    },
+    "if_closed": "save",
+    "note": {
+      "en": "If it shows up on its own, check which program opened it.",
+      "es": "Si aparece sola y no sabes por qué, mira qué programa la abrió."
+    }
+  },
+  {
+    "id": "python",
+    "name": {
+      "en": "Python",
+      "es": "Python"
+    },
+    "category": "work",
+    "executables": [
+      "python.exe",
+      "pythonw.exe",
+      "py.exe",
+      "python",
+      "python3*"
+    ],
+    "what": {
+      "en": "Runs programs written in Python. PCscopio itself is one of them.",
+      "es": "Ejecuta programas escritos en Python. El propio PCscopio es uno de ellos."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "java",
+    "name": {
+      "en": "Java",
+      "es": "Java"
+    },
+    "category": "work",
+    "executables": [
+      "java.exe",
+      "javaw.exe",
+      "java",
+      "tomcat*"
+    ],
+    "what": {
+      "en": "Runs programs written in Java.",
+      "es": "Ejecuta programas escritos en Java."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "node",
+    "name": {
+      "en": "Node.js",
+      "es": "Node.js"
+    },
+    "category": "work",
+    "executables": [
+      "node.exe",
+      "node",
+      "nodejs"
+    ],
+    "what": {
+      "en": "Runs programs written in JavaScript.",
+      "es": "Ejecuta programas escritos en JavaScript."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "docker",
+    "name": {
+      "en": "Docker",
+      "es": "Docker"
+    },
+    "category": "work",
+    "executables": [
+      "Docker Desktop.exe",
+      "com.docker.*",
+      "dockerd",
+      "containerd",
+      "containerd-shim*",
+      "docker-proxy"
+    ],
+    "what": {
+      "en": "Runs applications in isolated boxes called containers.",
+      "es": "Ejecuta aplicaciones en cajas aisladas llamadas contenedores."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "web-server",
+    "name": {
+      "en": "Web server",
+      "es": "Servidor web"
+    },
+    "category": "work",
+    "executables": [
+      "nginx",
+      "nginx.exe",
+      "apache2",
+      "httpd",
+      "httpd.exe",
+      "caddy"
+    ],
+    "what": {
+      "en": "Publishes web pages from this computer.",
+      "es": "Publica páginas web desde este equipo."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "database",
+    "name": {
+      "en": "Database",
+      "es": "Base de datos"
+    },
+    "category": "work",
+    "executables": [
+      "postgres",
+      "postgres.exe",
+      "mysqld",
+      "mysqld.exe",
+      "mariadbd",
+      "redis-server",
+      "mongod",
+      "mongod.exe"
+    ],
+    "what": {
+      "en": "Stores data for other programs.",
+      "es": "Guarda datos para otros programas."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "claude",
+    "name": {
+      "en": "Claude",
+      "es": "Claude"
+    },
+    "category": "work",
+    "executables": [
+      "claude.exe",
+      "claude",
+      "cowork-svc.exe"
+    ],
+    "what": {
+      "en": "Anthropic's artificial intelligence assistant.",
+      "es": "El asistente de inteligencia artificial de Anthropic."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "obsidian",
+    "name": {
+      "en": "Obsidian",
+      "es": "Obsidian"
+    },
+    "category": "work",
+    "executables": [
+      "Obsidian.exe",
+      "obsidian"
+    ],
+    "what": {
+      "en": "A note-taking app.",
+      "es": "Una aplicación de notas."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "virtualbox",
+    "name": {
+      "en": "VirtualBox",
+      "es": "VirtualBox"
+    },
+    "category": "work",
+    "executables": [
+      "VirtualBox.exe",
+      "VirtualBoxVM*",
+      "VBoxSVC.exe",
+      "VBoxSDS.exe",
+      "VBoxHeadless*"
+    ],
+    "what": {
+      "en": "Virtual computers inside yours.",
+      "es": "Ordenadores virtuales dentro del tuyo."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "antigravity",
+    "name": {
+      "en": "Antigravity",
+      "es": "Antigravity"
+    },
+    "category": "work",
+    "executables": [
+      "Antigravity.exe",
+      "Antigravity IDE.exe",
+      "antigravity"
+    ],
+    "what": {
+      "en": "Google's code editor, with artificial intelligence.",
+      "es": "El editor para programar de Google, con inteligencia artificial."
+    },
+    "if_closed": "save"
+  }
+]

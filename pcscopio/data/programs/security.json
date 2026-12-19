@@ -1,0 +1,115 @@
+[
+  {
+    "id": "defender",
+    "name": {
+      "en": "Windows antivirus",
+      "es": "Antivirus de Windows"
+    },
+    "category": "security",
+    "executables": [
+      "MsMpEng.exe",
+      "MpDefenderCoreService.exe",
+      "NisSrv.exe",
+      "SecurityHealthService.exe",
+      "SecurityHealthSystray.exe",
+      "smartscreen.exe",
+      "DefenderSessionHelper.exe",
+      "DefenderAiPlatformHost.exe",
+      "MpCmdRun.exe"
+    ],
+    "what": {
+      "en": "Microsoft Defender, the antivirus built into Windows. It works harder when checking new files or scanning.",
+      "es": "Microsoft Defender, el antivirus que trae Windows. Gasta más cuando revisa archivos nuevos o hace un análisis."
+    },
+    "if_closed": "no"
+  },
+  {
+    "id": "malwarebytes",
+    "name": {
+      "en": "Malwarebytes",
+      "es": "Malwarebytes"
+    },
+    "category": "security",
+    "executables": [
+      "MBAMService.exe",
+      "Malwarebytes.exe",
+      "mbamtray.exe"
+    ],
+    "what": {
+      "en": "An antivirus installed in addition to the Windows one.",
+      "es": "Un antivirus que se instala aparte del de Windows."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "avast",
+    "name": {
+      "en": "Avast / AVG",
+      "es": "Avast / AVG"
+    },
+    "category": "security",
+    "executables": [
+      "AvastSvc.exe",
+      "AvastUI.exe",
+      "AVGSvc.exe",
+      "AVGUI.exe"
+    ],
+    "what": {
+      "en": "An antivirus installed in addition to the Windows one.",
+      "es": "Un antivirus instalado aparte del de Windows."
+    },
+    "if_closed": "feature"
+  },
+  {
+    "id": "bitwarden",
+    "name": {
+      "en": "Bitwarden",
+      "es": "Bitwarden"
+    },
+    "category": "security",
+    "executables": [
+      "Bitwarden.exe",
+      "bitwarden"
+    ],
+    "what": {
+      "en": "A password manager.",
+      "es": "Un gestor de contraseñas."
+    },
+    "if_closed": "safe"
+  },
+  {
+    "id": "keepass",
+    "name": {
+      "en": "KeePass",
+      "es": "KeePass"
+    },
+    "category": "security",
+    "executables": [
+      "KeePassXC.exe",
+      "keepassxc",
+      "KeePass.exe"
+    ],
+    "what": {
+      "en": "A password manager that keeps everything in a file of yours.",
+      "es": "Un gestor de contraseñas que guarda todo en un archivo tuyo."
+    },
+    "if_closed": "save"
+  },
+  {
+    "id": "1password",
+    "name": {
+      "en": "1Password",
+      "es": "1Password"
+    },
+    "category": "security",
+    "executables": [
+      "1Password.exe",
+      "1password"
+    ],
+    "what": {
+      "en": "A password manager.",
+      "es": "Un gestor de contraseñas."
+    },
+    "if_closed": "safe"
+  }
+]

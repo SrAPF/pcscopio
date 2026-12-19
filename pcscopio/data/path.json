@@ -1,0 +1,604 @@
+[
+ {
+  "id": "windows-commands",
+  "name": {
+   "en": "Windows commands",
+   "es": "Comandos de Windows"
+  },
+  "what": {
+   "en": "Most of Windows' own commands, such as ipconfig or ping.",
+   "es": "La mayoría de los comandos propios de Windows, como ipconfig o ping."
+  },
+  "folders": [
+   "%SystemRoot%/system32"
+  ]
+ },
+ {
+  "id": "windows-folder",
+  "name": {
+   "en": "Windows folder",
+   "es": "Carpeta de Windows"
+  },
+  "what": {
+   "en": "Some classic Windows programs, such as notepad or regedit.",
+   "es": "Algunos programas clásicos de Windows, como notepad o regedit."
+  },
+  "folders": [
+   "%SystemRoot%"
+  ]
+ },
+ {
+  "id": "wmi",
+  "name": {
+   "en": "Windows information tools",
+   "es": "Herramientas de información de Windows"
+  },
+  "what": {
+   "en": "Tools to read details of the system, such as wmic.",
+   "es": "Herramientas para leer detalles del sistema, como wmic."
+  },
+  "folders": [
+   "%SystemRoot%/system32/wbem"
+  ]
+ },
+ {
+  "id": "windows-powershell",
+  "name": {
+   "en": "Windows PowerShell",
+   "es": "Windows PowerShell"
+  },
+  "what": {
+   "en": "The PowerShell 5.1 console that comes with Windows.",
+   "es": "La consola PowerShell 5.1 que viene con Windows."
+  },
+  "folders": [
+   "%SystemRoot%/system32/windowspowershell/v1.0"
+  ]
+ },
+ {
+  "id": "openssh",
+  "name": {
+   "en": "SSH client",
+   "es": "Cliente SSH"
+  },
+  "what": {
+   "en": "ssh and scp, to connect to other computers. It comes with Windows.",
+   "es": "ssh y scp, para conectarse a otros ordenadores. Viene con Windows."
+  },
+  "folders": [
+   "%SystemRoot%/system32/openssh"
+  ]
+ },
+ {
+  "id": "windowsapps",
+  "name": {
+   "en": "Microsoft Store shortcuts",
+   "es": "Accesos directos de Microsoft Store"
+  },
+  "what": {
+   "en": "Shortcuts to commands of Store apps, such as winget or wt. Its python is only a shortcut to install it from the Store.",
+   "es": "Accesos a comandos de apps de la Store, como winget o wt. Su python solo es un acceso para instalarlo desde la Store."
+  },
+  "folders": [
+   "%LOCALAPPDATA%/microsoft/windowsapps"
+  ]
+ },
+ {
+  "id": "winget-links",
+  "name": {
+   "en": "Programs installed with winget",
+   "es": "Programas instalados con winget"
+  },
+  "what": {
+   "en": "Shortcuts to commands installed with winget.",
+   "es": "Accesos a comandos instalados con winget."
+  },
+  "folders": [
+   "%LOCALAPPDATA%/microsoft/winget/links"
+  ]
+ },
+ {
+  "id": "winget-package",
+  "name": {
+   "en": "A program installed with winget",
+   "es": "Un programa instalado con winget"
+  },
+  "what": {
+   "en": "The folder of a command-line program installed with winget.",
+   "es": "La carpeta de un programa de consola instalado con winget."
+  },
+  "folders": [
+   "%LOCALAPPDATA%/microsoft/winget/packages/*"
+  ]
+ },
+ {
+  "id": "python-scripts",
+  "name": {
+   "en": "Python tools",
+   "es": "Herramientas de Python"
+  },
+  "what": {
+   "en": "Commands installed with pip for one Python, such as pip itself.",
+   "es": "Comandos instalados con pip para un Python, como el propio pip."
+  },
+  "folders": [
+   "*/python/python*/scripts",
+   "*/python3*/scripts",
+   "c:/python*/scripts",
+   "*/anaconda3/scripts",
+   "*/miniconda3/scripts",
+   "%APPDATA%/python/python*/scripts",
+   "%APPDATA%/python/scripts"
+  ]
+ },
+ {
+  "id": "python",
+  "name": {
+   "en": "Python",
+   "es": "Python"
+  },
+  "what": {
+   "en": "A copy of Python. If there are several, typing python opens the first one in this list.",
+   "es": "Una copia de Python. Si hay varias, escribir python abre la primera de esta lista."
+  },
+  "folders": [
+   "*/programs/python/python*",
+   "c:/python*",
+   "%ProgramFiles%/python*",
+   "*/anaconda3",
+   "*/miniconda3",
+   "*/anaconda3/library/bin",
+   "*/miniconda3/library/bin",
+   "*/anaconda3/condabin",
+   "*/miniconda3/condabin",
+   "~/anaconda3/bin",
+   "~/miniconda3/bin",
+   "~/miniforge3/bin",
+   "~/anaconda3/condabin",
+   "~/miniconda3/condabin"
+  ]
+ },
+ {
+  "id": "pyenv",
+  "name": {
+   "en": "pyenv",
+   "es": "pyenv"
+  },
+  "what": {
+   "en": "pyenv switches between Python versions. Its “shims” decide which one opens.",
+   "es": "pyenv cambia entre versiones de Python. Sus «shims» deciden cuál se abre."
+  },
+  "folders": [
+   "~/.pyenv/pyenv-win/bin",
+   "~/.pyenv/pyenv-win/shims",
+   "~/.pyenv/bin",
+   "~/.pyenv/shims"
+  ]
+ },
+ {
+  "id": "git",
+  "name": {
+   "en": "Git",
+   "es": "Git"
+  },
+  "what": {
+   "en": "The git command.",
+   "es": "El comando git."
+  },
+  "folders": [
+   "%ProgramFiles%/git/cmd",
+   "*/programs/git/cmd"
+  ]
+ },
+ {
+  "id": "git-unix",
+  "name": {
+   "en": "Git's Linux-style tools",
+   "es": "Herramientas de estilo Linux de Git"
+  },
+  "what": {
+   "en": "Tools that come with Git, such as ls or grep. Some, like find or sort, have the same name as Windows commands and hide them if they come first.",
+   "es": "Herramientas que trae Git, como ls o grep. Algunas, como find o sort, se llaman igual que comandos de Windows y los tapan si van antes."
+  },
+  "folders": [
+   "%ProgramFiles%/git/usr/bin",
+   "%ProgramFiles%/git/mingw64/bin",
+   "%ProgramFiles%/git/bin",
+   "%ProgramFiles%/git/usr/local/bin"
+  ]
+ },
+ {
+  "id": "github-desktop",
+  "name": {
+   "en": "GitHub Desktop",
+   "es": "GitHub Desktop"
+  },
+  "what": {
+   "en": "The github command, which opens GitHub Desktop.",
+   "es": "El comando github, que abre GitHub Desktop."
+  },
+  "folders": [
+   "%LOCALAPPDATA%/githubdesktop/bin"
+  ]
+ },
+ {
+  "id": "vscode",
+  "name": {
+   "en": "Visual Studio Code",
+   "es": "Visual Studio Code"
+  },
+  "what": {
+   "en": "The code command, which opens VS Code.",
+   "es": "El comando code, que abre VS Code."
+  },
+  "folders": [
+   "*/microsoft vs code/bin",
+   "*/programs/microsoft vs code/bin"
+  ]
+ },
+ {
+  "id": "node",
+  "name": {
+   "en": "Node.js",
+   "es": "Node.js"
+  },
+  "what": {
+   "en": "node and npm.",
+   "es": "node y npm."
+  },
+  "folders": [
+   "%ProgramFiles%/nodejs",
+   "%ProgramFiles(x86)%/nodejs",
+   "~/.nvm/versions/node/*/bin",
+   "%NVM_HOME%",
+   "%NVM_SYMLINK%"
+  ]
+ },
+ {
+  "id": "npm-global",
+  "name": {
+   "en": "Programs installed with npm",
+   "es": "Programas instalados con npm"
+  },
+  "what": {
+   "en": "Commands installed with “npm install -g”.",
+   "es": "Comandos instalados con «npm install -g»."
+  },
+  "folders": [
+   "%APPDATA%/npm",
+   "~/.npm-global/bin",
+   "%LOCALAPPDATA%/pnpm",
+   "~/.local/share/pnpm",
+   "~/.yarn/bin",
+   "~/.bun/bin",
+   "~/.deno/bin",
+   "~/.volta/bin"
+  ]
+ },
+ {
+  "id": "java",
+  "name": {
+   "en": "Java",
+   "es": "Java"
+  },
+  "what": {
+   "en": "java and the tools that come with it.",
+   "es": "java y las herramientas que lo acompañan."
+  },
+  "folders": [
+   "%ProgramFiles%/*/jdk*/bin",
+   "%ProgramFiles%/*/jre*/bin",
+   "%ProgramFiles%/java/*/bin",
+   "%ProgramFiles(x86)%/java/*/bin",
+   "*/common files/oracle/java/javapath",
+   "%ProgramData%/oracle/java/javapath",
+   "/usr/lib/jvm/*/bin",
+   "~/.sdkman/candidates/java/*/bin",
+   "%JAVA_HOME%/bin"
+  ]
+ },
+ {
+  "id": "dotnet",
+  "name": {
+   "en": ".NET",
+   "es": ".NET"
+  },
+  "what": {
+   "en": "The dotnet command.",
+   "es": "El comando dotnet."
+  },
+  "folders": [
+   "%ProgramFiles%/dotnet",
+   "%ProgramFiles(x86)%/dotnet",
+   "~/.dotnet",
+   "/usr/share/dotnet",
+   "/usr/lib/dotnet"
+  ]
+ },
+ {
+  "id": "dotnet-tools",
+  "name": {
+   "en": ".NET tools",
+   "es": "Herramientas de .NET"
+  },
+  "what": {
+   "en": "Commands installed with “dotnet tool install -g”.",
+   "es": "Comandos instalados con «dotnet tool install -g»."
+  },
+  "folders": [
+   "~/.dotnet/tools"
+  ]
+ },
+ {
+  "id": "go",
+  "name": {
+   "en": "Go",
+   "es": "Go"
+  },
+  "what": {
+   "en": "The go command.",
+   "es": "El comando go."
+  },
+  "folders": [
+   "%ProgramFiles%/go/bin",
+   "/usr/local/go/bin",
+   "/usr/lib/go-*/bin"
+  ]
+ },
+ {
+  "id": "go-programs",
+  "name": {
+   "en": "Programs installed with Go",
+   "es": "Programas instalados con Go"
+  },
+  "what": {
+   "en": "Commands installed with “go install”.",
+   "es": "Comandos instalados con «go install»."
+  },
+  "folders": [
+   "~/go/bin"
+  ]
+ },
+ {
+  "id": "cargo",
+  "name": {
+   "en": "Rust",
+   "es": "Rust"
+  },
+  "what": {
+   "en": "rustup, cargo and the commands installed with “cargo install”.",
+   "es": "rustup, cargo y los comandos instalados con «cargo install»."
+  },
+  "folders": [
+   "~/.cargo/bin"
+  ]
+ },
+ {
+  "id": "ruby",
+  "name": {
+   "en": "Ruby",
+   "es": "Ruby"
+  },
+  "what": {
+   "en": "ruby and gem.",
+   "es": "ruby y gem."
+  },
+  "folders": [
+   "c:/ruby*/bin",
+   "~/.rbenv/shims",
+   "~/.rbenv/bin",
+   "~/.rvm/bin",
+   "~/.gem/ruby/*/bin",
+   "~/.local/share/gem/ruby/*/bin"
+  ]
+ },
+ {
+  "id": "php",
+  "name": {
+   "en": "PHP",
+   "es": "PHP"
+  },
+  "what": {
+   "en": "The php command.",
+   "es": "El comando php."
+  },
+  "folders": [
+   "c:/php*",
+   "c:/xampp/php",
+   "%APPDATA%/composer/vendor/bin",
+   "~/.composer/vendor/bin",
+   "~/.config/composer/vendor/bin"
+  ]
+ },
+ {
+  "id": "docker",
+  "name": {
+   "en": "Docker",
+   "es": "Docker"
+  },
+  "what": {
+   "en": "The docker command.",
+   "es": "El comando docker."
+  },
+  "folders": [
+   "%ProgramFiles%/docker/docker/resources/bin"
+  ]
+ },
+ {
+  "id": "powershell7",
+  "name": {
+   "en": "PowerShell 7",
+   "es": "PowerShell 7"
+  },
+  "what": {
+   "en": "The newer PowerShell, pwsh.",
+   "es": "La PowerShell nueva, pwsh."
+  },
+  "folders": [
+   "%ProgramFiles%/powershell/7",
+   "%ProgramFiles%/powershell/*"
+  ]
+ },
+ {
+  "id": "nvidia",
+  "name": {
+   "en": "NVIDIA",
+   "es": "NVIDIA"
+  },
+  "what": {
+   "en": "Pieces of the NVIDIA graphics drivers.",
+   "es": "Piezas de los controladores gráficos de NVIDIA."
+  },
+  "folders": [
+   "*/nvidia corporation/*",
+   "*/nvidia corporation/*/*"
+  ]
+ },
+ {
+  "id": "usr-local",
+  "name": {
+   "en": "Programs installed by hand",
+   "es": "Programas instalados a mano"
+  },
+  "what": {
+   "en": "Programs installed by an administrator outside the package manager. They come before the system's own, so they can replace them.",
+   "es": "Programas instalados por un administrador fuera del gestor de paquetes. Van antes que los del sistema, así que pueden sustituirlos."
+  },
+  "folders": [
+   "/usr/local/bin",
+   "/usr/local/sbin"
+  ]
+ },
+ {
+  "id": "usr-bin",
+  "name": {
+   "en": "System programs",
+   "es": "Programas del sistema"
+  },
+  "what": {
+   "en": "Programs installed with the package manager.",
+   "es": "Programas instalados con el gestor de paquetes."
+  },
+  "folders": [
+   "/usr/bin",
+   "/bin"
+  ]
+ },
+ {
+  "id": "sbin",
+  "name": {
+   "en": "Administration programs",
+   "es": "Programas de administración"
+  },
+  "what": {
+   "en": "Programs to manage the system, most of them for the administrator.",
+   "es": "Programas para administrar el sistema, casi todos para el administrador."
+  },
+  "folders": [
+   "/usr/sbin",
+   "/sbin"
+  ]
+ },
+ {
+  "id": "games",
+  "name": {
+   "en": "Games",
+   "es": "Juegos"
+  },
+  "what": {
+   "en": "Games installed with the package manager.",
+   "es": "Juegos instalados con el gestor de paquetes."
+  },
+  "folders": [
+   "/usr/games",
+   "/usr/local/games"
+  ]
+ },
+ {
+  "id": "snap",
+  "name": {
+   "en": "Snap apps",
+   "es": "Apps de Snap"
+  },
+  "what": {
+   "en": "Commands of apps installed with Snap.",
+   "es": "Comandos de apps instaladas con Snap."
+  },
+  "folders": [
+   "/snap/bin"
+  ]
+ },
+ {
+  "id": "flatpak",
+  "name": {
+   "en": "Flatpak apps",
+   "es": "Apps de Flatpak"
+  },
+  "what": {
+   "en": "Commands of apps installed with Flatpak.",
+   "es": "Comandos de apps instaladas con Flatpak."
+  },
+  "folders": [
+   "/var/lib/flatpak/exports/bin",
+   "~/.local/share/flatpak/exports/bin"
+  ]
+ },
+ {
+  "id": "local-bin",
+  "name": {
+   "en": "Your own programs",
+   "es": "Tus propios programas"
+  },
+  "what": {
+   "en": "Programs installed only for you, for example with “pip install --user” or pipx, and your own scripts.",
+   "es": "Programas instalados solo para ti, por ejemplo con «pip install --user» o pipx, y tus propios scripts."
+  },
+  "folders": [
+   "~/.local/bin",
+   "~/bin"
+  ]
+ },
+ {
+  "id": "wsl",
+  "name": {
+   "en": "WSL",
+   "es": "WSL"
+  },
+  "what": {
+   "en": "Pieces that let this Linux work inside Windows.",
+   "es": "Piezas que permiten que este Linux funcione dentro de Windows."
+  },
+  "folders": [
+   "/usr/lib/wsl/lib"
+  ]
+ },
+ {
+  "id": "from-windows",
+  "name": {
+   "en": "A Windows folder",
+   "es": "Una carpeta de Windows"
+  },
+  "what": {
+   "en": "WSL adds the Windows PATH, so that Windows programs can be typed from Linux, such as notepad.exe.",
+   "es": "WSL añade el PATH de Windows para poder escribir programas de Windows desde Linux, como notepad.exe."
+  },
+  "folders": [
+   "/mnt/?/*"
+  ]
+ },
+ {
+  "id": "opt",
+  "name": {
+   "en": "A program in /opt",
+   "es": "Un programa en /opt"
+  },
+  "what": {
+   "en": "The folder of a program installed apart from the system.",
+   "es": "La carpeta de un programa instalado aparte del sistema."
+  },
+  "folders": [
+   "/opt/*",
+   "/opt/*/bin"
+  ]
+ }
+]

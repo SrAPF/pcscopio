@@ -1,0 +1,2153 @@
+[
+  {
+    "names": [
+      "*"
+    ],
+    "what": {
+      "en": "Options that almost every command understands.",
+      "es": "Opciones que entienden casi todos los comandos."
+    },
+    "options": [
+      {
+        "names": [
+          "-erroraction",
+          "-ea"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to do if something fails.",
+          "es": "Qué hacer si algo falla."
+        }
+      },
+      {
+        "names": [
+          "-warningaction",
+          "-wa",
+          "-outvariable",
+          "-ov",
+          "-errorvariable",
+          "-ev"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to do with the messages.",
+          "es": "Qué hacer con los mensajes."
+        }
+      },
+      {
+        "names": [
+          "-verbose",
+          "-debug"
+        ],
+        "what": {
+          "en": "Tells you more about what it is doing.",
+          "es": "Cuenta con más detalle lo que va haciendo."
+        }
+      },
+      {
+        "names": [
+          "-whatif"
+        ],
+        "what": {
+          "en": "Only says what it would do.",
+          "es": "Solo dice lo que haría."
+        }
+      },
+      {
+        "names": [
+          "-confirm"
+        ],
+        "what": {
+          "en": "Whether it asks before doing it.",
+          "es": "Si pregunta antes de hacerlo."
+        }
+      },
+      {
+        "names": [
+          "-force"
+        ],
+        "what": {
+          "en": "Does it even if there is something in the way.",
+          "es": "Lo hace aunque algo lo impida."
+        }
+      },
+      {
+        "names": [
+          "-path",
+          "-literalpath",
+          "-name",
+          "-inputobject",
+          "-computername",
+          "-id",
+          "-filter",
+          "-encoding"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which one.",
+          "es": "Cuál."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "get-childitem",
+      "gci",
+      "ls",
+      "dir"
+    ],
+    "what": {
+      "en": "Lists what is in a folder.",
+      "es": "Muestra lo que hay en una carpeta."
+    },
+    "options": [
+      {
+        "names": [
+          "-recurse",
+          "-r"
+        ],
+        "what": {
+          "en": "Includes the folders inside.",
+          "es": "Incluye las carpetas de dentro."
+        }
+      },
+      {
+        "names": [
+          "-file",
+          "-directory",
+          "-hidden"
+        ],
+        "what": {
+          "en": "Only those.",
+          "es": "Solo esos."
+        }
+      },
+      {
+        "names": [
+          "-include",
+          "-exclude",
+          "-depth"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which ones.",
+          "es": "Cuáles."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "set-location",
+      "cd",
+      "sl",
+      "chdir",
+      "push-location",
+      "pop-location"
+    ],
+    "what": {
+      "en": "Moves to another folder.",
+      "es": "Se mueve a otra carpeta."
+    }
+  },
+  {
+    "names": [
+      "get-location",
+      "pwd",
+      "gl",
+      "get-date",
+      "get-host",
+      "get-random",
+      "get-history",
+      "history",
+      "h",
+      "clear-host",
+      "cls",
+      "clear",
+      "start-sleep",
+      "sleep",
+      "write-host",
+      "write-output",
+      "echo",
+      "write",
+      "read-host",
+      "test-path",
+      "join-path",
+      "split-path",
+      "resolve-path",
+      "measure-command",
+      "get-alias",
+      "get-member",
+      "gm"
+    ],
+    "what": {
+      "en": "Shows something or waits. It changes nothing.",
+      "es": "Muestra algo o espera. No cambia nada."
+    },
+    "options": [
+      {
+        "names": [
+          "-seconds",
+          "-milliseconds",
+          "-foregroundcolor",
+          "-backgroundcolor",
+          "-prompt",
+          "-format",
+          "-minimum",
+          "-maximum",
+          "-parent",
+          "-leaf",
+          "-childpath",
+          "-pathtype",
+          "-s",
+          "-m"
+        ],
+        "value": true,
+        "what": {
+          "en": "Details.",
+          "es": "Detalles."
+        }
+      },
+      {
+        "names": [
+          "-nonewline",
+          "-assecurestring"
+        ],
+        "what": {
+          "en": "Details.",
+          "es": "Detalles."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "get-content",
+      "gc",
+      "cat",
+      "type",
+      "select-string",
+      "sls",
+      "import-csv",
+      "get-filehash",
+      "compare-object",
+      "diff"
+    ],
+    "what": {
+      "en": "Reads files and shows what is inside, or looks for a text in them.",
+      "es": "Lee archivos y muestra lo que hay dentro, o busca un texto en ellos."
+    },
+    "options": [
+      {
+        "names": [
+          "-tail",
+          "-totalcount",
+          "-pattern",
+          "-algorithm",
+          "-delimiter",
+          "-context",
+          "-first",
+          "-last"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to show.",
+          "es": "Qué enseña."
+        }
+      },
+      {
+        "names": [
+          "-wait",
+          "-raw",
+          "-casesensitive",
+          "-simplematch"
+        ],
+        "what": {
+          "en": "How to read it.",
+          "es": "Cómo lo lee."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "get-process",
+      "ps",
+      "gps",
+      "get-service",
+      "gsv",
+      "get-computerinfo",
+      "get-command",
+      "gcm",
+      "get-help",
+      "help",
+      "man",
+      "get-package",
+      "get-hotfix",
+      "get-eventlog",
+      "get-winevent",
+      "get-ciminstance",
+      "gcim",
+      "get-wmiobject",
+      "gwmi",
+      "get-psdrive",
+      "get-volume",
+      "get-disk",
+      "get-partition",
+      "get-physicaldisk",
+      "get-localuser",
+      "get-localgroup",
+      "get-localgroupmember",
+      "get-acl",
+      "get-item",
+      "gi",
+      "get-itemproperty",
+      "gp",
+      "get-itempropertyvalue",
+      "get-variable",
+      "gv",
+      "get-module",
+      "get-executionpolicy",
+      "get-scheduledtask",
+      "get-appxpackage",
+      "get-psreadlineoption",
+      "get-culture",
+      "get-timezone",
+      "get-clipboard",
+      "gcb",
+      "get-printer",
+      "get-pnpdevice",
+      "get-mpcomputerstatus",
+      "get-mppreference",
+      "get-counter",
+      "get-windowsoptionalfeature",
+      "get-startapps"
+    ],
+    "what": {
+      "en": "Shows information. It changes nothing.",
+      "es": "Muestra información. No cambia nada."
+    },
+    "options": [
+      {
+        "names": [
+          "-classname",
+          "-class",
+          "-property",
+          "-namespace",
+          "-logname",
+          "-maxevents",
+          "-newest",
+          "-filterhashtable",
+          "-user",
+          "-online",
+          "-scope",
+          "-featurename",
+          "-taskname",
+          "-counter",
+          "-group"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to show.",
+          "es": "Qué enseña."
+        }
+      },
+      {
+        "names": [
+          "-allusers",
+          "-listavailable",
+          "-full",
+          "-examples",
+          "-detailed",
+          "-includeusername",
+          "-online",
+          "-list",
+          "-all"
+        ],
+        "what": {
+          "en": "With more things.",
+          "es": "Con más cosas."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "resolve-dnsname",
+      "test-netconnection",
+      "tnc",
+      "test-connection"
+    ],
+    "signs": [
+      "asks"
+    ],
+    "what": {
+      "en": "Tests the connection or asks about an address.",
+      "es": "Prueba la conexión o pregunta por una dirección."
+    },
+    "options": [
+      {
+        "names": [
+          "-port",
+          "-p",
+          "-count",
+          "-type",
+          "-server",
+          "-computername"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to ask or test.",
+          "es": "Qué pregunta o prueba."
+        }
+      },
+      {
+        "names": [
+          "-traceroute",
+          "-quiet"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "get-netipaddress",
+      "get-netipconfiguration",
+      "get-netadapter",
+      "get-nettcpconnection",
+      "get-netroute",
+      "get-dnsclientcache",
+      "get-dnsclientserveraddress",
+      "get-netfirewallrule",
+      "get-netfirewallprofile",
+      "get-smbshare"
+    ],
+    "what": {
+      "en": "Shows the network settings or tests the connection.",
+      "es": "Muestra la configuración de red o prueba la conexión."
+    },
+    "options": [
+      {
+        "names": [
+          "-port",
+          "-p",
+          "-count",
+          "-state",
+          "-localport",
+          "-addressfamily",
+          "-interfacealias",
+          "-type",
+          "-server"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to show or test.",
+          "es": "Qué enseña o prueba."
+        }
+      },
+      {
+        "names": [
+          "-traceroute",
+          "-quiet",
+          "-all"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "where-object",
+      "where",
+      "?",
+      "select-object",
+      "select",
+      "sort-object",
+      "sort",
+      "group-object",
+      "group",
+      "measure-object",
+      "measure",
+      "format-table",
+      "ft",
+      "format-list",
+      "fl",
+      "format-wide",
+      "out-string",
+      "out-host",
+      "out-null",
+      "out-gridview",
+      "convertto-json",
+      "convertfrom-json",
+      "convertto-csv",
+      "convertto-html",
+      "convertfrom-csv",
+      "get-unique"
+    ],
+    "what": {
+      "en": "Filters, sorts or arranges what it receives.",
+      "es": "Filtra, ordena o coloca lo que recibe."
+    },
+    "options": [
+      {
+        "names": [
+          "-property",
+          "-first",
+          "-last",
+          "-skip",
+          "-expandproperty",
+          "-depth",
+          "-width",
+          "-value"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to keep.",
+          "es": "Con qué se queda."
+        }
+      },
+      {
+        "names": [
+          "-descending",
+          "-unique",
+          "-autosize",
+          "-wrap",
+          "-sum",
+          "-average",
+          "-maximum",
+          "-minimum",
+          "-line",
+          "-notypeinformation",
+          "-noelement"
+        ],
+        "what": {
+          "en": "How to arrange it.",
+          "es": "Cómo lo coloca."
+        }
+      },
+      {
+        "names": [
+          "-eq",
+          "-ne",
+          "-gt",
+          "-lt",
+          "-ge",
+          "-le",
+          "-like",
+          "-notlike",
+          "-match",
+          "-notmatch",
+          "-contains",
+          "-in"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to compare with.",
+          "es": "Con qué compara."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "tee-object",
+      "tee"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Saves in a file what it receives, and also shows it.",
+      "es": "Guarda en un archivo lo que recibe, y también lo muestra."
+    },
+    "options": [
+      {
+        "names": [
+          "-filepath",
+          "-variable"
+        ],
+        "value": true,
+        "what": {
+          "en": "Where.",
+          "es": "Dónde."
+        }
+      },
+      {
+        "names": [
+          "-append"
+        ],
+        "what": {
+          "en": "Adds it at the end without deleting what was there.",
+          "es": "Lo añade al final sin borrar lo que había."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "foreach-object",
+      "foreach",
+      "%"
+    ],
+    "words": 0,
+    "what": {
+      "en": "Does the same with each thing it receives.",
+      "es": "Hace lo mismo con cada cosa que recibe."
+    },
+    "options": [
+      {
+        "names": [
+          "-process",
+          "-begin",
+          "-end"
+        ],
+        "what": {
+          "en": "What to do.",
+          "es": "Qué hace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "if",
+      "else",
+      "elseif",
+      "while",
+      "for",
+      "try",
+      "catch",
+      "finally",
+      "switch",
+      "function",
+      "param",
+      "do",
+      "until",
+      "throw",
+      "break",
+      "continue",
+      "exit"
+    ],
+    "what": {
+      "en": "Organizes the commands: repeats them, chooses or gives them a name.",
+      "es": "Organiza los comandos: los repite, elige o les da nombre."
+    }
+  },
+  {
+    "names": [
+      "return"
+    ],
+    "runs": "rest",
+    "what": {
+      "en": "Ends here and gives back what follows.",
+      "es": "Termina aquí y devuelve lo que sigue."
+    }
+  },
+  {
+    "names": [
+      "remove-item",
+      "ri",
+      "rm",
+      "del",
+      "erase",
+      "rd",
+      "rmdir"
+    ],
+    "risk": "change",
+    "signs": [
+      "delete"
+    ],
+    "what": {
+      "en": "Deletes files or folders. They don't go to the Recycle Bin.",
+      "es": "Borra archivos o carpetas. No van a la papelera."
+    },
+    "options": [
+      {
+        "names": [
+          "-recurse",
+          "-r",
+          "-rec"
+        ],
+        "signs": [
+          "delete_many"
+        ],
+        "what": {
+          "en": "With everything inside.",
+          "es": "Con todo lo que tienen dentro."
+        }
+      },
+      {
+        "names": [
+          "-include",
+          "-exclude"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which ones.",
+          "es": "Cuáles."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "clear-recyclebin"
+    ],
+    "risk": "change",
+    "signs": [
+      "delete"
+    ],
+    "what": {
+      "en": "Empties the Recycle Bin.",
+      "es": "Vacía la papelera."
+    },
+    "options": [
+      {
+        "names": [
+          "-driveletter"
+        ],
+        "value": true,
+        "what": {
+          "en": "Of this disk.",
+          "es": "De este disco."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "clear-content",
+      "clc",
+      "clear-item",
+      "cli"
+    ],
+    "risk": "change",
+    "signs": [
+      "delete"
+    ],
+    "what": {
+      "en": "Empties files.",
+      "es": "Vacía archivos."
+    }
+  },
+  {
+    "names": [
+      "copy-item",
+      "cp",
+      "copy",
+      "cpi",
+      "move-item",
+      "mv",
+      "move",
+      "mi",
+      "rename-item",
+      "ren",
+      "rni"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Copies, moves or renames files. It can replace others.",
+      "es": "Copia, mueve o cambia el nombre de archivos. Puede reemplazar otros."
+    },
+    "options": [
+      {
+        "names": [
+          "-destination",
+          "-newname",
+          "-include",
+          "-exclude"
+        ],
+        "value": true,
+        "what": {
+          "en": "Where or which name.",
+          "es": "Dónde o con qué nombre."
+        }
+      },
+      {
+        "names": [
+          "-recurse"
+        ],
+        "what": {
+          "en": "With the folders inside.",
+          "es": "Con las carpetas de dentro."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "new-item",
+      "ni",
+      "mkdir",
+      "md"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Creates files or folders.",
+      "es": "Crea archivos o carpetas."
+    },
+    "options": [
+      {
+        "names": [
+          "-itemtype",
+          "-type",
+          "-value",
+          "-target"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to create.",
+          "es": "Qué crea."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "set-content",
+      "sc",
+      "add-content",
+      "ac",
+      "out-file",
+      "export-csv",
+      "epcsv",
+      "export-clixml",
+      "start-transcript"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Writes in a file.",
+      "es": "Escribe en un archivo."
+    },
+    "options": [
+      {
+        "names": [
+          "-value",
+          "-filepath",
+          "-width"
+        ],
+        "value": true,
+        "what": {
+          "en": "What or where.",
+          "es": "Qué o dónde."
+        }
+      },
+      {
+        "names": [
+          "-append",
+          "-notypeinformation",
+          "-nonewline",
+          "-noclobber"
+        ],
+        "what": {
+          "en": "How to write it.",
+          "es": "Cómo lo escribe."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "set-itemproperty",
+      "sp",
+      "new-itemproperty",
+      "remove-itemproperty",
+      "rp"
+    ],
+    "risk": "change",
+    "signs": [
+      "registry"
+    ],
+    "what": {
+      "en": "Changes Windows settings, usually in the Registry.",
+      "es": "Cambia ajustes de Windows, normalmente en el Registro."
+    },
+    "options": [
+      {
+        "names": [
+          "-value",
+          "-type",
+          "-propertytype"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which value.",
+          "es": "Qué valor."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "compress-archive",
+      "expand-archive"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Compresses or decompresses files.",
+      "es": "Comprime o descomprime archivos."
+    },
+    "options": [
+      {
+        "names": [
+          "-destinationpath"
+        ],
+        "value": true,
+        "what": {
+          "en": "Where.",
+          "es": "Dónde."
+        }
+      },
+      {
+        "names": [
+          "-update"
+        ],
+        "what": {
+          "en": "Adds to the one there is.",
+          "es": "Añade al que hay."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "invoke-webrequest",
+      "iwr",
+      "wget"
+    ],
+    "signs": [
+      "download",
+      "asks"
+    ],
+    "what": {
+      "en": "Asks for a web page or file from the internet.",
+      "es": "Pide una página web o un archivo de internet."
+    },
+    "options": [
+      {
+        "names": [
+          "-uri"
+        ],
+        "value": true,
+        "what": {
+          "en": "From this address.",
+          "es": "De esta dirección."
+        }
+      },
+      {
+        "names": [
+          "-outfile",
+          "-o"
+        ],
+        "value": true,
+        "risk": "change",
+        "signs": [
+          "saves"
+        ],
+        "what": {
+          "en": "Saves it in this file.",
+          "es": "Lo guarda en este archivo."
+        }
+      },
+      {
+        "names": [
+          "-usebasicparsing",
+          "-useb",
+          "-usebasic",
+          "-passthru"
+        ],
+        "what": {
+          "en": "Changes how it reads it.",
+          "es": "Cambia cómo lo lee."
+        }
+      },
+      {
+        "names": [
+          "-method"
+        ],
+        "value": true,
+        "risk": "change",
+        "only_with": [
+          "post",
+          "put",
+          "delete",
+          "patch",
+          "merge"
+        ],
+        "what": {
+          "en": "What it asks the site to do.",
+          "es": "Qué le pide a la página."
+        }
+      },
+      {
+        "names": [
+          "-headers",
+          "-useragent",
+          "-contenttype",
+          "-timeoutsec",
+          "-websession"
+        ],
+        "value": true,
+        "what": {
+          "en": "Conditions of the connection.",
+          "es": "Condiciones de la conexión."
+        }
+      },
+      {
+        "names": [
+          "-body",
+          "-infile"
+        ],
+        "value": true,
+        "signs": [
+          "send"
+        ],
+        "what": {
+          "en": "Sends this data.",
+          "es": "Envía estos datos."
+        }
+      },
+      {
+        "names": [
+          "-skipcertificatecheck"
+        ],
+        "signs": [
+          "unverified"
+        ],
+        "what": {
+          "en": "Doesn't check that the site is the real one.",
+          "es": "No comprueba que la página sea la auténtica."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "invoke-restmethod",
+      "irm"
+    ],
+    "signs": [
+      "download",
+      "asks"
+    ],
+    "what": {
+      "en": "Asks for data or a text from the internet.",
+      "es": "Pide datos o un texto de internet."
+    },
+    "options": [
+      {
+        "names": [
+          "-uri"
+        ],
+        "value": true,
+        "what": {
+          "en": "From this address.",
+          "es": "De esta dirección."
+        }
+      },
+      {
+        "names": [
+          "-outfile"
+        ],
+        "value": true,
+        "risk": "change",
+        "signs": [
+          "saves"
+        ],
+        "what": {
+          "en": "Saves it in this file.",
+          "es": "Lo guarda en este archivo."
+        }
+      },
+      {
+        "names": [
+          "-usebasicparsing",
+          "-useb"
+        ],
+        "what": {
+          "en": "Changes how it reads it.",
+          "es": "Cambia cómo lo lee."
+        }
+      },
+      {
+        "names": [
+          "-method"
+        ],
+        "value": true,
+        "risk": "change",
+        "only_with": [
+          "post",
+          "put",
+          "delete",
+          "patch",
+          "merge"
+        ],
+        "what": {
+          "en": "What it asks the site to do.",
+          "es": "Qué le pide a la página."
+        }
+      },
+      {
+        "names": [
+          "-headers",
+          "-useragent",
+          "-contenttype",
+          "-timeoutsec"
+        ],
+        "value": true,
+        "what": {
+          "en": "Conditions of the connection.",
+          "es": "Condiciones de la conexión."
+        }
+      },
+      {
+        "names": [
+          "-body",
+          "-infile"
+        ],
+        "value": true,
+        "signs": [
+          "send"
+        ],
+        "what": {
+          "en": "Sends this data.",
+          "es": "Envía estos datos."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "start-bitstransfer"
+    ],
+    "risk": "change",
+    "signs": [
+      "download"
+    ],
+    "what": {
+      "en": "Downloads a file from the internet.",
+      "es": "Descarga un archivo de internet."
+    },
+    "options": [
+      {
+        "names": [
+          "-source"
+        ],
+        "value": true,
+        "what": {
+          "en": "From this address.",
+          "es": "De esta dirección."
+        }
+      },
+      {
+        "names": [
+          "-destination"
+        ],
+        "value": true,
+        "signs": [
+          "saves"
+        ],
+        "what": {
+          "en": "Saves it here.",
+          "es": "Lo guarda aquí."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "invoke-expression",
+      "iex"
+    ],
+    "runs": "text",
+    "what": {
+      "en": "Runs a text as if it were a command.",
+      "es": "Ejecuta un texto como si fuera un comando."
+    },
+    "options": [
+      {
+        "names": [
+          "-command"
+        ],
+        "value": true,
+        "runs": "powershell",
+        "what": {
+          "en": "This text.",
+          "es": "Este texto."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "invoke-command",
+      "icm",
+      "start-job",
+      "sajb",
+      "start-threadjob",
+      "invoke-item",
+      "ii"
+    ],
+    "risk": "change",
+    "signs": [
+      "code"
+    ],
+    "what": {
+      "en": "Runs commands elsewhere or opens a file.",
+      "es": "Ejecuta comandos en otra parte o abre un archivo."
+    },
+    "options": [
+      {
+        "names": [
+          "-scriptblock",
+          "-session",
+          "-argumentlist",
+          "-filepath"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to run.",
+          "es": "Qué ejecuta."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "start-process",
+      "saps"
+    ],
+    "runs": "start",
+    "what": {
+      "en": "Opens a program.",
+      "es": "Abre un programa."
+    },
+    "options": [
+      {
+        "names": [
+          "-filepath"
+        ],
+        "value": true,
+        "runs": "word",
+        "what": {
+          "en": "This one.",
+          "es": "Este."
+        }
+      },
+      {
+        "names": [
+          "-argumentlist",
+          "-args"
+        ],
+        "value": true,
+        "what": {
+          "en": "With these instructions.",
+          "es": "Con estas instrucciones."
+        }
+      },
+      {
+        "names": [
+          "-verb"
+        ],
+        "value": true,
+        "only_with": [
+          "runas"
+        ],
+        "signs": [
+          "admin"
+        ],
+        "what": {
+          "en": "How to open it. “RunAs” means as administrator.",
+          "es": "Cómo lo abre. «RunAs» significa como administrador."
+        }
+      },
+      {
+        "names": [
+          "-windowstyle"
+        ],
+        "value": true,
+        "only_with": [
+          "hidden",
+          "hid",
+          "h",
+          "hi",
+          "1"
+        ],
+        "signs": [
+          "hidden_window"
+        ],
+        "what": {
+          "en": "How the window looks. “Hidden” means you won't see it.",
+          "es": "Cómo se ve la ventana. «Hidden» significa que no la verás."
+        }
+      },
+      {
+        "names": [
+          "-wait",
+          "-passthru",
+          "-nonewwindow"
+        ],
+        "what": {
+          "en": "How to open it.",
+          "es": "Cómo lo abre."
+        }
+      },
+      {
+        "names": [
+          "-workingdirectory"
+        ],
+        "value": true,
+        "what": {
+          "en": "In this folder.",
+          "es": "En esta carpeta."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "stop-process",
+      "spps",
+      "kill"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Closes programs.",
+      "es": "Cierra programas."
+    }
+  },
+  {
+    "names": [
+      "start-service",
+      "sasv",
+      "stop-service",
+      "spsv",
+      "restart-service",
+      "set-service",
+      "suspend-service"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Starts, stops or changes a service, which is a program that works in the background.",
+      "es": "Arranca, para o cambia un servicio, que es un programa que trabaja de fondo."
+    },
+    "options": [
+      {
+        "names": [
+          "-startuptype",
+          "-status",
+          "-displayname"
+        ],
+        "value": true,
+        "what": {
+          "en": "How to leave it.",
+          "es": "Cómo lo deja."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "new-service"
+    ],
+    "risk": "change",
+    "signs": [
+      "persistence"
+    ],
+    "what": {
+      "en": "Creates a service that can start with the computer.",
+      "es": "Crea un servicio que puede arrancar con el ordenador."
+    },
+    "options": [
+      {
+        "names": [
+          "-binarypathname",
+          "-startuptype",
+          "-displayname"
+        ],
+        "value": true,
+        "what": {
+          "en": "What it will run and when.",
+          "es": "Qué ejecutará y cuándo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "restart-computer",
+      "stop-computer"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Restarts or turns off the computer.",
+      "es": "Reinicia o apaga el ordenador."
+    }
+  },
+  {
+    "names": [
+      "set-executionpolicy"
+    ],
+    "risk": "change",
+    "signs": [
+      "bypass"
+    ],
+    "what": {
+      "en": "Changes the protection that stops unknown scripts.",
+      "es": "Cambia la protección que frena los scripts desconocidos."
+    },
+    "options": [
+      {
+        "names": [
+          "-executionpolicy",
+          "-scope"
+        ],
+        "value": true,
+        "what": {
+          "en": "How strict and for whom.",
+          "es": "Con qué dureza y para quién."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "unblock-file"
+    ],
+    "risk": "change",
+    "signs": [
+      "bypass"
+    ],
+    "what": {
+      "en": "Removes the mark that warns that a file came from the internet.",
+      "es": "Quita la marca que avisa de que un archivo vino de internet."
+    }
+  },
+  {
+    "names": [
+      "set-mppreference",
+      "add-mppreference",
+      "remove-mppreference"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes the Windows antivirus.",
+      "es": "Cambia el antivirus de Windows."
+    },
+    "options": [
+      {
+        "names": [
+          "-disablerealtimemonitoring",
+          "-disablebehaviormonitoring",
+          "-disableioavprotection",
+          "-disablescriptscanning",
+          "-mapsreporting",
+          "-submitsamplesconsent"
+        ],
+        "value": true,
+        "signs": [
+          "security_off"
+        ],
+        "what": {
+          "en": "Switches off a protection.",
+          "es": "Apaga una protección."
+        }
+      },
+      {
+        "names": [
+          "-exclusionpath",
+          "-exclusionprocess",
+          "-exclusionextension"
+        ],
+        "value": true,
+        "signs": [
+          "security_off"
+        ],
+        "what": {
+          "en": "Tells it not to look there.",
+          "es": "Le dice que no mire ahí."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "start-mpscan",
+      "update-mpsignature"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Looks for viruses or updates the antivirus.",
+      "es": "Busca virus o actualiza el antivirus."
+    },
+    "options": [
+      {
+        "names": [
+          "-scantype",
+          "-scanpath"
+        ],
+        "value": true,
+        "what": {
+          "en": "What to look at.",
+          "es": "Qué mira."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "set-netfirewallprofile",
+      "new-netfirewallrule",
+      "remove-netfirewallrule",
+      "set-netfirewallrule",
+      "enable-netfirewallrule",
+      "disable-netfirewallrule"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes the Windows firewall, which decides which connections get in.",
+      "es": "Cambia el cortafuegos de Windows, que decide qué conexiones entran."
+    },
+    "options": [
+      {
+        "names": [
+          "-enabled"
+        ],
+        "value": true,
+        "only_with": [
+          "false",
+          "$false",
+          "0"
+        ],
+        "signs": [
+          "security_off"
+        ],
+        "what": {
+          "en": "Switches it on or off.",
+          "es": "Lo enciende o lo apaga."
+        }
+      },
+      {
+        "names": [
+          "-profile",
+          "-displayname",
+          "-direction",
+          "-action",
+          "-protocol",
+          "-localport",
+          "-remoteaddress",
+          "-program"
+        ],
+        "value": true,
+        "what": {
+          "en": "The rule.",
+          "es": "La regla."
+        }
+      },
+      {
+        "names": [
+          "-all"
+        ],
+        "what": {
+          "en": "Everything.",
+          "es": "Todo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "set-dnsclientserveraddress",
+      "new-netipaddress",
+      "set-netipinterface",
+      "restart-netadapter",
+      "enable-netadapter",
+      "disable-netadapter",
+      "clear-dnsclientcache",
+      "new-smbshare"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes the network settings.",
+      "es": "Cambia la configuración de red."
+    },
+    "options": [
+      {
+        "names": [
+          "-interfacealias",
+          "-interfaceindex",
+          "-serveraddresses",
+          "-ipaddress",
+          "-prefixlength",
+          "-defaultgateway"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which card and how.",
+          "es": "Qué tarjeta y cómo."
+        }
+      },
+      {
+        "names": [
+          "-resetserveraddresses"
+        ],
+        "what": {
+          "en": "Leaves them as they came.",
+          "es": "Las deja como venían."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "new-localuser",
+      "set-localuser",
+      "add-localgroupmember",
+      "enable-localuser",
+      "disable-localuser"
+    ],
+    "risk": "change",
+    "signs": [
+      "users"
+    ],
+    "what": {
+      "en": "Creates or changes user accounts.",
+      "es": "Crea o cambia cuentas de usuario."
+    },
+    "options": [
+      {
+        "names": [
+          "-password",
+          "-group",
+          "-member",
+          "-description",
+          "-fullname"
+        ],
+        "value": true,
+        "what": {
+          "en": "Its details.",
+          "es": "Sus datos."
+        }
+      },
+      {
+        "names": [
+          "-nopassword"
+        ],
+        "what": {
+          "en": "Without a password.",
+          "es": "Sin contraseña."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "remove-localuser",
+      "remove-localgroupmember"
+    ],
+    "risk": "change",
+    "signs": [
+      "users",
+      "delete"
+    ],
+    "what": {
+      "en": "Deletes user accounts.",
+      "es": "Borra cuentas de usuario."
+    },
+    "options": [
+      {
+        "names": [
+          "-group",
+          "-member"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which one.",
+          "es": "Cuál."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "register-scheduledtask",
+      "new-scheduledtask",
+      "new-scheduledtaskaction",
+      "new-scheduledtasktrigger",
+      "set-scheduledtask"
+    ],
+    "risk": "change",
+    "signs": [
+      "persistence"
+    ],
+    "what": {
+      "en": "Prepares a task that Windows will run on its own.",
+      "es": "Prepara una tarea que Windows ejecutará sola."
+    },
+    "options": [
+      {
+        "names": [
+          "-taskname",
+          "-action",
+          "-trigger",
+          "-execute",
+          "-argument",
+          "-at",
+          "-description",
+          "-principal",
+          "-settings",
+          "-user",
+          "-runlevel"
+        ],
+        "value": true,
+        "what": {
+          "en": "What and when.",
+          "es": "Qué y cuándo."
+        }
+      },
+      {
+        "names": [
+          "-atlogon",
+          "-atstartup",
+          "-daily",
+          "-once"
+        ],
+        "what": {
+          "en": "When.",
+          "es": "Cuándo."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "unregister-scheduledtask",
+      "disable-scheduledtask",
+      "enable-scheduledtask",
+      "start-scheduledtask",
+      "stop-scheduledtask"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Runs, changes or removes a task that Windows runs on its own.",
+      "es": "Ejecuta, cambia o quita una tarea que Windows ejecuta sola."
+    },
+    "options": [
+      {
+        "names": [
+          "-taskname",
+          "-taskpath"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which one.",
+          "es": "Cuál."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "format-volume",
+      "clear-disk",
+      "initialize-disk",
+      "remove-partition",
+      "new-partition",
+      "reset-physicaldisk"
+    ],
+    "risk": "change",
+    "signs": [
+      "wipe"
+    ],
+    "what": {
+      "en": "Erases or divides a disk. Everything on it is lost.",
+      "es": "Borra o divide un disco. Se pierde todo lo que tiene."
+    },
+    "options": [
+      {
+        "names": [
+          "-driveletter",
+          "-number",
+          "-disknumber",
+          "-filesystem",
+          "-newfilesystemlabel"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which one and how.",
+          "es": "Cuál y cómo."
+        }
+      },
+      {
+        "names": [
+          "-removedata",
+          "-removeoem",
+          "-full",
+          "-usemaximumsize",
+          "-assigndriveletter"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "optimize-volume",
+      "repair-volume"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Checks or tidies a disk.",
+      "es": "Revisa u ordena un disco."
+    },
+    "options": [
+      {
+        "names": [
+          "-driveletter"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which one.",
+          "es": "Cuál."
+        }
+      },
+      {
+        "names": [
+          "-retrim",
+          "-defrag",
+          "-analyze",
+          "-scan"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "install-module",
+      "inmo",
+      "install-package",
+      "install-script",
+      "add-appxpackage",
+      "enable-windowsoptionalfeature",
+      "add-windowscapability"
+    ],
+    "risk": "change",
+    "signs": [
+      "install"
+    ],
+    "what": {
+      "en": "Installs programs or pieces.",
+      "es": "Instala programas o piezas."
+    },
+    "options": [
+      {
+        "names": [
+          "-scope",
+          "-repository",
+          "-featurename",
+          "-requiredversion",
+          "-minimumversion"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which one and for whom.",
+          "es": "Cuál y para quién."
+        }
+      },
+      {
+        "names": [
+          "-online",
+          "-all",
+          "-allowclobber",
+          "-norestart",
+          "-register",
+          "-disabledevelopmentmode"
+        ],
+        "what": {
+          "en": "How to do it.",
+          "es": "Cómo lo hace."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "remove-appxpackage",
+      "uninstall-module",
+      "uninstall-package",
+      "remove-appxprovisionedpackage",
+      "disable-windowsoptionalfeature"
+    ],
+    "risk": "change",
+    "signs": [
+      "delete"
+    ],
+    "what": {
+      "en": "Removes programs or pieces.",
+      "es": "Quita programas o piezas."
+    },
+    "options": [
+      {
+        "names": [
+          "-allusers",
+          "-online",
+          "-norestart"
+        ],
+        "what": {
+          "en": "For whom or how.",
+          "es": "Para quién o cómo."
+        }
+      },
+      {
+        "names": [
+          "-package",
+          "-packagename",
+          "-featurename"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which one.",
+          "es": "Cuál."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "import-module",
+      "ipmo"
+    ],
+    "risk": "change",
+    "signs": [
+      "local"
+    ],
+    "what": {
+      "en": "Loads extra commands.",
+      "es": "Carga comandos adicionales."
+    }
+  },
+  {
+    "names": [
+      "set-variable",
+      "sv",
+      "set-item",
+      "si",
+      "new-variable",
+      "nv",
+      "set-alias",
+      "sal",
+      "new-alias",
+      "nal",
+      "remove-variable",
+      "set-psreadlineoption",
+      "set-clipboard",
+      "scb",
+      "set-strictmode"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes settings of this console or the clipboard.",
+      "es": "Cambia ajustes de esta consola o el portapapeles."
+    },
+    "options": [
+      {
+        "names": [
+          "-value",
+          "-scope",
+          "-option"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which value.",
+          "es": "Qué valor."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "set-acl"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes who can use a file or folder.",
+      "es": "Cambia quién puede usar un archivo o una carpeta."
+    },
+    "options": [
+      {
+        "names": [
+          "-aclobject"
+        ],
+        "value": true,
+        "what": {
+          "en": "With these permissions.",
+          "es": "Con estos permisos."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "set-date",
+      "set-timezone"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Changes the clock.",
+      "es": "Cambia el reloj."
+    }
+  },
+  {
+    "names": [
+      "new-object"
+    ],
+    "what": {
+      "en": "Prepares a piece to work with. On its own it does nothing.",
+      "es": "Prepara una pieza con la que trabajar. Por sí sola no hace nada."
+    },
+    "options": [
+      {
+        "names": [
+          "-typename",
+          "-comobject",
+          "-argumentlist",
+          "-property"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which one.",
+          "es": "Cuál."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "add-type"
+    ],
+    "risk": "change",
+    "signs": [
+      "code"
+    ],
+    "what": {
+      "en": "Adds code from another programming language. I can't read it.",
+      "es": "Añade código de otro lenguaje de programación. No sé leerlo."
+    },
+    "options": [
+      {
+        "names": [
+          "-assemblyname",
+          "-typedefinition",
+          "-memberdefinition",
+          "-namespace"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which code.",
+          "es": "Qué código."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "send-mailmessage"
+    ],
+    "risk": "change",
+    "signs": [
+      "send"
+    ],
+    "what": {
+      "en": "Sends an email.",
+      "es": "Envía un correo."
+    },
+    "options": [
+      {
+        "names": [
+          "-to",
+          "-from",
+          "-subject",
+          "-body",
+          "-smtpserver",
+          "-attachments"
+        ],
+        "value": true,
+        "what": {
+          "en": "The message.",
+          "es": "El mensaje."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "convertto-securestring",
+      "get-credential",
+      "convertfrom-securestring"
+    ],
+    "what": {
+      "en": "Handles passwords in this console.",
+      "es": "Maneja contraseñas en esta consola."
+    },
+    "options": [
+      {
+        "names": [
+          "-string",
+          "-credential",
+          "-username",
+          "-message"
+        ],
+        "value": true,
+        "what": {
+          "en": "Which one.",
+          "es": "Cuál."
+        }
+      },
+      {
+        "names": [
+          "-asplaintext"
+        ],
+        "what": {
+          "en": "It is written in plain sight.",
+          "es": "Está escrita a la vista."
+        }
+      }
+    ]
+  },
+  {
+    "names": [
+      "checkpoint-computer"
+    ],
+    "risk": "change",
+    "what": {
+      "en": "Creates a restore point, to go back if something fails.",
+      "es": "Crea un punto de restauración, para volver atrás si algo falla."
+    },
+    "options": [
+      {
+        "names": [
+          "-description",
+          "-restorepointtype"
+        ],
+        "value": true,
+        "what": {
+          "en": "Its name.",
+          "es": "Su nombre."
+        }
+      }
+    ]
+  }
+]
